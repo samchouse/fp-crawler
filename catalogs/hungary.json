@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/hungary/",
-  "page_title": "TOP 10 on Streaming in Hungary on December 3, 2026",
+  "page_title": "TOP 10 on Streaming in Hungary on December 4, 2026",
   "region": "hungary",
-  "date": "December 3, 2026",
-  "scraped_at_utc": "2026-12-03T17:33:42.522964+00:00",
+  "date": "December 4, 2026",
+  "scraped_at_utc": "2026-12-04T09:21:34.879887+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Netflix in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -103,10 +103,10 @@
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on Netflix in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -203,10 +203,10 @@
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Hungary on December 3, 2026",
+      "heading": "TOP Movies on HBO Max in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -220,6 +220,24 @@
         },
         {
           "rank": 2,
+          "title": "War of the Worlds",
+          "tmdb": {
+            "id": 755898,
+            "media_type": "movie",
+            "release_date": "2025-07-29"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Great Gatsby",
+          "tmdb": {
+            "id": 64682,
+            "media_type": "movie",
+            "release_date": "2013-05-09"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Playdate",
           "tmdb": {
             "id": 1248226,
@@ -228,30 +246,12 @@
           }
         },
         {
-          "rank": 3,
-          "title": "After the Hunt",
-          "tmdb": {
-            "id": 1265063,
-            "media_type": "movie",
-            "release_date": "2025-10-09"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 5,
           "title": "Jack the Giant Slayer",
           "tmdb": {
             "id": 81005,
             "media_type": "movie",
             "release_date": "2013-02-27"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Normal",
-          "tmdb": {
-            "id": 1242332,
-            "media_type": "movie",
-            "release_date": "2026-04-16"
           }
         },
         {
@@ -265,48 +265,48 @@
         },
         {
           "rank": 7,
-          "title": "War of the Worlds",
+          "title": "After the Hunt",
           "tmdb": {
-            "id": 755898,
+            "id": 1265063,
             "media_type": "movie",
-            "release_date": "2025-07-29"
+            "release_date": "2025-10-09"
           }
         },
         {
           "rank": 8,
-          "title": "Total Recall",
+          "title": "Minority Report",
           "tmdb": {
-            "id": 861,
+            "id": 180,
             "media_type": "movie",
-            "release_date": "1990-06-01"
+            "release_date": "2002-06-20"
           }
         },
         {
           "rank": 9,
+          "title": "Normal",
+          "tmdb": {
+            "id": 1242332,
+            "media_type": "movie",
+            "release_date": "2026-04-16"
+          }
+        },
+        {
+          "rank": 10,
           "title": "How to Make a Killing",
           "tmdb": {
             "id": 467905,
             "media_type": "movie",
             "release_date": "2026-02-16"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on HBO Max in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -347,6 +347,15 @@
         },
         {
           "rank": 5,
+          "title": "Harry Potter: Wizards of Baking",
+          "tmdb": {
+            "id": 254514,
+            "media_type": "tv",
+            "release_date": "2024-11-14"
+          }
+        },
+        {
+          "rank": 6,
           "title": "This City Is Ours",
           "tmdb": {
             "id": 255570,
@@ -355,7 +364,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Melania Rea",
           "tmdb": {
             "id": 339697,
@@ -364,7 +373,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
+          "title": "Andrew Tate: Toxic Empire",
+          "tmdb": {
+            "id": 343245,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Georgie & Mandy's First Marriage",
           "tmdb": {
             "id": 243875,
@@ -373,49 +391,31 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "Signs of a Psychopath",
           "tmdb": {
             "id": 108464,
             "media_type": "tv",
             "release_date": "2020-08-23"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Silent Night",
-          "tmdb": {
-            "id": 305245,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter: Wizards of Baking",
-          "tmdb": {
-            "id": 254514,
-            "media_type": "tv",
-            "release_date": "2024-11-14"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in Hungary on December 3, 2026",
+      "heading": "TOP Overall on Disney+ in Hungary on December 4, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Family Guy The Peter Clause",
+          "title": "The Dog Stars",
           "tmdb": {
-            "id": 1827764,
+            "id": 1384216,
             "media_type": "movie",
-            "release_date": "2026-11-30"
+            "release_date": "2026-08-26"
           }
         },
         {
@@ -438,20 +438,20 @@
         },
         {
           "rank": 4,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
             "media_type": "movie",
             "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Family Guy The Peter Clause",
+          "tmdb": {
+            "id": 1827764,
+            "media_type": "movie",
+            "release_date": "2026-11-30"
           }
         },
         {
@@ -465,20 +465,20 @@
         },
         {
           "rank": 7,
+          "title": "Mickey's Home Alone",
+          "tmdb": {
+            "id": 1715686,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Santa Clause",
           "tmdb": {
             "id": 11395,
             "media_type": "movie",
             "release_date": "1994-11-11"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
           }
         },
         {
@@ -492,21 +492,21 @@
         },
         {
           "rank": 10,
-          "title": "Home Alone 3",
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 9714,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "1997-12-12"
+            "release_date": "2019-04-24"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Disney+ in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -520,24 +520,6 @@
         },
         {
           "rank": 2,
-          "title": "Jumanji: The Next Level",
-          "tmdb": {
-            "id": 512200,
-            "media_type": "movie",
-            "release_date": "2019-12-04"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Family Guy The Peter Clause",
-          "tmdb": {
-            "id": 1827764,
-            "media_type": "movie",
-            "release_date": "2026-11-30"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -546,12 +528,30 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "Jumanji: The Next Level",
+          "tmdb": {
+            "id": 512200,
+            "media_type": "movie",
+            "release_date": "2019-12-04"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Dasher",
           "tmdb": {
             "id": 1817736,
             "media_type": "movie",
             "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
           }
         },
         {
@@ -565,29 +565,29 @@
         },
         {
           "rank": 7,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Santa Clause",
           "tmdb": {
             "id": 11395,
             "media_type": "movie",
             "release_date": "1994-11-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Family Guy The Peter Clause",
+          "tmdb": {
+            "id": 1827764,
+            "media_type": "movie",
+            "release_date": "2026-11-30"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Mickey's Home Alone",
+          "tmdb": {
+            "id": 1715686,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -603,10 +603,10 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on Disney+ in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -703,28 +703,28 @@
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Hungary on December 3, 2026",
+      "heading": "TOP Overall on Amazon Prime in Hungary on December 4, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
             "media_type": "movie",
             "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "tmdb": {
+            "id": 84773,
+            "media_type": "tv",
+            "release_date": "2022-09-01"
           }
         },
         {
@@ -803,10 +803,10 @@
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Amazon Prime in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -847,15 +847,6 @@
         },
         {
           "rank": 5,
-          "title": "The Love Hypothesis",
-          "tmdb": {
-            "id": 1032863,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Mongoose",
           "tmdb": {
             "id": 1294189,
@@ -864,21 +855,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Red One",
-          "tmdb": {
-            "id": 845781,
-            "media_type": "movie",
-            "release_date": "2024-10-31"
-          }
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "title": "The Lord of the Rings: The Fellowship of the Ring",
           "tmdb": {
             "id": 120,
             "media_type": "movie",
             "release_date": "2001-12-18"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Love Hypothesis",
+          "tmdb": {
+            "id": 1032863,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Red One",
+          "tmdb": {
+            "id": 845781,
+            "media_type": "movie",
+            "release_date": "2024-10-31"
           }
         },
         {
@@ -892,21 +892,21 @@
         },
         {
           "rank": 10,
-          "title": "My Fault",
+          "title": "Candy Cane Lane",
           "tmdb": {
-            "id": 1010581,
+            "id": 1022964,
             "media_type": "movie",
-            "release_date": "2023-06-08"
+            "release_date": "2023-11-29"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -974,15 +974,6 @@
         },
         {
           "rank": 8,
-          "title": "The Terminal List",
-          "tmdb": {
-            "id": 120911,
-            "media_type": "tv",
-            "release_date": "2022-06-30"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Summer I Turned Pretty",
           "tmdb": {
             "id": 194766,
@@ -991,22 +982,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Sterling Point",
+          "rank": 9,
+          "title": "Jinny's Kitchen: Team Building",
           "tmdb": {
-            "id": 283297,
+            "id": 236958,
             "media_type": "tv",
-            "release_date": "2026-08-05"
+            "release_date": "2023-10-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Terminal List",
+          "tmdb": {
+            "id": 120911,
+            "media_type": "tv",
+            "release_date": "2022-06-30"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Apple TV in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1056,20 +1056,20 @@
         },
         {
           "rank": 6,
-          "title": "Matchbox",
+          "title": "Wolfs",
           "tmdb": {
-            "id": 1148365,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2026-10-05"
+            "release_date": "2024-09-20"
           }
         },
         {
           "rank": 7,
-          "title": "The Gorge",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 950396,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2025-02-13"
+            "release_date": "2026-10-05"
           }
         },
         {
@@ -1083,11 +1083,11 @@
         },
         {
           "rank": 9,
-          "title": "Wolfs",
+          "title": "The Gorge",
           "tmdb": {
-            "id": 877817,
+            "id": 950396,
             "media_type": "movie",
-            "release_date": "2024-09-20"
+            "release_date": "2025-02-13"
           }
         },
         {
@@ -1103,23 +1103,14 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on Apple TV in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1128,16 +1119,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Stick",
+          "rank": 2,
+          "title": "Nocturne",
           "tmdb": {
-            "id": 248830,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2026-10-29"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -1146,7 +1137,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -1155,12 +1146,21 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
             "media_type": "tv",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -1183,30 +1183,30 @@
         },
         {
           "rank": 9,
-          "title": "Brothers",
-          "tmdb": {
-            "id": 66515,
-            "media_type": "tv",
-            "release_date": "2015-09-28"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Foundation",
           "tmdb": {
             "id": 93740,
             "media_type": "tv",
             "release_date": "2021-09-23"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Brothers",
+          "tmdb": {
+            "id": 66515,
+            "media_type": "tv",
+            "release_date": "2015-09-28"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Apple TV Store in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1220,15 +1220,6 @@
         },
         {
           "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -1237,21 +1228,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Resident Evil",
+          "rank": 3,
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 1423191,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-09-23"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Whalefall",
           "tmdb": {
             "id": 1255833,
             "media_type": "movie",
             "release_date": "2026-10-14"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         },
         {
@@ -1265,15 +1265,24 @@
         },
         {
           "rank": 7,
-          "title": "Crime 101",
+          "title": "John Wick",
           "tmdb": {
-            "id": 1171145,
+            "id": 245891,
             "media_type": "movie",
-            "release_date": "2026-02-11"
+            "release_date": "2014-10-16"
           }
         },
         {
           "rank": 8,
+          "title": "Disclosure Day",
+          "tmdb": {
+            "id": 1275779,
+            "media_type": "movie",
+            "release_date": "2026-06-10"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1282,31 +1291,22 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Nuremberg",
           "tmdb": {
             "id": 1214931,
             "media_type": "movie",
             "release_date": "2025-11-06"
           }
-        },
-        {
-          "rank": 10,
-          "title": "John Wick",
-          "tmdb": {
-            "id": 245891,
-            "media_type": "movie",
-            "release_date": "2014-10-16"
-          }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Google in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1320,20 +1320,20 @@
         },
         {
           "rank": 2,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb": {
-            "id": 969681,
-            "media_type": "movie",
-            "release_date": "2026-07-29"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
           }
         },
         {
@@ -1356,57 +1356,57 @@
         },
         {
           "rank": 6,
-          "title": "Lee Cronin's The Mummy",
+          "title": "Michael",
           "tmdb": {
-            "id": 1304313,
+            "id": 936075,
             "media_type": "movie",
-            "release_date": "2026-04-15"
+            "release_date": "2026-04-22"
           }
         },
         {
           "rank": 7,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "title": "The Bride!",
           "tmdb": {
-            "id": 120,
+            "id": 1159831,
             "media_type": "movie",
-            "release_date": "2001-12-18"
+            "release_date": "2026-03-04"
           }
         },
         {
           "rank": 8,
-          "title": "Mamma Mia!",
+          "title": "The Desert Child",
           "tmdb": {
-            "id": 11631,
+            "id": 1266800,
             "media_type": "movie",
-            "release_date": "2008-07-03"
+            "release_date": "2026-04-08"
           }
         },
         {
           "rank": 9,
-          "title": "The Da Vinci Code",
+          "title": "Disclosure Day",
           "tmdb": {
-            "id": 591,
+            "id": 1275779,
             "media_type": "movie",
-            "release_date": "2006-05-17"
+            "release_date": "2026-06-10"
           }
         },
         {
           "rank": 10,
-          "title": "The Exorcism of Emily Rose",
+          "title": "V for Vendetta",
           "tmdb": {
-            "id": 8643,
+            "id": 752,
             "media_type": "movie",
-            "release_date": "2005-09-09"
+            "release_date": "2006-02-23"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Hungary on December 3, 2026",
+      "heading": "TOP Movies on Rakuten TV in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1447,15 +1447,6 @@
         },
         {
           "rank": 5,
-          "title": "In the Grey",
-          "tmdb": {
-            "id": 1122573,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -1464,25 +1455,25 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Practical Magic 2",
+          "rank": 6,
+          "title": "PAW Patrol: The Dino Movie",
           "tmdb": {
-            "id": 1302904,
+            "id": 1185806,
             "media_type": "movie",
-            "release_date": "2026-09-09"
+            "release_date": "2026-07-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "In the Grey",
+          "tmdb": {
+            "id": 1122573,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 8,
-          "title": "The Fix",
-          "tmdb": {
-            "id": 1228834,
-            "media_type": "movie",
-            "release_date": "2026-09-10"
-          }
-        },
-        {
-          "rank": 9,
           "title": "One Night Only",
           "tmdb": {
             "id": 1433367,
@@ -1491,22 +1482,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Minions & Monsters",
+          "rank": 9,
+          "title": "Practical Magic 2",
           "tmdb": {
-            "id": 1315772,
+            "id": 1302904,
             "media_type": "movie",
-            "release_date": "2026-06-24"
+            "release_date": "2026-09-09"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Fix",
+          "tmdb": {
+            "id": 1228834,
+            "media_type": "movie",
+            "release_date": "2026-09-10"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Hungary on December 3, 2026",
+      "heading": "TOP Movies on SkyShowtime in Hungary on December 4, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1547,11 +1547,11 @@
         },
         {
           "rank": 5,
-          "title": "Meet the Fockers",
+          "title": "Minions",
           "tmdb": {
-            "id": 693,
+            "id": 211672,
             "media_type": "movie",
-            "release_date": "2004-12-22"
+            "release_date": "2015-06-17"
           }
         },
         {
@@ -1565,20 +1565,20 @@
         },
         {
           "rank": 7,
+          "title": "Meet the Fockers",
+          "tmdb": {
+            "id": 693,
+            "media_type": "movie",
+            "release_date": "2004-12-22"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Little Fockers",
           "tmdb": {
             "id": 39451,
             "media_type": "movie",
             "release_date": "2010-12-21"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Night Patrol",
-          "tmdb": {
-            "id": 1323625,
-            "media_type": "movie",
-            "release_date": "2026-01-16"
           }
         },
         {
@@ -1592,21 +1592,21 @@
         },
         {
           "rank": 10,
-          "title": "Minions",
+          "title": "Catch Me If You Can",
           "tmdb": {
-            "id": 211672,
+            "id": 640,
             "media_type": "movie",
-            "release_date": "2015-06-17"
+            "release_date": "2002-12-16"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Hungary on December 3, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Hungary on December 4, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 3, 2026",
+      "date": "December 4, 2026",
       "title_count": 10,
       "entries": [
         {
