@@ -1,38 +1,20 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/spain/",
-  "page_title": "TOP 10 on Streaming in Spain on December 4, 2026",
+  "page_title": "TOP 10 on Streaming in Spain on December 5, 2026",
   "region": "spain",
-  "date": "December 4, 2026",
-  "scraped_at_utc": "2026-12-04T09:27:27.109751+00:00",
+  "date": "December 5, 2026",
+  "scraped_at_utc": "2026-12-05T22:38:56.762993+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Spain on December 4, 2026",
+      "heading": "TOP Movies on Netflix in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Child",
-          "tmdb": {
-            "id": 1506401,
-            "media_type": "movie",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Hunchback, Soul of Paris",
-          "tmdb": {
-            "id": 1480665,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 3,
           "title": "In a Holidaze",
           "tmdb": {
             "id": 1588626,
@@ -41,21 +23,39 @@
           }
         },
         {
+          "rank": 2,
+          "title": "The Child",
+          "tmdb": {
+            "id": 1506401,
+            "media_type": "movie",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Who Killed the Banker’s Widow?",
+          "tmdb": {
+            "id": 1824685,
+            "media_type": "movie",
+            "release_date": "2026-12-04"
+          }
+        },
+        {
           "rank": 4,
+          "title": "The Hunchback, Soul of Paris",
+          "tmdb": {
+            "id": 1480665,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Trolls Band Together",
           "tmdb": {
             "id": 901362,
             "media_type": "movie",
             "release_date": "2023-10-12"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Special Unit - The First Murder",
-          "tmdb": {
-            "id": 1387190,
-            "media_type": "movie",
-            "release_date": "2025-08-25"
           }
         },
         {
@@ -69,24 +69,6 @@
         },
         {
           "rank": 7,
-          "title": "Snake Eyes: G.I. Joe Origins",
-          "tmdb": {
-            "id": 568620,
-            "media_type": "movie",
-            "release_date": "2021-07-21"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Emigrants",
-          "tmdb": {
-            "id": 744733,
-            "media_type": "movie",
-            "release_date": "2021-12-25"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -95,22 +77,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Mosquito Bowl",
+          "rank": 8,
+          "title": "Snake Eyes: G.I. Joe Origins",
           "tmdb": {
-            "id": 1458300,
+            "id": 568620,
             "media_type": "movie",
-            "release_date": "2026-10-29"
+            "release_date": "2021-07-21"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Emigrants",
+          "tmdb": {
+            "id": 744733,
+            "media_type": "movie",
+            "release_date": "2021-12-25"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Special Unit - The First Murder",
+          "tmdb": {
+            "id": 1387190,
+            "media_type": "movie",
+            "release_date": "2025-08-25"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on Netflix in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -124,6 +124,15 @@
         },
         {
           "rank": 2,
+          "title": "Pride and Prejudice",
+          "tmdb": {
+            "id": 288672,
+            "media_type": "tv",
+            "release_date": "2026-12-03"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Toos: The Van der Valk Kidnapping",
           "tmdb": {
             "id": 302837,
@@ -132,7 +141,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Welcome to El Bulli",
           "tmdb": {
             "id": 301391,
@@ -141,7 +150,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Murder in Galicia",
           "tmdb": {
             "id": 303182,
@@ -150,34 +159,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Salish's 12 Games of Christmas",
-          "tmdb": {
-            "id": 341600,
-            "media_type": "tv",
-            "release_date": "2026-11-28"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Always on Call",
-          "tmdb": {
-            "id": 338930,
-            "media_type": "tv",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Body",
-          "tmdb": {
-            "id": 291507,
-            "media_type": "tv",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 8,
           "title": "World War II: Behind Enemy Lines",
           "tmdb": {
             "id": 343798,
@@ -186,31 +168,249 @@
           }
         },
         {
+          "rank": 7,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
+            "media_type": "tv",
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Body",
+          "tmdb": {
+            "id": 291507,
+            "media_type": "tv",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Always on Call",
+          "tmdb": {
+            "id": 338930,
+            "media_type": "tv",
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 10,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
             "media_type": "tv",
             "release_date": "2025-07-21"
           }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-movies",
+      "heading": "TOP Kids Movies on Netflix in Spain on December 5, 2026",
+      "category": "kids movies",
+      "platform": "Netflix",
+      "date": "December 5, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Trolls Band Together",
+          "tmdb": {
+            "id": 901362,
+            "media_type": "movie",
+            "release_date": "2023-10-12"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Steps",
+          "tmdb": {
+            "id": 1595124,
+            "media_type": "movie",
+            "release_date": "2026-11-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "That Christmas",
+          "tmdb": {
+            "id": 645757,
+            "media_type": "movie",
+            "release_date": "2024-11-27"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Christmas Chronicles",
+          "tmdb": {
+            "id": 527435,
+            "media_type": "movie",
+            "release_date": "2018-11-22"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Sonic the Hedgehog",
+          "tmdb": {
+            "id": 454626,
+            "media_type": "movie",
+            "release_date": "2020-02-12"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Christmas Chronicles: Part Two",
+          "tmdb": {
+            "id": 654028,
+            "media_type": "movie",
+            "release_date": "2020-11-18"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Night My Dad Saved Christmas 2",
+          "tmdb": {
+            "id": 1196207,
+            "media_type": "movie",
+            "release_date": "2025-12-05"
+          }
         },
         {
           "rank": 10,
-          "title": "#Caso",
+          "title": "Christmas at the Palace",
           "tmdb": {
-            "id": 271776,
+            "id": 550023,
+            "media_type": "movie",
+            "release_date": "2018-11-22"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "netflix.kids-tv-shows",
+      "heading": "TOP Kids TV Shows on Netflix in Spain on December 5, 2026",
+      "category": "kids tv shows",
+      "platform": "Netflix",
+      "date": "December 5, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Salish's 12 Games of Christmas",
+          "tmdb": {
+            "id": 341600,
             "media_type": "tv",
-            "release_date": "2024-09-18"
+            "release_date": "2026-11-28"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Miraculous World: Tokyo, Stellar Force",
+          "tmdb": {
+            "id": 1147411,
+            "media_type": "movie",
+            "release_date": "2025-12-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Danny Go!",
+          "tmdb": {
+            "id": 258124,
+            "media_type": "tv",
+            "release_date": "2019-08-21"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Mark Rober's CrunchLabs",
+          "tmdb": {
+            "id": 306074,
+            "media_type": "tv",
+            "release_date": "2025-11-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Doozie's Doghouse",
+          "tmdb": {
+            "id": 336478,
+            "media_type": "tv",
+            "release_date": "2026-11-09"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Boss Baby: Christmas Bonus",
+          "tmdb": {
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Salish & Jordan Matter",
+          "tmdb": {
+            "id": 318906,
+            "media_type": "tv",
+            "release_date": "2026-04-11"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Man Vs Baby",
+          "tmdb": {
+            "id": 279601,
+            "media_type": "tv",
+            "release_date": "2025-12-11"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Peppa Pig",
+          "tmdb": {
+            "id": 12225,
+            "media_type": "tv",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
+          "tmdb": {
+            "id": 1802674,
+            "media_type": "movie",
+            "release_date": "2026-10-20"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Spain on December 4, 2026",
+      "heading": "TOP Movies on HBO Max in Spain on December 5, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -233,6 +433,15 @@
         },
         {
           "rank": 3,
+          "title": "Mother Mary",
+          "tmdb": {
+            "id": 1102883,
+            "media_type": "movie",
+            "release_date": "2026-04-16"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Tres de más",
           "tmdb": {
             "id": 1498036,
@@ -241,7 +450,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Insurgent",
           "tmdb": {
             "id": 262500,
@@ -250,7 +459,30 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Master Gardener",
+          "tmdb": {
+            "id": 869612,
+            "media_type": "movie",
+            "release_date": "2023-05-19"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Divergent Series: Allegiant",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Machine Gun Preacher",
           "tmdb": {
             "id": 45610,
@@ -259,58 +491,35 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Miss Congeniality",
-          "tmdb": {
-            "id": 1493,
-            "media_type": "movie",
-            "release_date": "2000-12-22"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 10,
           "title": "Zodiac",
           "tmdb": {
             "id": 1949,
             "media_type": "movie",
             "release_date": "2007-03-02"
           }
-        },
-        {
-          "rank": 8,
-          "title": "The Divergent Series: Allegiant",
-          "tmdb": null
-        },
-        {
-          "rank": 9,
-          "title": "The Whale",
-          "tmdb": {
-            "id": 785084,
-            "media_type": "movie",
-            "release_date": "2022-12-09"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Becoming Warren Buffett",
-          "tmdb": {
-            "id": 438137,
-            "media_type": "movie",
-            "release_date": "2017-01-30"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on HBO Max in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Infamy",
+          "tmdb": {
+            "id": 315222,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -319,21 +528,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Rage (Furia)",
           "tmdb": {
             "id": 280880,
             "media_type": "tv",
             "release_date": "2025-07-11"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Infamy",
-          "tmdb": {
-            "id": 315222,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
           }
         },
         {
@@ -356,6 +556,24 @@
         },
         {
           "rank": 6,
+          "title": "Silent Night",
+          "tmdb": {
+            "id": 305245,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Wonderfully Weird World of Gumball",
+          "tmdb": {
+            "id": 291904,
+            "media_type": "tv",
+            "release_date": "2025-10-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "YAGA",
           "tmdb": {
             "id": 314360,
@@ -364,7 +582,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "Georgie & Mandy's First Marriage",
           "tmdb": {
             "id": 243875,
@@ -373,58 +591,40 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "Melania Rea",
           "tmdb": {
             "id": 339697,
             "media_type": "tv",
             "release_date": "2026-11-06"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Harry Potter: Wizards of Baking",
-          "tmdb": {
-            "id": 254514,
-            "media_type": "tv",
-            "release_date": "2024-11-14"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Ravalear: Not for Sale",
-          "tmdb": {
-            "id": 282696,
-            "media_type": "tv",
-            "release_date": "2026-05-22"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall (from Amazon Channels) on HBO Max in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on HBO Max in Spain on December 5, 2026",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Infamy",
           "tmdb": {
             "id": 315222,
             "media_type": "tv",
             "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
           }
         },
         {
@@ -492,25 +692,34 @@
         },
         {
           "rank": 10,
-          "title": "Tres de más",
+          "title": "Harry Potter and the Prisoner of Azkaban",
           "tmdb": {
-            "id": 1498036,
+            "id": 673,
             "media_type": "movie",
-            "release_date": "2026-07-24"
+            "release_date": "2004-05-31"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in Spain on December 4, 2026",
+      "heading": "TOP Overall on Disney+ in Spain on December 5, 2026",
       "category": "overall",
       "platform": "Disney+",
-      "date": "December 4, 2026",
-      "title_count": 9,
+      "date": "December 5, 2026",
+      "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Caldas: El último barco",
+          "tmdb": {
+            "id": 322961,
+            "media_type": "tv",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Dog Stars",
           "tmdb": {
             "id": 1384216,
@@ -519,7 +728,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 65282,
@@ -528,7 +737,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -537,7 +746,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Home Alone 2: Lost in New York",
           "tmdb": {
             "id": 772,
@@ -546,7 +755,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Dasher",
           "tmdb": {
             "id": 1817736,
@@ -555,7 +764,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Minions",
           "tmdb": {
             "id": 211672,
@@ -564,7 +773,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Mickey's Home Alone",
           "tmdb": {
             "id": 1715686,
@@ -573,7 +782,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Despicable Me",
           "tmdb": {
             "id": 20352,
@@ -582,7 +791,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Despicable Me 3",
           "tmdb": {
             "id": 324852,
@@ -594,10 +803,10 @@
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Spain on December 4, 2026",
+      "heading": "TOP Movies on Disney+ in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -694,41 +903,14 @@
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on Disney+ in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 4, 2026",
-      "title_count": 9,
+      "date": "December 5, 2026",
+      "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "All's Fair",
-          "tmdb": {
-            "id": 258742,
-            "media_type": "tv",
-            "release_date": "2025-11-04"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Rivals",
-          "tmdb": {
-            "id": 208921,
-            "media_type": "tv",
-            "release_date": "2024-10-18"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Charmed",
-          "tmdb": {
-            "id": 1981,
-            "media_type": "tv",
-            "release_date": "1998-10-07"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Percy Jackson and the Olympians",
           "tmdb": {
             "id": 103540,
@@ -737,25 +919,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Trackers",
+          "rank": 2,
+          "title": "Caldas: El último barco",
           "tmdb": {
-            "id": 94923,
+            "id": 322961,
             "media_type": "tv",
-            "release_date": "2019-10-26"
+            "release_date": "2026-12-02"
           }
         },
         {
-          "rank": 6,
-          "title": "The Remarried Empress",
-          "tmdb": {
-            "id": 279246,
-            "media_type": "tv",
-            "release_date": "2026-11-03"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "title": "Grey's Anatomy",
           "tmdb": {
             "id": 1416,
@@ -764,31 +937,76 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Dragon Ball Super: Beerus",
+          "rank": 4,
+          "title": "Tokyo Revengers",
           "tmdb": {
-            "id": 312359,
+            "id": 105009,
             "media_type": "tv",
-            "release_date": "2026-10-11"
+            "release_date": "2021-04-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Charmed",
+          "tmdb": {
+            "id": 1981,
+            "media_type": "tv",
+            "release_date": "1998-10-07"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "All's Fair",
+          "tmdb": {
+            "id": 258742,
+            "media_type": "tv",
+            "release_date": "2025-11-04"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Remarried Empress",
+          "tmdb": {
+            "id": 279246,
+            "media_type": "tv",
+            "release_date": "2026-11-03"
           }
         },
         {
           "rank": 9,
-          "title": "Merry Berry Love",
+          "title": "VisionQuest",
           "tmdb": {
-            "id": 305551,
+            "id": 213375,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "R.J. Decker",
+          "tmdb": {
+            "id": 302074,
+            "media_type": "tv",
+            "release_date": "2026-03-03"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Spain on December 4, 2026",
+      "heading": "TOP Movies on Amazon Prime in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -820,6 +1038,24 @@
         },
         {
           "rank": 4,
+          "title": "Black Box",
+          "tmdb": {
+            "id": 1321008,
+            "media_type": "movie",
+            "release_date": "2026-06-25"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Christmas at the Plaza",
+          "tmdb": {
+            "id": 630916,
+            "media_type": "movie",
+            "release_date": "2019-11-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -828,30 +1064,12 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Christmas in Rome",
-          "tmdb": {
-            "id": 626315,
-            "media_type": "movie",
-            "release_date": "2019-11-30"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "The Hunger Games: Catching Fire",
           "tmdb": {
             "id": 101299,
             "media_type": "movie",
             "release_date": "2013-11-15"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Hunger Games: Mockingjay - Part 2",
-          "tmdb": {
-            "id": 131634,
-            "media_type": "movie",
-            "release_date": "2015-11-18"
           }
         },
         {
@@ -865,11 +1083,11 @@
         },
         {
           "rank": 9,
-          "title": "The Mongoose",
+          "title": "Seven Snipers",
           "tmdb": {
-            "id": 1294189,
+            "id": 1288341,
             "media_type": "movie",
-            "release_date": "2026-10-29"
+            "release_date": "2026-04-30"
           }
         },
         {
@@ -885,10 +1103,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -985,10 +1203,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Spain on December 4, 2026",
+      "heading": "TOP Movies on Apple TV in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1038,6 +1256,15 @@
         },
         {
           "rank": 6,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Matchbox the Movie",
           "tmdb": {
             "id": 1148365,
@@ -1046,7 +1273,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -1055,21 +1282,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "The Gorge",
           "tmdb": {
             "id": 950396,
             "media_type": "movie",
             "release_date": "2025-02-13"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Tenzing",
-          "tmdb": {
-            "id": 1288069,
-            "media_type": "movie",
-            "release_date": "2026-10-09"
           }
         },
         {
@@ -1085,10 +1303,10 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on Apple TV in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1102,6 +1320,15 @@
         },
         {
           "rank": 2,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -1110,7 +1337,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1119,7 +1346,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -1128,21 +1355,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
           }
         },
         {
@@ -1185,10 +1403,10 @@
     },
     {
       "catalog_id": "apple-tv.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Apple TV in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Apple TV in Spain on December 5, 2026",
       "category": "overall",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1202,20 +1420,20 @@
         },
         {
           "rank": 2,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
           "title": "12-12-12",
           "tmdb": {
             "id": 254630,
             "media_type": "tv",
             "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
           }
         },
         {
@@ -1274,21 +1492,21 @@
         },
         {
           "rank": 10,
-          "title": "Bad Monkey",
+          "title": "Argylle",
           "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
+            "id": 848538,
+            "media_type": "movie",
+            "release_date": "2024-01-31"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Spain on December 4, 2026",
+      "heading": "TOP Movies on Amazon in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1338,15 +1556,6 @@
         },
         {
           "rank": 6,
-          "title": "Other Mommy",
-          "tmdb": {
-            "id": 1400837,
-            "media_type": "movie",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Insidious: Out of the Further",
           "tmdb": {
             "id": 1291595,
@@ -1355,21 +1564,30 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Verity",
+          "rank": 7,
+          "title": "Other Mommy",
           "tmdb": {
-            "id": 1283515,
+            "id": 1400837,
             "media_type": "movie",
-            "release_date": "2026-09-30"
+            "release_date": "2026-10-07"
           }
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
             "media_type": "movie",
             "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "John Wick",
+          "tmdb": {
+            "id": 245891,
+            "media_type": "movie",
+            "release_date": "2014-10-16"
           }
         },
         {
@@ -1385,10 +1603,10 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Spain on December 4, 2026",
+      "heading": "TOP Movies on Apple TV Store in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1429,6 +1647,15 @@
         },
         {
           "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Whalefall",
           "tmdb": {
             "id": 1255833,
@@ -1437,7 +1664,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
@@ -1446,7 +1673,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Mutiny",
           "tmdb": {
             "id": 1288445,
@@ -1455,7 +1682,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "John Wick",
           "tmdb": {
             "id": 245891,
@@ -1464,31 +1691,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "tmdb": {
-            "id": 120,
-            "media_type": "movie",
-            "release_date": "2001-12-18"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Other Mommy",
+          "title": "Man of War",
           "tmdb": {
-            "id": 1400837,
+            "id": 1705729,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2026-07-03"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Spain on December 4, 2026",
+      "heading": "TOP Movies on Google in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1520,20 +1738,20 @@
         },
         {
           "rank": 4,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
             "media_type": "movie",
             "release_date": "2012-03-12"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         },
         {
@@ -1547,15 +1765,6 @@
         },
         {
           "rank": 7,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1564,31 +1773,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Insidious: Out of the Further",
+          "rank": 8,
+          "title": "Disclosure Day",
           "tmdb": {
-            "id": 1291595,
+            "id": 1275779,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-06-10"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
           }
         },
         {
           "rank": 10,
-          "title": "Michael",
+          "title": "The Hunger Games: Catching Fire",
           "tmdb": {
-            "id": 936075,
+            "id": 101299,
             "media_type": "movie",
-            "release_date": "2026-04-22"
+            "release_date": "2013-11-15"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Spain on December 4, 2026",
+      "heading": "TOP Movies on Rakuten TV in Spain on December 5, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1685,10 +1903,10 @@
     },
     {
       "catalog_id": "amc.overall",
-      "heading": "TOP Overall (from Amazon Channels) on AMC+ in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on AMC+ in Spain on December 5, 2026",
       "category": "overall",
       "platform": "AMC+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1747,6 +1965,15 @@
         },
         {
           "rank": 7,
+          "title": "Summer of 1985",
+          "tmdb": {
+            "id": 326930,
+            "media_type": "tv",
+            "release_date": "2026-07-24"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Cat's Eyes",
           "tmdb": {
             "id": 222176,
@@ -1755,40 +1982,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Slither",
-          "tmdb": {
-            "id": 9035,
-            "media_type": "movie",
-            "release_date": "2006-03-31"
-          }
-        },
-        {
           "rank": 9,
-          "title": "825 Forest Road",
+          "title": "Holly Jolly Homicides",
           "tmdb": {
-            "id": 1282980,
-            "media_type": "movie",
-            "release_date": "2025-04-24"
+            "id": 308280,
+            "media_type": "tv",
+            "release_date": "2024-08-11"
           }
         },
         {
           "rank": 10,
-          "title": "Dawn of the Dead",
+          "title": "Serial Killer Wives",
           "tmdb": {
-            "id": 924,
-            "media_type": "movie",
-            "release_date": "2004-03-19"
+            "id": 256210,
+            "media_type": "tv",
+            "release_date": "2024-05-28"
           }
         }
       ]
     },
     {
       "catalog_id": "mgm.overall",
-      "heading": "TOP Overall (from Amazon Channels) on MGM in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on MGM in Spain on December 5, 2026",
       "category": "overall",
       "platform": "MGM",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1802,6 +2020,15 @@
         },
         {
           "rank": 2,
+          "title": "Treasure Island",
+          "tmdb": {
+            "id": 23956,
+            "media_type": "tv",
+            "release_date": "1978-10-08"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Institute",
           "tmdb": {
             "id": 253372,
@@ -1810,30 +2037,21 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Treasure Island",
-          "tmdb": {
-            "id": 333101,
-            "media_type": "tv",
-            "release_date": "2026-10-11"
-          }
-        },
-        {
           "rank": 4,
-          "title": "Teen Wolf",
-          "tmdb": {
-            "id": 34524,
-            "media_type": "tv",
-            "release_date": "2011-06-05"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Get Out",
           "tmdb": {
             "id": 1279493,
             "media_type": "movie",
             "release_date": "2026-06-18"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Teen Wolf",
+          "tmdb": {
+            "id": 34524,
+            "media_type": "tv",
+            "release_date": "2011-06-05"
           }
         },
         {
@@ -1847,24 +2065,6 @@
         },
         {
           "rank": 7,
-          "title": "The Westies",
-          "tmdb": {
-            "id": 286709,
-            "media_type": "tv",
-            "release_date": "2026-07-12"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Stargate Atlantis",
-          "tmdb": {
-            "id": 2290,
-            "media_type": "tv",
-            "release_date": "2004-07-15"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Earth Abides",
           "tmdb": {
             "id": 250308,
@@ -1873,22 +2073,40 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "The Westies",
+          "tmdb": {
+            "id": 286709,
+            "media_type": "tv",
+            "release_date": "2026-07-12"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Robin Hood",
           "tmdb": {
             "id": 4600,
             "media_type": "tv",
             "release_date": "2006-10-07"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Stargate Atlantis",
+          "tmdb": {
+            "id": 2290,
+            "media_type": "tv",
+            "release_date": "2004-07-15"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-channels.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Amazon Channels in Spain on December 5, 2026",
       "category": "overall",
       "platform": "Amazon Channels",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1902,15 +2120,6 @@
         },
         {
           "rank": 2,
-          "title": "The Chosen",
-          "tmdb": {
-            "id": 85077,
-            "media_type": "tv",
-            "release_date": "2019-04-21"
-          }
-        },
-        {
-          "rank": 3,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
@@ -1919,25 +2128,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Sueños de libertad",
+          "rank": 3,
+          "title": "The Chosen",
           "tmdb": {
-            "id": 239526,
+            "id": 85077,
             "media_type": "tv",
-            "release_date": "2024-02-25"
+            "release_date": "2019-04-21"
           }
         },
         {
-          "rank": 5,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Marshals",
           "tmdb": {
             "id": 290856,
@@ -1946,7 +2146,34 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Infamy",
+          "tmdb": {
+            "id": 315222,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Sueños de libertad",
+          "tmdb": {
+            "id": 239526,
+            "media_type": "tv",
+            "release_date": "2024-02-25"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
@@ -1955,40 +2182,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "El laberinto de las mariposas",
-          "tmdb": {
-            "id": 305487,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
           "rank": 9,
-          "title": "The Gilded Age",
+          "title": "12 12 12",
           "tmdb": {
-            "id": 81723,
+            "id": 254630,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2026-11-12"
           }
         },
         {
           "rank": 10,
-          "title": "Infamy",
+          "title": "Verity",
           "tmdb": {
-            "id": 315222,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
           }
         }
       ]
     },
     {
       "catalog_id": "crunchyroll.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Crunchyroll in Spain on December 5, 2026",
       "category": "overall",
       "platform": "Crunchyroll",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2002,29 +2220,29 @@
         },
         {
           "rank": 2,
-          "title": "A Returner's Magic Should Be Special",
-          "tmdb": {
-            "id": 230050,
-            "media_type": "tv",
-            "release_date": "2023-10-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Black Clover",
-          "tmdb": {
-            "id": 73223,
-            "media_type": "tv",
-            "release_date": "2017-10-03"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Apothecary Diaries",
           "tmdb": {
             "id": 220542,
             "media_type": "tv",
             "release_date": "2023-10-22"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Firefly Wedding",
+          "tmdb": {
+            "id": 320909,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Black Clover",
+          "tmdb": {
+            "id": 73223,
+            "media_type": "tv",
+            "release_date": "2017-10-03"
           }
         },
         {
@@ -2038,33 +2256,24 @@
         },
         {
           "rank": 6,
-          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "title": "A Returner's Magic Should Be Special",
           "tmdb": {
-            "id": 313346,
+            "id": 230050,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2023-10-08"
           }
         },
         {
           "rank": 7,
-          "title": "Firefly Wedding",
+          "title": "The Iceblade Sorcerer Shall Rule the World",
           "tmdb": {
-            "id": 320909,
+            "id": 200777,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2023-01-06"
           }
         },
         {
           "rank": 8,
-          "title": "The World's Strongest Witch",
-          "tmdb": {
-            "id": 321518,
-            "media_type": "tv",
-            "release_date": "2026-10-07"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Solo Leveling",
           "tmdb": {
             "id": 127532,
@@ -2073,22 +2282,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+          "rank": 9,
+          "title": "Please Excuse My Younger Brothers",
           "tmdb": {
-            "id": 313068,
+            "id": 307585,
             "media_type": "tv",
-            "release_date": "2026-10-05"
+            "release_date": "2026-07-04"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "tmdb": {
+            "id": 313346,
+            "media_type": "tv",
+            "release_date": "2026-10-07"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Spain on December 4, 2026",
+      "heading": "TOP Movies on SkyShowtime in Spain on December 5, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2102,42 +2320,15 @@
         },
         {
           "rank": 2,
-          "title": "The Infernal Machine",
+          "title": "Scary Movie",
           "tmdb": {
-            "id": 916605,
+            "id": 1273221,
             "media_type": "movie",
-            "release_date": "2022-09-23"
+            "release_date": "2026-06-03"
           }
         },
         {
           "rank": 3,
-          "title": "Brothers by Blood",
-          "tmdb": {
-            "id": 592656,
-            "media_type": "movie",
-            "release_date": "2021-01-22"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Significant Other",
-          "tmdb": {
-            "id": 901385,
-            "media_type": "movie",
-            "release_date": "2022-10-06"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Night Patrol",
-          "tmdb": {
-            "id": 1323625,
-            "media_type": "movie",
-            "release_date": "2026-01-16"
-          }
-        },
-        {
-          "rank": 6,
           "title": "King Ivory",
           "tmdb": {
             "id": 1155324,
@@ -2146,7 +2337,16 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "Night Patrol",
+          "tmdb": {
+            "id": 1323625,
+            "media_type": "movie",
+            "release_date": "2026-01-16"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Passenger",
           "tmdb": {
             "id": 1368314,
@@ -2155,12 +2355,30 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Stories Not to be Told",
+          "rank": 6,
+          "title": "The Infernal Machine",
           "tmdb": {
-            "id": 801860,
+            "id": 916605,
             "media_type": "movie",
-            "release_date": "2022-11-25"
+            "release_date": "2022-09-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Significant Other",
+          "tmdb": {
+            "id": 901385,
+            "media_type": "movie",
+            "release_date": "2022-10-06"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Brothers by Blood",
+          "tmdb": {
+            "id": 592656,
+            "media_type": "movie",
+            "release_date": "2021-01-22"
           }
         },
         {
@@ -2174,21 +2392,21 @@
         },
         {
           "rank": 10,
-          "title": "Little Fockers",
+          "title": "Stories Not to be Told",
           "tmdb": {
-            "id": 39451,
+            "id": 801860,
             "media_type": "movie",
-            "release_date": "2010-12-21"
+            "release_date": "2022-11-25"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Spain on December 4, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Spain on December 5, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2202,11 +2420,11 @@
         },
         {
           "rank": 2,
-          "title": "Sweetpea",
+          "title": "Marshals",
           "tmdb": {
-            "id": 218347,
+            "id": 290856,
             "media_type": "tv",
-            "release_date": "2024-10-10"
+            "release_date": "2026-03-01"
           }
         },
         {
@@ -2220,20 +2438,20 @@
         },
         {
           "rank": 4,
+          "title": "Sweetpea",
+          "tmdb": {
+            "id": 218347,
+            "media_type": "tv",
+            "release_date": "2024-10-10"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Dexter: Resurrection",
           "tmdb": {
             "id": 259909,
             "media_type": "tv",
             "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
           }
         },
         {
@@ -2247,15 +2465,6 @@
         },
         {
           "rank": 7,
-          "title": "Transplant",
-          "tmdb": {
-            "id": 99530,
-            "media_type": "tv",
-            "release_date": "2020-02-26"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Irrational",
           "tmdb": {
             "id": 217211,
@@ -2264,31 +2473,40 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Five Star Weekend",
+          "rank": 8,
+          "title": "Transplant",
           "tmdb": {
-            "id": 283151,
+            "id": 99530,
             "media_type": "tv",
-            "release_date": "2026-07-09"
+            "release_date": "2020-02-26"
           }
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "The Paper",
           "tmdb": {
             "id": 253941,
             "media_type": "tv",
             "release_date": "2025-09-04"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Five Star Weekend",
+          "tmdb": {
+            "id": 283151,
+            "media_type": "tv",
+            "release_date": "2026-07-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.overall",
-      "heading": "TOP Overall (from Amazon Channels) on SkyShowtime in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on SkyShowtime in Spain on December 5, 2026",
       "category": "overall",
       "platform": "SkyShowtime",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -2311,20 +2529,20 @@
         },
         {
           "rank": 3,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Marshals",
           "tmdb": {
             "id": 290856,
             "media_type": "tv",
             "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
           }
         },
         {
@@ -2385,28 +2603,28 @@
     },
     {
       "catalog_id": "lionsgate.overall",
-      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on Lionsgate+ in Spain on December 5, 2026",
       "category": "overall",
       "platform": "Lionsgate+",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Hunger Games: Catching Fire",
-          "tmdb": {
-            "id": 101299,
-            "media_type": "movie",
-            "release_date": "2013-11-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Hunger Games",
           "tmdb": {
             "id": 70160,
             "media_type": "movie",
             "release_date": "2012-03-12"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Hunger Games: Catching Fire",
+          "tmdb": {
+            "id": 101299,
+            "media_type": "movie",
+            "release_date": "2013-11-15"
           }
         },
         {
@@ -2429,17 +2647,17 @@
         },
         {
           "rank": 5,
-          "title": "The Divergent Series: Allegiant",
-          "tmdb": null
-        },
-        {
-          "rank": 6,
           "title": "Insurgent",
           "tmdb": {
             "id": 262500,
             "media_type": "movie",
             "release_date": "2015-03-18"
           }
+        },
+        {
+          "rank": 6,
+          "title": "The Divergent Series: Allegiant",
+          "tmdb": null
         },
         {
           "rank": 7,
@@ -2461,52 +2679,34 @@
         },
         {
           "rank": 9,
-          "title": "The White Princess",
+          "title": "Lone Survivor",
           "tmdb": {
-            "id": 70215,
-            "media_type": "tv",
-            "release_date": "2017-04-16"
+            "id": 193756,
+            "media_type": "movie",
+            "release_date": "2013-12-24"
           }
         },
         {
           "rank": 10,
-          "title": "The Rookie: Feds",
+          "title": "The White Queen",
           "tmdb": {
-            "id": 201992,
+            "id": 57092,
             "media_type": "tv",
-            "release_date": "2022-09-27"
+            "release_date": "2013-06-16"
           }
         }
       ]
     },
     {
       "catalog_id": "hayu.overall",
-      "heading": "TOP Overall (from Amazon Channels) on hayu in Spain on December 4, 2026",
+      "heading": "TOP Overall (from Amazon Channels) on hayu in Spain on December 5, 2026",
       "category": "overall",
       "platform": "hayu",
-      "date": "December 4, 2026",
+      "date": "December 5, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Real Housewives of New York City",
-          "tmdb": {
-            "id": 14808,
-            "media_type": "tv",
-            "release_date": "2008-03-04"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Below Deck",
-          "tmdb": {
-            "id": 50042,
-            "media_type": "tv",
-            "release_date": "2013-07-01"
-          }
-        },
-        {
-          "rank": 3,
           "title": "The Real Housewives of Salt Lake City",
           "tmdb": {
             "id": 110381,
@@ -2515,25 +2715,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Real Housewives of London",
+          "rank": 2,
+          "title": "The Real Housewives of New York City",
           "tmdb": {
-            "id": 275387,
+            "id": 14808,
             "media_type": "tv",
-            "release_date": "2025-08-18"
+            "release_date": "2008-03-04"
           }
         },
         {
-          "rank": 5,
-          "title": "The Real Housewives of Potomac",
-          "tmdb": {
-            "id": 65300,
-            "media_type": "tv",
-            "release_date": "2016-01-17"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "Southern Charm",
           "tmdb": {
             "id": 62185,
@@ -2542,18 +2733,45 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Below Deck",
+          "tmdb": {
+            "id": 50042,
+            "media_type": "tv",
+            "release_date": "2013-07-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Real Housewives of London",
+          "tmdb": {
+            "id": 275387,
+            "media_type": "tv",
+            "release_date": "2025-08-18"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Real Housewives of Potomac",
+          "tmdb": {
+            "id": 65300,
+            "media_type": "tv",
+            "release_date": "2016-01-17"
+          }
+        },
+        {
           "rank": 7,
+          "title": "The Real Housewives of NYC After Show",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
           "title": "The Real Housewives of Beverly Hills",
           "tmdb": {
             "id": 32390,
             "media_type": "tv",
             "release_date": "2010-10-14"
           }
-        },
-        {
-          "rank": 8,
-          "title": "The Real Housewives of NYC After Show",
-          "tmdb": null
         },
         {
           "rank": 9,
@@ -2566,11 +2784,11 @@
         },
         {
           "rank": 10,
-          "title": "Small Town Trouble: Texas",
+          "title": "Below Deck Mediterranean",
           "tmdb": {
-            "id": 332205,
+            "id": 66902,
             "media_type": "tv",
-            "release_date": "2026-11-18"
+            "release_date": "2016-05-03"
           }
         }
       ]
