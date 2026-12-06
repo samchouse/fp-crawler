@@ -1,20 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/armenia/",
-  "page_title": "TOP 10 on Streaming in Armenia on December 4, 2026",
+  "page_title": "TOP 10 on Streaming in Armenia on December 6, 2026",
   "region": "armenia",
-  "date": "December 4, 2026",
-  "scraped_at_utc": "2026-12-04T09:17:34.259172+00:00",
+  "date": "December 6, 2026",
+  "scraped_at_utc": "2026-12-06T22:30:01.174417+00:00",
   "charts": [
     {
       "catalog_id": "hbo-max.overall",
-      "heading": "TOP Overall on HBO Max in Armenia on December 4, 2026",
+      "heading": "TOP Overall on HBO Max in Armenia on December 6, 2026",
       "category": "overall",
       "platform": "HBO Max",
-      "date": "December 4, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Silent Night",
+          "tmdb": {
+            "id": 305245,
+            "media_type": "tv",
+            "release_date": "2026-11-13"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Gilded Age",
           "tmdb": {
             "id": 81723,
@@ -23,21 +32,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "The End of Oak Street",
           "tmdb": {
             "id": 1101383,
             "media_type": "movie",
             "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "YAGA",
-          "tmdb": {
-            "id": 314360,
-            "media_type": "tv",
-            "release_date": "2026-10-23"
           }
         },
         {
@@ -51,11 +51,11 @@
         },
         {
           "rank": 5,
-          "title": "Silent Night",
+          "title": "YAGA",
           "tmdb": {
-            "id": 305245,
+            "id": 314360,
             "media_type": "tv",
-            "release_date": "2026-11-13"
+            "release_date": "2026-10-23"
           }
         },
         {
@@ -69,6 +69,15 @@
         },
         {
           "rank": 7,
+          "title": "Crazy, Stupid, Love.",
+          "tmdb": {
+            "id": 50646,
+            "media_type": "movie",
+            "release_date": "2011-07-28"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Art of Deception",
           "tmdb": {
             "id": 335251,
@@ -77,7 +86,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Oobah: Scams for a Better Tomorrow",
           "tmdb": {
             "id": 341164,
@@ -86,31 +95,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Signs of a Psychopath",
-          "tmdb": {
-            "id": 108464,
-            "media_type": "tv",
-            "release_date": "2020-08-23"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Get Jiro",
+          "title": "One Battle After Another",
           "tmdb": {
-            "id": 231801,
-            "media_type": "tv",
-            "release_date": "2026-10-04"
+            "id": 1054867,
+            "media_type": "movie",
+            "release_date": "2025-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Armenia on December 4, 2026",
+      "heading": "TOP Movies on Apple TV in Armenia on December 6, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -142,24 +142,6 @@
         },
         {
           "rank": 4,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Snoopy Presents: 12 Days of Snoopy",
-          "tmdb": {
-            "id": 1780407,
-            "media_type": "movie",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 6,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -168,25 +150,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Eat Pray Love",
+          "tmdb": {
+            "id": 38167,
+            "media_type": "movie",
+            "release_date": "2010-08-12"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Ready Player One",
+          "tmdb": {
+            "id": 333339,
+            "media_type": "movie",
+            "release_date": "2018-03-28"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Spider-Man: Far from Home",
-          "tmdb": {
-            "id": 429617,
-            "media_type": "movie",
-            "release_date": "2019-06-28"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mad Max: Fury Road",
-          "tmdb": {
-            "id": 76341,
-            "media_type": "movie",
-            "release_date": "2015-05-13"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Proposal",
           "tmdb": {
             "id": 18240,
@@ -195,44 +177,53 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Sherlock Holmes",
+          "rank": 8,
+          "title": "Luck",
           "tmdb": {
-            "id": 10528,
+            "id": 585511,
             "media_type": "movie",
-            "release_date": "2009-12-23"
+            "release_date": "2022-08-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Spider-Man: Far from Home",
+          "tmdb": {
+            "id": 429617,
+            "media_type": "movie",
+            "release_date": "2019-06-28"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "tmdb": {
+            "id": 1780407,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Armenia on December 4, 2026",
+      "heading": "TOP TV Shows on Apple TV in Armenia on December 6, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 4, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Ted Lasso",
+          "title": "Nocturne",
           "tmdb": {
-            "id": 97546,
+            "id": 292741,
             "media_type": "tv",
-            "release_date": "2020-08-14"
+            "release_date": "2026-10-29"
           }
         },
         {
           "rank": 2,
-          "title": "Bad Monkey",
-          "tmdb": {
-            "id": 130853,
-            "media_type": "tv",
-            "release_date": "2024-08-13"
-          }
-        },
-        {
-          "rank": 3,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
@@ -241,12 +232,21 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Stick",
+          "rank": 3,
+          "title": "Ted Lasso",
           "tmdb": {
-            "id": 248830,
+            "id": 97546,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Silo",
+          "tmdb": {
+            "id": 125988,
+            "media_type": "tv",
+            "release_date": "2023-05-04"
           }
         },
         {
@@ -260,20 +260,20 @@
         },
         {
           "rank": 6,
-          "title": "Silo",
+          "title": "Bad Monkey",
           "tmdb": {
-            "id": 125988,
+            "id": 130853,
             "media_type": "tv",
-            "release_date": "2023-05-04"
+            "release_date": "2024-08-13"
           }
         },
         {
           "rank": 7,
-          "title": "Nocturne",
+          "title": "Stick",
           "tmdb": {
-            "id": 292741,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-10-29"
+            "release_date": "2025-06-03"
           }
         },
         {
@@ -287,43 +287,34 @@
         },
         {
           "rank": 9,
-          "title": "Severance",
+          "title": "Foundation",
           "tmdb": {
-            "id": 95396,
+            "id": 93740,
             "media_type": "tv",
-            "release_date": "2022-02-17"
+            "release_date": "2021-09-23"
           }
         },
         {
           "rank": 10,
-          "title": "The Morning Show",
+          "title": "Your Friends & Neighbors",
           "tmdb": {
-            "id": 90282,
+            "id": 241609,
             "media_type": "tv",
-            "release_date": "2019-11-01"
+            "release_date": "2025-04-10"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Armenia on December 4, 2026",
+      "heading": "TOP Movies on Apple TV Store in Armenia on December 6, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 4, 2026",
+      "date": "December 6, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Devil Wears Prada 2",
-          "tmdb": {
-            "id": 1314481,
-            "media_type": "movie",
-            "release_date": "2026-04-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -332,7 +323,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -341,52 +332,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Matrix",
-          "tmdb": {
-            "id": 603,
-            "media_type": "movie",
-            "release_date": "1999-03-31"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Despicable Me 4",
-          "tmdb": {
-            "id": 519182,
-            "media_type": "movie",
-            "release_date": "2024-06-20"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "American Wedding",
-          "tmdb": {
-            "id": 8273,
-            "media_type": "movie",
-            "release_date": "2003-08-01"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Cry Macho",
-          "tmdb": {
-            "id": 749274,
-            "media_type": "movie",
-            "release_date": "2021-09-16"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
@@ -395,12 +341,66 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 4,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Death of Stalin",
+          "tmdb": {
+            "id": 402897,
+            "media_type": "movie",
+            "release_date": "2017-10-20"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Holiday",
+          "tmdb": {
+            "id": 1581,
+            "media_type": "movie",
+            "release_date": "2006-12-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Score",
+          "tmdb": {
+            "id": 11371,
+            "media_type": "movie",
+            "release_date": "2001-07-13"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "tmdb": {
+            "id": 673,
+            "media_type": "movie",
+            "release_date": "2004-05-31"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
           }
         }
       ]
