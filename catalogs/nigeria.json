@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/nigeria/",
-  "page_title": "TOP 10 on Streaming in Nigeria on December 11, 2026",
+  "page_title": "TOP 10 on Streaming in Nigeria on December 12, 2026",
   "region": "nigeria",
-  "date": "December 11, 2026",
-  "scraped_at_utc": "2026-12-12T07:59:05.909438+00:00",
+  "date": "December 12, 2026",
+  "scraped_at_utc": "2026-12-13T06:12:43.195330+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Nigeria on December 11, 2026",
+      "heading": "TOP Movies on Netflix in Nigeria on December 12, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -24,8 +24,12 @@
         },
         {
           "rank": 2,
-          "title": "Jagun Jagun: The Warrior",
-          "tmdb": null
+          "title": "Bad Day",
+          "tmdb": {
+            "id": 1515392,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
         },
         {
           "rank": 3,
@@ -47,6 +51,11 @@
         },
         {
           "rank": 5,
+          "title": "Jagun Jagun: The Warrior",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
           "title": "Steps",
           "tmdb": {
             "id": 1595124,
@@ -55,7 +64,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Oversabi Aunty",
           "tmdb": {
             "id": 1594952,
@@ -64,21 +73,12 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Constantine",
-          "tmdb": {
-            "id": 561,
-            "media_type": "movie",
-            "release_date": "2005-02-08"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Secrets",
+          "title": "Proxies",
           "tmdb": {
-            "id": 1616675,
+            "id": 1623160,
             "media_type": "movie",
-            "release_date": "2026-11-29"
+            "release_date": "2026-12-11"
           }
         },
         {
@@ -103,14 +103,23 @@
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Nigeria on December 11, 2026",
+      "heading": "TOP TV Shows on Netflix in Nigeria on December 12, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Tyson Fury vs. Anthony Joshua",
+          "tmdb": {
+            "id": 1778790,
+            "media_type": "movie",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Lioness",
           "tmdb": {
             "id": 113962,
@@ -119,21 +128,12 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
             "media_type": "tv",
             "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
           }
         },
         {
@@ -147,20 +147,20 @@
         },
         {
           "rank": 5,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
+          }
+        },
+        {
+          "rank": 6,
           "title": "100 Days of Deception",
           "tmdb": {
             "id": 293607,
             "media_type": "tv",
             "release_date": "2026-10-10"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Riot",
-          "tmdb": {
-            "id": 338215,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
           }
         },
         {
@@ -174,11 +174,11 @@
         },
         {
           "rank": 8,
-          "title": "Pride and Prejudice",
+          "title": "The Riot",
           "tmdb": {
-            "id": 1457,
+            "id": 338215,
             "media_type": "tv",
-            "release_date": "1995-09-24"
+            "release_date": "2026-12-09"
           }
         },
         {
@@ -192,21 +192,21 @@
         },
         {
           "rank": 10,
-          "title": "Gift",
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 302987,
+            "id": 1457,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "1995-09-24"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Nigeria on December 11, 2026",
+      "heading": "TOP Movies on Amazon Prime in Nigeria on December 12, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -229,6 +229,15 @@
         },
         {
           "rank": 3,
+          "title": "Red One",
+          "tmdb": {
+            "id": 845781,
+            "media_type": "movie",
+            "release_date": "2024-10-31"
+          }
+        },
+        {
+          "rank": 4,
           "title": "The Mongoose",
           "tmdb": {
             "id": 1294189,
@@ -237,21 +246,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Checkmate",
           "tmdb": {
             "id": 356841,
             "media_type": "movie",
             "release_date": "2015-07-03"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Clashing Through the Snow",
-          "tmdb": {
-            "id": 1611767,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
           }
         },
         {
@@ -265,6 +265,15 @@
         },
         {
           "rank": 7,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Dirty Angels",
           "tmdb": {
             "id": 1043905,
@@ -273,7 +282,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Samaritan",
           "tmdb": {
             "id": 629176,
@@ -282,31 +291,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Tom Clancy's Without Remorse",
-          "tmdb": {
-            "id": 567189,
-            "media_type": "movie",
-            "release_date": "2021-04-30"
-          }
-        },
-        {
           "rank": 10,
-          "title": "A Working Man",
+          "title": "Hounds of War",
           "tmdb": {
-            "id": 1197306,
+            "id": 949484,
             "media_type": "movie",
-            "release_date": "2025-03-26"
+            "release_date": "2024-08-29"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Nigeria on December 11, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Nigeria on December 12, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 11, 2026",
+      "date": "December 12, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -320,15 +320,6 @@
         },
         {
           "rank": 2,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Blade Runner 2099",
           "tmdb": {
             "id": 171802,
@@ -337,21 +328,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Sacred Jewel",
+          "rank": 3,
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 258862,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2024-05-09"
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Nine to Six",
           "tmdb": {
             "id": 310209,
             "media_type": "tv",
             "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Sacred Jewel",
+          "tmdb": {
+            "id": 258862,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -383,20 +383,20 @@
         },
         {
           "rank": 9,
-          "title": "Beast Games",
+          "title": "Carrie",
           "tmdb": {
-            "id": 249522,
+            "id": 288673,
             "media_type": "tv",
-            "release_date": "2024-12-19"
+            "release_date": "2026-10-07"
           }
         },
         {
           "rank": 10,
-          "title": "The Terminal List",
+          "title": "Neagley",
           "tmdb": {
-            "id": 120911,
+            "id": 273207,
             "media_type": "tv",
-            "release_date": "2022-06-30"
+            "release_date": "2026-09-16"
           }
         }
       ]
