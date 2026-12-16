@@ -3,7 +3,7 @@
   "page_title": "TOP 10 on Streaming in Lithuania on December 15, 2026",
   "region": "lithuania",
   "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-15T12:17:04.428402+00:00",
+  "scraped_at_utc": "2026-12-16T07:35:18.270437+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
@@ -78,20 +78,20 @@
         },
         {
           "rank": 8,
-          "title": "Guarding Stars",
-          "tmdb": {
-            "id": 1551025,
-            "media_type": "movie",
-            "release_date": "2026-11-18"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Krampus",
           "tmdb": {
             "id": 287903,
             "media_type": "movie",
             "release_date": "2015-11-26"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Guarding Stars",
+          "tmdb": {
+            "id": 1551025,
+            "media_type": "movie",
+            "release_date": "2026-11-18"
           }
         },
         {
@@ -142,20 +142,20 @@
         },
         {
           "rank": 4,
-          "title": "Trinity",
-          "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 5,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
             "media_type": "tv",
             "release_date": "2025-07-21"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
           }
         },
         {
@@ -187,20 +187,20 @@
         },
         {
           "rank": 9,
-          "title": "Tyson Fury vs. Anthony Joshua",
+          "title": "Friends",
           "tmdb": {
-            "id": 1778790,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
+            "id": 1668,
+            "media_type": "tv",
+            "release_date": "1994-09-22"
           }
         },
         {
           "rank": 10,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "title": "Raw",
           "tmdb": {
-            "id": 336605,
+            "id": 4656,
             "media_type": "tv",
-            "release_date": "2026-12-09"
+            "release_date": "1993-01-11"
           }
         }
       ]
@@ -1235,9 +1235,9 @@
           "rank": 3,
           "title": "Doc",
           "tmdb": {
-            "id": 10042,
+            "id": 255055,
             "media_type": "tv",
-            "release_date": "2001-03-11"
+            "release_date": "2025-01-07"
           }
         },
         {

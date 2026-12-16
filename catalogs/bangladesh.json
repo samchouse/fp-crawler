@@ -3,7 +3,7 @@
   "page_title": "TOP 10 on Streaming in Bangladesh on December 15, 2026",
   "region": "bangladesh",
   "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-15T12:12:03.409897+00:00",
+  "scraped_at_utc": "2026-12-16T07:30:07.229304+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
@@ -96,11 +96,11 @@
         },
         {
           "rank": 10,
-          "title": "Mission: Impossible - The Final Reckoning",
+          "title": "DNK",
           "tmdb": {
-            "id": 575265,
+            "id": 1641520,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2026-11-12"
           }
         }
       ]
@@ -142,20 +142,20 @@
         },
         {
           "rank": 4,
-          "title": "MTV Roadies",
-          "tmdb": {
-            "id": 8426,
-            "media_type": "tv",
-            "release_date": "2003-11-03"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Tantara",
           "tmdb": {
             "id": 256726,
             "media_type": "tv",
             "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Raw",
+          "tmdb": {
+            "id": 4656,
+            "media_type": "tv",
+            "release_date": "1993-01-11"
           }
         },
         {
@@ -169,20 +169,15 @@
         },
         {
           "rank": 7,
-          "title": "Roktofolok",
+          "title": "MTV Roadies",
           "tmdb": {
-            "id": 312895,
+            "id": 8426,
             "media_type": "tv",
-            "release_date": "2026-05-01"
+            "release_date": "2003-11-03"
           }
         },
         {
           "rank": 8,
-          "title": "WWE Wrestlepalooza",
-          "tmdb": null
-        },
-        {
-          "rank": 9,
           "title": "Pride and Prejudice",
           "tmdb": {
             "id": 288672,
@@ -191,12 +186,21 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Great Indian Kapil Show",
+          "rank": 9,
+          "title": "Roktofolok",
           "tmdb": {
-            "id": 247769,
+            "id": 312895,
             "media_type": "tv",
-            "release_date": "2024-03-30"
+            "release_date": "2026-05-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
           }
         }
       ]

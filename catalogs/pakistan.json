@@ -3,7 +3,7 @@
   "page_title": "TOP 10 on Streaming in Pakistan on December 15, 2026",
   "region": "pakistan",
   "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-15T12:19:08.671240+00:00",
+  "scraped_at_utc": "2026-12-16T07:37:26.581182+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
@@ -33,15 +33,6 @@
         },
         {
           "rank": 3,
-          "title": "Scene",
-          "tmdb": {
-            "id": 1402181,
-            "media_type": "movie",
-            "release_date": "2026-11-05"
-          }
-        },
-        {
-          "rank": 4,
           "title": "John Doe",
           "tmdb": {
             "id": 1655020,
@@ -50,12 +41,21 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Bad Day",
           "tmdb": {
             "id": 1515392,
             "media_type": "movie",
             "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Scene",
+          "tmdb": {
+            "id": 1402181,
+            "media_type": "movie",
+            "release_date": "2026-11-05"
           }
         },
         {
@@ -69,20 +69,20 @@
         },
         {
           "rank": 7,
-          "title": "Mission: Impossible - The Final Reckoning",
-          "tmdb": {
-            "id": 575265,
-            "media_type": "movie",
-            "release_date": "2025-05-17"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
             "media_type": "movie",
             "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Mission: Impossible - The Final Reckoning",
+          "tmdb": {
+            "id": 575265,
+            "media_type": "movie",
+            "release_date": "2025-05-17"
           }
         },
         {
@@ -142,11 +142,11 @@
         },
         {
           "rank": 4,
-          "title": "MTV Roadies",
+          "title": "Tantara",
           "tmdb": {
-            "id": 8426,
+            "id": 256726,
             "media_type": "tv",
-            "release_date": "2003-11-03"
+            "release_date": "2026-12-11"
           }
         },
         {
@@ -160,11 +160,11 @@
         },
         {
           "rank": 6,
-          "title": "Tantara",
+          "title": "Raw",
           "tmdb": {
-            "id": 256726,
+            "id": 4656,
             "media_type": "tv",
-            "release_date": "2026-12-11"
+            "release_date": "1993-01-11"
           }
         },
         {
@@ -178,8 +178,12 @@
         },
         {
           "rank": 8,
-          "title": "WWE Wrestlepalooza",
-          "tmdb": null
+          "title": "MTV Roadies",
+          "tmdb": {
+            "id": 8426,
+            "media_type": "tv",
+            "release_date": "2003-11-03"
+          }
         },
         {
           "rank": 9,
@@ -192,11 +196,11 @@
         },
         {
           "rank": 10,
-          "title": "The Great Indian Kapil Show",
+          "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
-            "id": 247769,
+            "id": 270596,
             "media_type": "tv",
-            "release_date": "2024-03-30"
+            "release_date": "2026-12-10"
           }
         }
       ]

@@ -3,7 +3,7 @@
   "page_title": "TOP 10 on Streaming in Mozambique on December 15, 2026",
   "region": "mozambique",
   "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-15T12:18:09.355795+00:00",
+  "scraped_at_utc": "2026-12-16T07:36:25.470236+00:00",
   "charts": [
     {
       "catalog_id": "apple-tv.movies",
@@ -235,9 +235,9 @@
           "rank": 3,
           "title": "Lilo & Stitch",
           "tmdb": {
-            "id": 552524,
+            "id": 11544,
             "media_type": "movie",
-            "release_date": "2025-05-17"
+            "release_date": "2002-06-21"
           }
         },
         {
