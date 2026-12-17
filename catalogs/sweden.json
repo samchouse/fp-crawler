@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/sweden/",
-  "page_title": "TOP 10 on Streaming in Sweden on December 13, 2026",
+  "page_title": "TOP 10 on Streaming in Sweden on December 17, 2026",
   "region": "sweden",
-  "date": "December 13, 2026",
-  "scraped_at_utc": "2026-12-14T06:03:44.267878+00:00",
+  "date": "December 17, 2026",
+  "scraped_at_utc": "2026-12-17T20:07:28.090813+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Netflix in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -33,42 +33,24 @@
         },
         {
           "rank": 3,
-          "title": "The Christmas Switch",
+          "title": "A Deadly Affair: The Pamela Smart Story",
           "tmdb": {
-            "id": 1757174,
+            "id": 1831555,
             "media_type": "movie",
-            "release_date": "2026-11-12"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 4,
-          "title": "Spider-Man: Brand New Day",
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 969681,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2026-07-29"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 5,
-          "title": "The Grinch",
-          "tmdb": {
-            "id": 360920,
-            "media_type": "movie",
-            "release_date": "2018-11-08"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "In a Holidaze",
-          "tmdb": {
-            "id": 1588626,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -77,53 +59,62 @@
           }
         },
         {
+          "rank": 6,
+          "title": "The Christmas Switch",
+          "tmdb": {
+            "id": 1757174,
+            "media_type": "movie",
+            "release_date": "2026-11-12"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Intern",
+          "tmdb": {
+            "id": 257211,
+            "media_type": "movie",
+            "release_date": "2015-09-23"
+          }
+        },
+        {
           "rank": 8,
+          "title": "The Grinch",
+          "tmdb": {
+            "id": 360920,
+            "media_type": "movie",
+            "release_date": "2018-11-08"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Guarding Stars",
           "tmdb": {
             "id": 1551025,
             "media_type": "movie",
             "release_date": "2026-11-18"
           }
-        },
-        {
-          "rank": 9,
-          "title": "The Holiday",
-          "tmdb": {
-            "id": 1581,
-            "media_type": "movie",
-            "release_date": "2006-12-05"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "How the Grinch Stole Christmas",
-          "tmdb": {
-            "id": 8871,
-            "media_type": "movie",
-            "release_date": "2000-11-17"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on Netflix in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Tyson Fury vs. Anthony Joshua",
-          "tmdb": {
-            "id": 1778790,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
             "id": 270596,
@@ -132,34 +123,16 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 1457,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "1995-09-24"
+            "release_date": "2026-12-03"
           }
         },
         {
-          "rank": 4,
-          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-          "tmdb": {
-            "id": 336605,
-            "media_type": "tv",
-            "release_date": "2026-12-09"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Trinity",
-          "tmdb": {
-            "id": 294607,
-            "media_type": "tv",
-            "release_date": "2026-12-01"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -168,12 +141,39 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Always on Call",
           "tmdb": {
             "id": 338930,
             "media_type": "tv",
             "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+          "tmdb": {
+            "id": 336605,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Åre Murders",
+          "tmdb": {
+            "id": 224021,
+            "media_type": "tv",
+            "release_date": "2025-02-06"
           }
         },
         {
@@ -196,21 +196,21 @@
         },
         {
           "rank": 10,
-          "title": "The Riot",
+          "title": "The Trials of Karen Read",
           "tmdb": {
-            "id": 338215,
+            "id": 340615,
             "media_type": "tv",
-            "release_date": "2026-12-09"
+            "release_date": "2026-11-23"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Sweden on December 13, 2026",
+      "heading": "TOP Kids Movies on Netflix in Sweden on December 17, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -233,6 +233,15 @@
         },
         {
           "rank": 3,
+          "title": "Pettson and Findus: The Best Christmas Ever",
+          "tmdb": {
+            "id": 423516,
+            "media_type": "movie",
+            "release_date": "2016-11-03"
+          }
+        },
+        {
+          "rank": 4,
           "title": "How the Grinch Stole Christmas",
           "tmdb": {
             "id": 8871,
@@ -241,16 +250,16 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Dog Man",
+          "rank": 5,
+          "title": "Mamma Moo Finds Her Way Home",
           "tmdb": {
-            "id": 774370,
+            "id": 856470,
             "media_type": "movie",
-            "release_date": "2025-01-24"
+            "release_date": "2021-08-22"
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "The Christmas Chronicles",
           "tmdb": {
             "id": 527435,
@@ -259,30 +268,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Steps",
+          "rank": 7,
+          "title": "Dog Man",
           "tmdb": {
-            "id": 1595124,
+            "id": 774370,
             "media_type": "movie",
-            "release_date": "2026-11-20"
+            "release_date": "2025-01-24"
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "The Polar Express",
           "tmdb": {
             "id": 5255,
             "media_type": "movie",
             "release_date": "2004-11-10"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "That Christmas",
-          "tmdb": {
-            "id": 645757,
-            "media_type": "movie",
-            "release_date": "2024-11-27"
           }
         },
         {
@@ -296,21 +296,21 @@
         },
         {
           "rank": 10,
-          "title": "Elf",
+          "title": "Steps",
           "tmdb": {
-            "id": 10719,
+            "id": 1595124,
             "media_type": "movie",
-            "release_date": "2003-11-07"
+            "release_date": "2026-11-20"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Sweden on December 13, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in Sweden on December 17, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -333,6 +333,24 @@
         },
         {
           "rank": 3,
+          "title": "Sunshine Girls",
+          "tmdb": {
+            "id": 331822,
+            "media_type": "tv",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "CoComelon Lane",
+          "tmdb": {
+            "id": 209710,
+            "media_type": "tv",
+            "release_date": "2023-11-17"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Doozie's Doghouse",
           "tmdb": {
             "id": 336478,
@@ -341,30 +359,12 @@
           }
         },
         {
-          "rank": 4,
-          "title": "The Boss Baby: Christmas Bonus",
-          "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-          "tmdb": {
-            "id": 1802674,
-            "media_type": "movie",
-            "release_date": "2026-10-20"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Gabby's Dollhouse",
+          "title": "Salish & Jordan Matter",
           "tmdb": {
-            "id": 111474,
+            "id": 318906,
             "media_type": "tv",
-            "release_date": "2021-01-05"
+            "release_date": "2026-04-11"
           }
         },
         {
@@ -378,39 +378,39 @@
         },
         {
           "rank": 8,
-          "title": "Salish & Jordan Matter",
+          "title": "Gabby's Dollhouse",
           "tmdb": {
-            "id": 318906,
+            "id": 111474,
             "media_type": "tv",
-            "release_date": "2026-04-11"
+            "release_date": "2021-01-05"
           }
         },
         {
           "rank": 9,
+          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
+          "tmdb": {
+            "id": 1802674,
+            "media_type": "movie",
+            "release_date": "2026-10-20"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Lilla Spöket Laban",
           "tmdb": {
             "id": 57028,
             "media_type": "tv",
             "release_date": "2006-11-17"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Danny Go!",
-          "tmdb": {
-            "id": 258124,
-            "media_type": "tv",
-            "release_date": "2019-08-21"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Sweden on December 13, 2026",
+      "heading": "TOP Movies on HBO Max in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -424,24 +424,6 @@
         },
         {
           "rank": 2,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Gladiator II",
-          "tmdb": {
-            "id": 558449,
-            "media_type": "movie",
-            "release_date": "2024-11-13"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -450,43 +432,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Practical Magic",
+          "rank": 3,
+          "title": "Dune",
           "tmdb": {
-            "id": 6435,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "1998-10-16"
+            "release_date": "2021-09-15"
           }
         },
         {
-          "rank": 6,
-          "title": "The End of Oak Street",
-          "tmdb": {
-            "id": 1101383,
-            "media_type": "movie",
-            "release_date": "2026-08-12"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Journey 2: The Mysterious Island",
-          "tmdb": {
-            "id": 72545,
-            "media_type": "movie",
-            "release_date": "2012-01-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Polar Express",
-          "tmdb": {
-            "id": 5255,
-            "media_type": "movie",
-            "release_date": "2004-11-10"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Journey to the Center of the Earth",
           "tmdb": {
             "id": 88751,
@@ -495,44 +450,71 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Miss Christmas",
+          "rank": 5,
+          "title": "Gladiator II",
           "tmdb": {
-            "id": 474974,
+            "id": 558449,
             "media_type": "movie",
-            "release_date": "2017-11-05"
+            "release_date": "2024-11-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Journey 2: The Mysterious Island",
+          "tmdb": {
+            "id": 72545,
+            "media_type": "movie",
+            "release_date": "2012-01-19"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Practical Magic",
+          "tmdb": {
+            "id": 6435,
+            "media_type": "movie",
+            "release_date": "1998-10-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The End of Oak Street",
+          "tmdb": {
+            "id": 1101383,
+            "media_type": "movie",
+            "release_date": "2026-08-12"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "On the 12th Date of Christmas",
+          "tmdb": {
+            "id": 737778,
+            "media_type": "movie",
+            "release_date": "2020-11-01"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on HBO Max in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Gunde & Ferry",
-          "tmdb": {
-            "id": 331461,
-            "media_type": "tv",
-            "release_date": "2026-09-24"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Strike",
           "tmdb": {
             "id": 72748,
@@ -541,16 +523,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "90 Day Fiancé: The Other Way",
-          "tmdb": {
-            "id": 90046,
-            "media_type": "tv",
-            "release_date": "2019-06-03"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 2,
           "title": "Border Control: Sweden",
           "tmdb": {
             "id": 210062,
@@ -559,7 +532,48 @@
           }
         },
         {
+          "rank": 3,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Kompani Svan",
+          "tmdb": null
+        },
+        {
+          "rank": 5,
+          "title": "Gold Rush",
+          "tmdb": {
+            "id": 34634,
+            "media_type": "tv",
+            "release_date": "2010-12-03"
+          }
+        },
+        {
           "rank": 6,
+          "title": "90 Day Fiancé: The Other Way",
+          "tmdb": {
+            "id": 90046,
+            "media_type": "tv",
+            "release_date": "2019-06-03"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Gunde & Ferry",
+          "tmdb": {
+            "id": 331461,
+            "media_type": "tv",
+            "release_date": "2026-09-24"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Polisjakt Sverige",
           "tmdb": {
             "id": 335566,
@@ -568,145 +582,27 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
+          "title": "This Is Your Fridge",
+          "tmdb": null
+        },
+        {
+          "rank": 10,
           "title": "Wahlgrens Värld",
           "tmdb": {
             "id": 68757,
             "media_type": "tv",
             "release_date": "2016-10-06"
           }
-        },
-        {
-          "rank": 8,
-          "title": "90 Day: Hunt For Love",
-          "tmdb": {
-            "id": 290564,
-            "media_type": "tv",
-            "release_date": "2025-05-26"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Kompani Svan",
-          "tmdb": null
-        },
-        {
-          "rank": 10,
-          "title": "Georgie & Mandy's First Marriage",
-          "tmdb": {
-            "id": 243875,
-            "media_type": "tv",
-            "release_date": "2024-10-17"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in Sweden on December 13, 2026",
-      "category": "overall",
-      "platform": "Disney+",
-      "date": "December 13, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 65282,
-            "media_type": "tv",
-            "release_date": "2013-03-22"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Home Alone 2: Lost in New York",
-          "tmdb": {
-            "id": 772,
-            "media_type": "movie",
-            "release_date": "1992-11-15"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Dog Stars",
-          "tmdb": {
-            "id": 1384216,
-            "media_type": "movie",
-            "release_date": "2026-08-26"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-          "tmdb": {
-            "id": 1519780,
-            "media_type": "movie",
-            "release_date": "2026-12-04"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Dasher",
-          "tmdb": {
-            "id": 1817736,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Kraken",
-          "tmdb": {
-            "id": 1110034,
-            "media_type": "movie",
-            "release_date": "2026-02-06"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Family Guy The Peter Clause",
-          "tmdb": {
-            "id": 1827764,
-            "media_type": "movie",
-            "release_date": "2026-11-30"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Mickey's Home Alone",
-          "tmdb": {
-            "id": 1715686,
-            "media_type": "movie",
-            "release_date": "2026-11-26"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "The Santa Clause",
-          "tmdb": {
-            "id": 11395,
-            "media_type": "movie",
-            "release_date": "1994-11-11"
-          }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Disney+ in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -729,51 +625,6 @@
         },
         {
           "rank": 3,
-          "title": "The Dog Stars",
-          "tmdb": {
-            "id": 1384216,
-            "media_type": "movie",
-            "release_date": "2026-08-26"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Frozen",
-          "tmdb": {
-            "id": 109445,
-            "media_type": "movie",
-            "release_date": "2013-11-20"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-          "tmdb": {
-            "id": 1519780,
-            "media_type": "movie",
-            "release_date": "2026-12-04"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Dasher",
-          "tmdb": {
-            "id": 1817736,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Fantastic 4: First Steps",
           "tmdb": {
             "id": 617126,
@@ -782,53 +633,80 @@
           }
         },
         {
-          "rank": 9,
-          "title": "How the Grinch Stole Christmas",
+          "rank": 4,
+          "title": "Avengers: Endgame",
           "tmdb": {
-            "id": 8871,
+            "id": 299534,
             "media_type": "movie",
-            "release_date": "2000-11-17"
+            "release_date": "2019-04-24"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Thunderbolts*",
+          "tmdb": {
+            "id": 986056,
+            "media_type": "movie",
+            "release_date": "2025-04-30"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Frozen",
+          "tmdb": {
+            "id": 109445,
+            "media_type": "movie",
+            "release_date": "2013-11-20"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Avengers: Infinity War",
+          "tmdb": {
+            "id": 299536,
+            "media_type": "movie",
+            "release_date": "2018-04-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Dog Stars",
+          "tmdb": {
+            "id": 1384216,
+            "media_type": "movie",
+            "release_date": "2026-08-26"
           }
         },
         {
           "rank": 10,
-          "title": "Home Alone 3",
+          "title": "Deadpool & Wolverine",
           "tmdb": {
-            "id": 9714,
+            "id": 533535,
             "media_type": "movie",
-            "release_date": "1997-12-12"
+            "release_date": "2024-07-24"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on Disney+ in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Kardashians",
-          "tmdb": {
-            "id": 154521,
-            "media_type": "tv",
-            "release_date": "2022-04-14"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -837,25 +715,25 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
+          }
+        },
+        {
           "rank": 4,
-          "title": "Tracker",
-          "tmdb": {
-            "id": 211288,
-            "media_type": "tv",
-            "release_date": "2024-02-11"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Scrubs",
-          "tmdb": {
-            "id": 4556,
-            "media_type": "tv",
-            "release_date": "2001-10-02"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
@@ -864,12 +742,30 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 5,
+          "title": "Tracker",
+          "tmdb": {
+            "id": 211288,
+            "media_type": "tv",
+            "release_date": "2024-02-11"
+          }
+        },
+        {
+          "rank": 6,
           "title": "VisionQuest",
           "tmdb": {
             "id": 213375,
             "media_type": "tv",
             "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Overkill: What Happened to Todd Stermer?",
+          "tmdb": {
+            "id": 345210,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
           }
         },
         {
@@ -883,11 +779,11 @@
         },
         {
           "rank": 9,
-          "title": "Overkill: What Happened to Todd Stermer?",
+          "title": "Scrubs",
           "tmdb": {
-            "id": 345210,
+            "id": 4556,
             "media_type": "tv",
-            "release_date": "2026-12-09"
+            "release_date": "2001-10-02"
           }
         },
         {
@@ -903,10 +799,10 @@
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Sweden on December 13, 2026",
+      "heading": "TOP Overall on Amazon Prime in Sweden on December 17, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -920,33 +816,6 @@
         },
         {
           "rank": 2,
-          "title": "The Man with the Bag",
-          "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Blade Runner 2099",
-          "tmdb": {
-            "id": 171802,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
@@ -955,12 +824,39 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Clashing Through the Snow",
+          "rank": 3,
+          "title": "Blade Runner 2099",
           "tmdb": {
-            "id": 1611767,
+            "id": 171802,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
             "media_type": "movie",
-            "release_date": "2026-11-11"
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Beast",
+          "tmdb": {
+            "id": 1185344,
+            "media_type": "movie",
+            "release_date": "2026-10-08"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Off Campus",
+          "tmdb": {
+            "id": 273240,
+            "media_type": "tv",
+            "release_date": "2026-05-13"
           }
         },
         {
@@ -974,15 +870,6 @@
         },
         {
           "rank": 8,
-          "title": "Off Campus",
-          "tmdb": {
-            "id": 273240,
-            "media_type": "tv",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Campus Drivers",
           "tmdb": {
             "id": 303044,
@@ -991,22 +878,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Red One",
+          "rank": 9,
+          "title": "Clashing Through the Snow",
           "tmdb": {
-            "id": 845781,
+            "id": 1611767,
             "media_type": "movie",
-            "release_date": "2024-10-31"
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Old Guy",
+          "tmdb": {
+            "id": 1077782,
+            "media_type": "movie",
+            "release_date": "2024-12-13"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Amazon Prime in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1029,15 +925,6 @@
         },
         {
           "rank": 3,
-          "title": "Clashing Through the Snow",
-          "tmdb": {
-            "id": 1611767,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Weight",
           "tmdb": {
             "id": 1433583,
@@ -1046,25 +933,16 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
           "rank": 5,
-          "title": "Red One",
-          "tmdb": {
-            "id": 845781,
-            "media_type": "movie",
-            "release_date": "2024-10-31"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Love Actually",
-          "tmdb": {
-            "id": 508,
-            "media_type": "movie",
-            "release_date": "2003-09-07"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Old Guy",
           "tmdb": {
             "id": 1077782,
@@ -1073,7 +951,34 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Red One",
+          "tmdb": {
+            "id": 845781,
+            "media_type": "movie",
+            "release_date": "2024-10-31"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Love Actually",
+          "tmdb": {
+            "id": 508,
+            "media_type": "movie",
+            "release_date": "2003-09-07"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Kissing Is the Easy Part",
           "tmdb": {
             "id": 1515615,
@@ -1082,53 +987,26 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
             "media_type": "movie",
             "release_date": "2023-11-15"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Blade Runner 2099",
-          "tmdb": {
-            "id": 171802,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
@@ -1137,7 +1015,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "tmdb": {
+            "id": 84773,
+            "media_type": "tv",
+            "release_date": "2022-09-01"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Blade Runner 2099",
+          "tmdb": {
+            "id": 171802,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Off Campus",
           "tmdb": {
             "id": 273240,
@@ -1146,7 +1051,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Campus Drivers",
           "tmdb": {
             "id": 303044,
@@ -1155,7 +1060,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "The Terminal List",
           "tmdb": {
             "id": 120911,
@@ -1164,7 +1069,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Reacher",
           "tmdb": {
             "id": 108978,
@@ -1173,21 +1078,12 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Neagley",
           "tmdb": {
             "id": 273207,
             "media_type": "tv",
             "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Last One Laughing: Sweden - Halloween Special",
-          "tmdb": {
-            "id": 303397,
-            "media_type": "tv",
-            "release_date": "2025-10-31"
           }
         },
         {
@@ -1203,10 +1099,10 @@
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Apple TV in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1292,34 +1188,25 @@
         },
         {
           "rank": 10,
-          "title": "Mad Max: Fury Road",
+          "title": "Matchbox the Movie",
           "tmdb": {
-            "id": 76341,
+            "id": 1148365,
             "media_type": "movie",
-            "release_date": "2015-05-13"
+            "release_date": "2026-10-05"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on Apple TV in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "tmdb": {
-            "id": 292741,
-            "media_type": "tv",
-            "release_date": "2026-10-29"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1328,25 +1215,25 @@
           }
         },
         {
-          "rank": 3,
-          "title": "12 12 12",
+          "rank": 2,
+          "title": "Stick",
           "tmdb": {
-            "id": 254630,
+            "id": 248830,
             "media_type": "tv",
-            "release_date": "2026-11-12"
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Nocturne",
+          "tmdb": {
+            "id": 292741,
+            "media_type": "tv",
+            "release_date": "2026-10-29"
           }
         },
         {
           "rank": 4,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
@@ -1355,12 +1242,21 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Stick",
+          "rank": 5,
+          "title": "Timberlake",
           "tmdb": {
-            "id": 248830,
+            "id": 343253,
             "media_type": "tv",
-            "release_date": "2025-06-03"
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "12 12 12",
+          "tmdb": {
+            "id": 254630,
+            "media_type": "tv",
+            "release_date": "2026-11-12"
           }
         },
         {
@@ -1403,10 +1299,10 @@
     },
     {
       "catalog_id": "amazon.movies",
-      "heading": "TOP Movies on Amazon in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Amazon in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Amazon",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1420,6 +1316,15 @@
         },
         {
           "rank": 2,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1428,7 +1333,25 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Street Fighter",
+          "tmdb": {
+            "id": 1153576,
+            "media_type": "movie",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
@@ -1437,25 +1360,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Home Alone",
-          "tmdb": {
-            "id": 771,
-            "media_type": "movie",
-            "release_date": "1990-11-16"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Obsession",
-          "tmdb": {
-            "id": 1339713,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -1464,7 +1369,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Pride & Prejudice",
           "tmdb": {
             "id": 4348,
@@ -1473,180 +1378,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Violent Night",
-          "tmdb": {
-            "id": 899112,
-            "media_type": "movie",
-            "release_date": "2022-11-30"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Verity",
-          "tmdb": {
-            "id": 1283515,
-            "media_type": "movie",
-            "release_date": "2026-09-30"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Sweden on December 13, 2026",
-      "category": "movies",
-      "platform": "Apple TV Store",
-      "date": "December 13, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Jurassic World",
-          "tmdb": {
-            "id": 135397,
-            "media_type": "movie",
-            "release_date": "2015-06-06"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Bourne Ultimatum",
-          "tmdb": {
-            "id": 2503,
-            "media_type": "movie",
-            "release_date": "2007-08-03"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Invite",
-          "tmdb": {
-            "id": 950028,
-            "media_type": "movie",
-            "release_date": "2026-06-25"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "De Gaulle: Résistance",
-          "tmdb": {
-            "id": 1165366,
-            "media_type": "movie",
-            "release_date": "2026-06-03"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Sweden on December 13, 2026",
-      "category": "movies",
-      "platform": "Google",
-      "date": "December 13, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Resident Evil",
-          "tmdb": {
-            "id": 1423191,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Obsession",
           "tmdb": {
             "id": 1339713,
@@ -1655,16 +1387,89 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Other Mommy",
+          "rank": 10,
+          "title": "Colony",
           "tmdb": {
-            "id": 1400837,
+            "id": 1375646,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2026-05-21"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "apple-tv-store.movies",
+      "heading": "TOP Movies on Apple TV Store in Sweden on December 17, 2026",
+      "category": "movies",
+      "platform": "Apple TV Store",
+      "date": "December 17, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Wicked",
+          "tmdb": {
+            "id": 402431,
+            "media_type": "movie",
+            "release_date": "2024-11-20"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Venom",
+          "tmdb": {
+            "id": 335983,
+            "media_type": "movie",
+            "release_date": "2018-09-28"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
           }
         },
         {
           "rank": 7,
+          "title": "Batman: Knightfall Part 2: Knightquest",
+          "tmdb": {
+            "id": 1389765,
+            "media_type": "movie",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -1673,40 +1478,131 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "De Gaulle: Résistance",
+          "tmdb": {
+            "id": 1165366,
+            "media_type": "movie",
+            "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Verity",
           "tmdb": {
             "id": 1283515,
             "media_type": "movie",
             "release_date": "2026-09-30"
           }
-        },
+        }
+      ]
+    },
+    {
+      "catalog_id": "google.movies",
+      "heading": "TOP Movies on Google in Sweden on December 17, 2026",
+      "category": "movies",
+      "platform": "Google",
+      "date": "December 17, 2026",
+      "title_count": 10,
+      "entries": [
         {
-          "rank": 9,
-          "title": "Home Alone",
+          "rank": 1,
+          "title": "The Odyssey",
           "tmdb": {
-            "id": 771,
+            "id": 1368337,
             "media_type": "movie",
-            "release_date": "1990-11-16"
+            "release_date": "2026-07-15"
           }
         },
         {
-          "rank": 10,
+          "rank": 2,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+          "tmdb": {
+            "id": 695721,
+            "media_type": "movie",
+            "release_date": "2023-11-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Resident Evil",
+          "tmdb": {
+            "id": 1423191,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Obsession",
+          "tmdb": {
+            "id": 1339713,
+            "media_type": "movie",
+            "release_date": "2026-05-13"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Backrooms",
           "tmdb": {
             "id": 1083381,
             "media_type": "movie",
             "release_date": "2026-05-27"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb": {
+            "id": 969681,
+            "media_type": "movie",
+            "release_date": "2026-07-29"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Pride & Prejudice",
+          "tmdb": {
+            "id": 4348,
+            "media_type": "movie",
+            "release_date": "2005-09-16"
+          }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Rakuten TV in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1729,6 +1625,24 @@
         },
         {
           "rank": 3,
+          "title": "Clayface",
+          "tmdb": {
+            "id": 1400940,
+            "media_type": "movie",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "By Any Means",
+          "tmdb": {
+            "id": 1380417,
+            "media_type": "movie",
+            "release_date": "2026-09-02"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1737,30 +1651,12 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 6,
           "title": "Fall 2: Deadpoint",
           "tmdb": {
             "id": 1101412,
             "media_type": "movie",
             "release_date": "2026-09-01"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Colony",
-          "tmdb": {
-            "id": 1375646,
-            "media_type": "movie",
-            "release_date": "2026-05-21"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Social Reckoning",
-          "tmdb": {
-            "id": 1281331,
-            "media_type": "movie",
-            "release_date": "2026-10-07"
           }
         },
         {
@@ -1774,11 +1670,11 @@
         },
         {
           "rank": 8,
-          "title": "Clayface",
+          "title": "Colony",
           "tmdb": {
-            "id": 1400940,
+            "id": 1375646,
             "media_type": "movie",
-            "release_date": "2026-10-19"
+            "release_date": "2026-05-21"
           }
         },
         {
@@ -1803,14 +1699,23 @@
     },
     {
       "catalog_id": "viaplay.movies",
-      "heading": "TOP Movies on Viaplay in Sweden on December 13, 2026",
+      "heading": "TOP Movies on Viaplay in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "Viaplay",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Warfare",
+          "tmdb": {
+            "id": 1241436,
+            "media_type": "movie",
+            "release_date": "2025-04-09"
+          }
+        },
+        {
+          "rank": 2,
           "title": "A Working Man",
           "tmdb": {
             "id": 1197306,
@@ -1819,7 +1724,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Tinsel Town",
           "tmdb": {
             "id": 1430593,
@@ -1828,7 +1733,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Stockholm Östra",
           "tmdb": {
             "id": 86983,
@@ -1837,7 +1742,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Dear Santa",
           "tmdb": {
             "id": 1097870,
@@ -1846,43 +1751,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Shadow Force",
-          "tmdb": {
-            "id": 757725,
-            "media_type": "movie",
-            "release_date": "2025-05-01"
-          }
-        },
-        {
           "rank": 6,
-          "title": "No Time to Die",
-          "tmdb": {
-            "id": 370172,
-            "media_type": "movie",
-            "release_date": "2021-09-29"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "An Unexpected Christmas Plan",
-          "tmdb": {
-            "id": 1786829,
-            "media_type": "movie",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "G20",
-          "tmdb": {
-            "id": 1045938,
-            "media_type": "movie",
-            "release_date": "2025-04-10"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Little Did I Know",
           "tmdb": {
             "id": 1361004,
@@ -1891,22 +1760,45 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Hunger Games: Catching Fire",
+          "rank": 7,
+          "title": "Hur mår svensk handboll?",
+          "tmdb": null
+        },
+        {
+          "rank": 8,
+          "title": "Hunting Season",
           "tmdb": {
-            "id": 101299,
+            "id": 1387382,
             "media_type": "movie",
-            "release_date": "2013-11-15"
+            "release_date": "2025-12-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Bride Hard",
+          "tmdb": {
+            "id": 1124619,
+            "media_type": "movie",
+            "release_date": "2025-06-19"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Dead of Winter",
+          "tmdb": {
+            "id": 1235746,
+            "media_type": "movie",
+            "release_date": "2025-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "viaplay.series",
-      "heading": "TOP TV Shows on Viaplay in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on Viaplay in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "Viaplay",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1920,38 +1812,6 @@
         },
         {
           "rank": 2,
-          "title": "Long Bright River",
-          "tmdb": {
-            "id": 244628,
-            "media_type": "tv",
-            "release_date": "2025-03-13"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Doc",
-          "tmdb": {
-            "id": 10042,
-            "media_type": "tv",
-            "release_date": "2001-03-11"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "When We Were Quiz – Julkalender",
-          "tmdb": null
-        },
-        {
-          "rank": 5,
-          "title": "Född ond?",
-          "tmdb": {
-            "id": 339934,
-            "media_type": "tv",
-            "release_date": "2026-11-05"
-          }
-        },
-        {
-          "rank": 6,
           "title": "The Bridge",
           "tmdb": {
             "id": 45016,
@@ -1960,7 +1820,30 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 3,
+          "title": "Long Bright River",
+          "tmdb": {
+            "id": 244628,
+            "media_type": "tv",
+            "release_date": "2025-03-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Doc",
+          "tmdb": {
+            "id": 10042,
+            "media_type": "tv",
+            "release_date": "2001-03-11"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "When We Were Quiz – Julkalender",
+          "tmdb": null
+        },
+        {
+          "rank": 6,
           "title": "Frozen Roads",
           "tmdb": {
             "id": 76772,
@@ -1969,16 +1852,7 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Chicago P.D.",
-          "tmdb": {
-            "id": 58841,
-            "media_type": "tv",
-            "release_date": "2014-01-08"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "title": "FBI",
           "tmdb": {
             "id": 80748,
@@ -1987,40 +1861,58 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Chicago Fire",
+          "rank": 8,
+          "title": "Född ond?",
           "tmdb": {
-            "id": 44006,
+            "id": 339934,
             "media_type": "tv",
-            "release_date": "2012-10-10"
+            "release_date": "2026-11-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Chicago P.D.",
+          "tmdb": {
+            "id": 58841,
+            "media_type": "tv",
+            "release_date": "2014-01-08"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Svenska fall",
+          "tmdb": {
+            "id": 112556,
+            "media_type": "tv",
+            "release_date": "2018-08-30"
           }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Sweden on December 13, 2026",
+      "heading": "TOP Movies on SkyShowtime in Sweden on December 17, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
             "media_type": "movie",
             "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
           }
         },
         {
@@ -2052,11 +1944,11 @@
         },
         {
           "rank": 6,
-          "title": "Session 9",
+          "title": "Salting the Battlefield",
           "tmdb": {
-            "id": 10972,
+            "id": 260339,
             "media_type": "movie",
-            "release_date": "2001-08-10"
+            "release_date": "2014-03-27"
           }
         },
         {
@@ -2070,52 +1962,43 @@
         },
         {
           "rank": 8,
-          "title": "Salting the Battlefield",
-          "tmdb": {
-            "id": 260339,
-            "media_type": "movie",
-            "release_date": "2014-03-27"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Night Patrol",
-          "tmdb": {
-            "id": 1323625,
-            "media_type": "movie",
-            "release_date": "2026-01-16"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Fit for Christmas",
           "tmdb": {
             "id": 1033528,
             "media_type": "movie",
             "release_date": "2022-12-04"
           }
+        },
+        {
+          "rank": 9,
+          "title": "Session 9",
+          "tmdb": {
+            "id": 10972,
+            "media_type": "movie",
+            "release_date": "2001-08-10"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Night Patrol",
+          "tmdb": {
+            "id": 1323625,
+            "media_type": "movie",
+            "release_date": "2026-01-16"
+          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Sweden on December 13, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Sweden on December 17, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 13, 2026",
+      "date": "December 17, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dexter: Resurrection",
-          "tmdb": {
-            "id": 259909,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Where the Sun Always Shines",
           "tmdb": {
             "id": 294405,
@@ -2124,7 +2007,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Tulsa King",
           "tmdb": {
             "id": 153312,
@@ -2133,21 +2016,30 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "title": "Sweetpea",
           "tmdb": {
             "id": 218347,
             "media_type": "tv",
             "release_date": "2024-10-10"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dexter: Resurrection",
+          "tmdb": {
+            "id": 259909,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
           }
         },
         {
@@ -2170,15 +2062,6 @@
         },
         {
           "rank": 8,
-          "title": "Crime Scene Raw",
-          "tmdb": {
-            "id": 333609,
-            "media_type": "tv",
-            "release_date": "2026-08-31"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Miami Vice",
           "tmdb": {
             "id": 1908,
@@ -2187,12 +2070,21 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Star Trek: Short Treks",
+          "rank": 9,
+          "title": "Crime Scene Raw",
           "tmdb": {
-            "id": 82491,
+            "id": 333609,
             "media_type": "tv",
-            "release_date": "2018-10-03"
+            "release_date": "2026-08-31"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Couples Therapy",
+          "tmdb": {
+            "id": 45301,
+            "media_type": "tv",
+            "release_date": "2012-03-23"
           }
         }
       ]
