@@ -1,129 +1,174 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/saudi-arabia/",
-  "page_title": "TOP 10 on Streaming in Saudi Arabia on November 21, 2026",
+  "page_title": "TOP 10 on Streaming in Saudi Arabia on December 19, 2026",
   "region": "saudi-arabia",
-  "date": "November 21, 2026",
-  "scraped_at_utc": "2026-11-21T21:10:22.722596+00:00",
+  "date": "December 19, 2026",
+  "scraped_at_utc": "2026-12-19T19:25:42.355022+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Netflix in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Never Surrender",
+          "title": "Proxies",
           "tmdb": {
-            "id": 1616687,
+            "id": 1623160,
             "media_type": "movie",
-            "release_date": "2026-11-11"
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 2,
-          "title": "Heartland",
+          "title": "Give Me Some Sugah",
           "tmdb": {
-            "id": 1543469,
+            "id": 1559982,
             "media_type": "movie",
-            "release_date": "2026-11-13"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 3,
-          "title": "Guarding Stars",
+          "title": "Bad Day",
           "tmdb": {
-            "id": 1551025,
+            "id": 1515392,
             "media_type": "movie",
-            "release_date": "2026-11-18"
+            "release_date": "2026-12-11"
           }
         },
         {
           "rank": 4,
-          "title": "Daayra",
+          "title": "Mission: Impossible - The Final Reckoning",
           "tmdb": {
-            "id": 1215889,
+            "id": 575265,
             "media_type": "movie",
-            "release_date": "2026-09-18"
+            "release_date": "2025-05-17"
           }
         },
         {
           "rank": 5,
-          "title": "Allen",
+          "title": "Chor Nikal Ke Bhaga 2",
           "tmdb": {
-            "id": 1518204,
+            "id": 1417487,
             "media_type": "movie",
-            "release_date": "2026-11-12"
+            "release_date": "2026-12-16"
           }
         },
         {
           "rank": 6,
-          "title": "The Grinch",
+          "title": "O.M: Operation Mole",
           "tmdb": {
-            "id": 360920,
+            "id": 1384528,
             "media_type": "movie",
-            "release_date": "2018-11-08"
+            "release_date": "2026-11-19"
           }
         },
         {
           "rank": 7,
-          "title": "Collision Course",
+          "title": "KungFu (International Cut)",
           "tmdb": {
-            "id": 1571955,
+            "id": 1272405,
             "media_type": "movie",
-            "release_date": "2026-10-30"
+            "release_date": "2026-02-06"
           }
         },
         {
           "rank": 8,
-          "title": "Shabab Albomb 3",
+          "title": "Nobody",
           "tmdb": {
-            "id": 1653459,
+            "id": 615457,
             "media_type": "movie",
-            "release_date": "2026-03-19"
+            "release_date": "2021-03-18"
           }
         },
         {
           "rank": 9,
-          "title": "Crazy Rich, Incredibly Broke",
+          "title": "7 Dogs",
           "tmdb": {
-            "id": 1763619,
+            "id": 1316427,
             "media_type": "movie",
-            "release_date": "2026-10-01"
+            "release_date": "2026-05-27"
           }
         },
         {
           "rank": 10,
-          "title": "The Christmas Switch",
+          "title": "Mortal Kombat",
           "tmdb": {
-            "id": 1757174,
+            "id": 460465,
             "media_type": "movie",
-            "release_date": "2026-11-12"
+            "release_date": "2021-04-07"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on Netflix in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Body",
+          "title": "Lioness",
           "tmdb": {
-            "id": 291507,
+            "id": 113962,
             "media_type": "tv",
-            "release_date": "2026-11-11"
+            "release_date": "2023-07-23"
           }
         },
         {
           "rank": 2,
+          "title": "The Murder of JonBenét Ramsey",
+          "tmdb": {
+            "id": 270596,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Chasing Shadows",
+          "tmdb": {
+            "id": 61299,
+            "media_type": "tv",
+            "release_date": "2014-09-04"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Bomb Girls",
+          "tmdb": {
+            "id": 43268,
+            "media_type": "tv",
+            "release_date": "2012-01-04"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Tantara",
+          "tmdb": {
+            "id": 256726,
+            "media_type": "tv",
+            "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Trinity",
+          "tmdb": {
+            "id": 294607,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Djinn Wedding",
           "tmdb": {
             "id": 1709585,
@@ -132,94 +177,44 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Love Is Blind, Habibi",
-          "tmdb": {
-            "id": 247634,
-            "media_type": "tv",
-            "release_date": "2024-10-10"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Lupin",
-          "tmdb": {
-            "id": 96677,
-            "media_type": "tv",
-            "release_date": "2021-01-08"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Reassured Soul",
-          "tmdb": null
-        },
-        {
-          "rank": 6,
-          "title": "The Law of Beasts",
-          "tmdb": {
-            "id": 332839,
-            "media_type": "tv",
-            "release_date": "2026-11-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Murder in Galicia",
-          "tmdb": {
-            "id": 303182,
-            "media_type": "tv",
-            "release_date": "2026-11-13"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Doctor X: Mafia in White",
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 293610,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "2026-10-09"
+            "release_date": "2026-12-03"
           }
         },
         {
           "rank": 9,
-          "title": "Dead-End Job",
-          "tmdb": {
-            "id": 289517,
-            "media_type": "tv",
-            "release_date": "2026-10-30"
-          }
-        },
-        {
-          "rank": 10,
           "title": "100 Days of Deception",
           "tmdb": {
             "id": 293607,
             "media_type": "tv",
             "release_date": "2026-10-10"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Riot",
+          "tmdb": {
+            "id": 338215,
+            "media_type": "tv",
+            "release_date": "2026-12-09"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Overall on Amazon Prime in Saudi Arabia on December 19, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Qesma w Naseeb",
-          "tmdb": {
-            "id": 298254,
-            "media_type": "tv",
-            "release_date": "2024-04-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "QUWET EL HOB",
           "tmdb": {
             "id": 336742,
@@ -228,7 +223,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Qesma w Naseeb",
+          "tmdb": {
+            "id": 298254,
+            "media_type": "tv",
+            "release_date": "2024-04-15"
+          }
+        },
+        {
           "rank": 3,
+          "title": "Esref Tek",
+          "tmdb": {
+            "id": 337372,
+            "media_type": "tv",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -237,98 +259,89 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Jailer 2",
-          "tmdb": {
-            "id": 1234139,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Campus Drivers",
+          "title": "Nayyi Navelli",
           "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
+            "id": 1654581,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
           }
         },
         {
           "rank": 7,
-          "title": "Final Table",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 316702,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2026-10-24"
+            "release_date": "2024-05-09"
           }
         },
         {
           "rank": 8,
-          "title": "Vibe",
+          "title": "Nine to Six",
           "tmdb": {
-            "id": 1654566,
-            "media_type": "movie",
-            "release_date": "2026-09-17"
+            "id": 310209,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
           }
         },
         {
           "rank": 9,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Aşkın Gücü",
           "tmdb": {
             "id": 308185,
             "media_type": "tv",
             "release_date": "2022-12-12"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Apocalypse Z: New World",
-          "tmdb": {
-            "id": 1507696,
-            "media_type": "movie",
-            "release_date": "2026-10-09"
-          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Amazon Prime in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Jailer 2",
+          "title": "Nayyi Navelli",
           "tmdb": {
-            "id": 1234139,
+            "id": 1654581,
             "media_type": "movie",
-            "release_date": "2026-10-14"
+            "release_date": "2026-10-16"
           }
         },
         {
           "rank": 2,
-          "title": "Vibe",
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 1654566,
+            "id": 1137888,
             "media_type": "movie",
-            "release_date": "2026-09-17"
+            "release_date": "2026-12-02"
           }
         },
         {
           "rank": 3,
+          "title": "Last Dinner",
+          "tmdb": {
+            "id": 1194024,
+            "media_type": "movie",
+            "release_date": "2023-10-26"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Apocalypse Z: New World",
           "tmdb": {
             "id": 1507696,
@@ -337,21 +350,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Last Dinner",
-          "tmdb": null
-        },
-        {
           "rank": 5,
-          "title": "Drive - The Pretenders",
-          "tmdb": {
-            "id": 1596275,
-            "media_type": "movie",
-            "release_date": "2026-10-27"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -360,62 +359,62 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Samaritan",
+          "rank": 6,
+          "title": "Clashing Through the Snow",
           "tmdb": {
-            "id": 629176,
+            "id": 1611767,
             "media_type": "movie",
-            "release_date": "2022-08-25"
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Crime 101",
+          "tmdb": {
+            "id": 1171145,
+            "media_type": "movie",
+            "release_date": "2026-02-11"
           }
         },
         {
           "rank": 8,
-          "title": "Mirzapur: The Movie",
+          "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
-            "id": 1378537,
+            "id": 672,
             "media_type": "movie",
-            "release_date": "2026-09-03"
+            "release_date": "2002-11-13"
           }
         },
         {
           "rank": 9,
-          "title": "Masterplan",
+          "title": "Drive - The Pretenders",
           "tmdb": {
-            "id": 1561726,
+            "id": 1596275,
             "media_type": "movie",
-            "release_date": "2026-10-16"
+            "release_date": "2026-10-27"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games",
+          "title": "The Love Hypothesis",
           "tmdb": {
-            "id": 70160,
+            "id": 1032863,
             "media_type": "movie",
-            "release_date": "2012-03-12"
+            "release_date": "2026-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Qesma w Naseeb",
-          "tmdb": {
-            "id": 298254,
-            "media_type": "tv",
-            "release_date": "2024-04-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "QUWET EL HOB",
           "tmdb": {
             "id": 336742,
@@ -424,7 +423,34 @@
           }
         },
         {
+          "rank": 2,
+          "title": "Qesma w Naseeb",
+          "tmdb": {
+            "id": 298254,
+            "media_type": "tv",
+            "release_date": "2024-04-15"
+          }
+        },
+        {
           "rank": 3,
+          "title": "Esref Tek",
+          "tmdb": {
+            "id": 337372,
+            "media_type": "tv",
+            "release_date": "2026-12-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "The Lord of the Rings: The Rings of Power",
           "tmdb": {
             "id": 84773,
@@ -433,34 +459,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Final Table",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 316702,
+            "id": 250670,
             "media_type": "tv",
-            "release_date": "2026-10-24"
+            "release_date": "2024-05-09"
           }
         },
         {
           "rank": 7,
+          "title": "Nine to Six",
+          "tmdb": {
+            "id": 310209,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Aşkın Gücü",
           "tmdb": {
             "id": 308185,
@@ -469,107 +486,53 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Terminal List",
-          "tmdb": {
-            "id": 120911,
-            "media_type": "tv",
-            "release_date": "2022-06-30"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Carrie",
+          "title": "Panchayat",
           "tmdb": {
-            "id": 288673,
+            "id": 101352,
             "media_type": "tv",
-            "release_date": "2026-10-07"
+            "release_date": "2020-03-05"
           }
         },
         {
           "rank": 10,
-          "title": "Reacher",
+          "title": "Call Me Bae",
           "tmdb": {
-            "id": 108978,
+            "id": 238108,
             "media_type": "tv",
-            "release_date": "2022-02-03"
+            "release_date": "2024-09-06"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Apple TV in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Being Heumann",
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 1050981,
+            "id": 1280115,
             "media_type": "movie",
-            "release_date": "2026-11-06"
+            "release_date": "2026-11-24"
           }
         },
         {
           "rank": 2,
-          "title": "Matchbox",
+          "title": "Wolfs",
           "tmdb": {
-            "id": 47106,
+            "id": 877817,
             "media_type": "movie",
-            "release_date": "2003-03-14"
+            "release_date": "2024-09-20"
           }
         },
         {
           "rank": 3,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Instigators",
-          "tmdb": {
-            "id": 1059064,
-            "media_type": "movie",
-            "release_date": "2024-08-02"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Luck",
-          "tmdb": {
-            "id": 585511,
-            "media_type": "movie",
-            "release_date": "2022-08-05"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Highest 2 Lowest",
-          "tmdb": {
-            "id": 1242434,
-            "media_type": "movie",
-            "release_date": "2025-08-14"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Gorge",
-          "tmdb": {
-            "id": 950396,
-            "media_type": "movie",
-            "release_date": "2025-02-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "The Lost Bus",
           "tmdb": {
             "id": 1236470,
@@ -578,12 +541,57 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 4,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Luck",
+          "tmdb": {
+            "id": 585511,
+            "media_type": "movie",
+            "release_date": "2022-08-05"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Greyhound",
           "tmdb": {
             "id": 516486,
             "media_type": "movie",
             "release_date": "2020-07-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Instigators",
+          "tmdb": {
+            "id": 1059064,
+            "media_type": "movie",
+            "release_date": "2024-08-02"
           }
         },
         {
@@ -599,23 +607,14 @@
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on Apple TV in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "12 12 12",
-          "tmdb": {
-            "id": 254630,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
@@ -624,16 +623,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Slow Horses",
+          "rank": 2,
+          "title": "12 12 12",
           "tmdb": {
-            "id": 95480,
+            "id": 254630,
             "media_type": "tv",
-            "release_date": "2022-04-01"
+            "release_date": "2026-11-12"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
@@ -642,7 +641,43 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Bad Monkey",
+          "tmdb": {
+            "id": 130853,
+            "media_type": "tv",
+            "release_date": "2024-08-13"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Pluribus",
+          "tmdb": {
+            "id": 225171,
+            "media_type": "tv",
+            "release_date": "2025-11-06"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Ted Lasso",
           "tmdb": {
             "id": 97546,
@@ -651,16 +686,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dark Matter",
-          "tmdb": {
-            "id": 196322,
-            "media_type": "tv",
-            "release_date": "2024-05-07"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 9,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
@@ -669,40 +695,22 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Brothers",
-          "tmdb": {
-            "id": 66515,
-            "media_type": "tv",
-            "release_date": "2015-09-28"
-          }
-        },
-        {
-          "rank": 9,
+          "rank": 10,
           "title": "See",
           "tmdb": {
             "id": 80752,
             "media_type": "tv",
             "release_date": "2019-11-01"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Apple TV Store in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -725,42 +733,6 @@
         },
         {
           "rank": 3,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-19"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "tmdb": {
-            "id": 695721,
-            "media_type": "movie",
-            "release_date": "2023-11-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Obsession",
-          "tmdb": {
-            "id": 1339713,
-            "media_type": "movie",
-            "release_date": "2026-05-13"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Hunger Games",
-          "tmdb": {
-            "id": 70160,
-            "media_type": "movie",
-            "release_date": "2012-03-12"
-          }
-        },
-        {
-          "rank": 7,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -769,53 +741,107 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Weight",
+          "rank": 4,
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 1433583,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Clayface",
+          "tmdb": {
+            "id": 1400940,
+            "media_type": "movie",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Nobody 2",
+          "tmdb": {
+            "id": 1007734,
+            "media_type": "movie",
+            "release_date": "2025-08-13"
           }
         },
         {
           "rank": 9,
-          "title": "The End of Oak Street",
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 1101383,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2026-08-12"
+            "release_date": "1992-11-15"
           }
         },
         {
           "rank": 10,
-          "title": "Mutiny",
+          "title": "Obsession",
           "tmdb": {
-            "id": 1288445,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2026-08-19"
+            "release_date": "2026-05-13"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.movies",
-      "heading": "TOP Movies on OSN in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on OSN in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "OSN",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Backrooms",
+          "title": "Dune",
           "tmdb": {
-            "id": 1083381,
+            "id": 438631,
             "media_type": "movie",
-            "release_date": "2026-05-27"
+            "release_date": "2021-09-15"
           }
         },
         {
           "rank": 2,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Finding Harry: The Craft Behind the Magic",
+          "tmdb": {
+            "id": 1662432,
+            "media_type": "movie",
+            "release_date": "2026-04-05"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -824,25 +850,16 @@
           }
         },
         {
-          "rank": 3,
-          "title": "A Story of Derry",
-          "tmdb": {
-            "id": 1813355,
-            "media_type": "movie",
-            "release_date": "2026-10-31"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "tmdb": {
-            "id": 120,
-            "media_type": "movie",
-            "release_date": "2001-12-18"
-          }
-        },
-        {
           "rank": 5,
+          "title": "Restart",
+          "tmdb": {
+            "id": 1282404,
+            "media_type": "movie",
+            "release_date": "2025-05-29"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Harry Potter and the Chamber of Secrets",
           "tmdb": {
             "id": 672,
@@ -851,21 +868,12 @@
           }
         },
         {
-          "rank": 6,
-          "title": "One Battle After Another",
-          "tmdb": {
-            "id": 1054867,
-            "media_type": "movie",
-            "release_date": "2025-09-23"
-          }
-        },
-        {
           "rank": 7,
-          "title": "Harry Potter and the Goblet of Fire",
+          "title": "Backrooms",
           "tmdb": {
-            "id": 674,
+            "id": 1083381,
             "media_type": "movie",
-            "release_date": "2005-11-16"
+            "release_date": "2026-05-27"
           }
         },
         {
@@ -879,48 +887,48 @@
         },
         {
           "rank": 9,
-          "title": "Weapons",
+          "title": "Tony",
           "tmdb": {
-            "id": 1078605,
+            "id": 1329016,
             "media_type": "movie",
-            "release_date": "2025-08-04"
+            "release_date": "2026-08-07"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Half-Blood Prince",
+          "title": "Harry Potter and the Goblet of Fire",
           "tmdb": {
-            "id": 767,
+            "id": 674,
             "media_type": "movie",
-            "release_date": "2009-07-15"
+            "release_date": "2005-11-16"
           }
         }
       ]
     },
     {
       "catalog_id": "osn.series",
-      "heading": "TOP TV Shows on OSN in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on OSN in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "OSN",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Mentalist",
-          "tmdb": {
-            "id": 5920,
-            "media_type": "tv",
-            "release_date": "2008-09-23"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Game of Thrones",
           "tmdb": {
             "id": 1399,
             "media_type": "tv",
             "release_date": "2011-04-17"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Mentalist",
+          "tmdb": {
+            "id": 5920,
+            "media_type": "tv",
+            "release_date": "2008-09-23"
           }
         },
         {
@@ -934,15 +942,6 @@
         },
         {
           "rank": 4,
-          "title": "The Good Daughter",
-          "tmdb": {
-            "id": 249565,
-            "media_type": "tv",
-            "release_date": "2026-11-12"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Friends",
           "tmdb": {
             "id": 1668,
@@ -951,7 +950,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Dexter",
           "tmdb": {
             "id": 1405,
@@ -960,12 +959,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Banshee",
+          "rank": 6,
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 41727,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2013-01-11"
+            "release_date": "2022-01-24"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "From",
+          "tmdb": {
+            "id": 124364,
+            "media_type": "tv",
+            "release_date": "2022-02-20"
           }
         },
         {
@@ -979,34 +987,57 @@
         },
         {
           "rank": 9,
-          "title": "The Gilded Age",
+          "title": "Banshee",
           "tmdb": {
-            "id": 81723,
+            "id": 41727,
             "media_type": "tv",
-            "release_date": "2022-01-24"
+            "release_date": "2013-01-11"
           }
         },
         {
           "rank": 10,
-          "title": "From",
+          "title": "The Big Bang Theory",
           "tmdb": {
-            "id": 124364,
+            "id": 1418,
             "media_type": "tv",
-            "release_date": "2022-02-20"
+            "release_date": "2007-09-24"
           }
         }
       ]
     },
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Shahid in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Shahid",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Gang of El Max",
+          "tmdb": {
+            "id": 1250602,
+            "media_type": "movie",
+            "release_date": "2024-06-14"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "AlGaid",
+          "tmdb": {
+            "id": 1231929,
+            "media_type": "movie",
+            "release_date": "2025-09-04"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
+        },
+        {
+          "rank": 4,
           "title": "What is the matter?",
           "tmdb": {
             "id": 1513183,
@@ -1015,16 +1046,16 @@
           }
         },
         {
-          "rank": 2,
-          "title": "What's the Big Deal?!",
+          "rank": 5,
+          "title": "Sattar",
           "tmdb": {
-            "id": 1324315,
+            "id": 1046157,
             "media_type": "movie",
-            "release_date": "2025-10-01"
+            "release_date": "2022-12-03"
           }
         },
         {
-          "rank": 3,
+          "rank": 6,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -1033,7 +1064,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
           "title": "A Matter of Life and Death",
           "tmdb": {
             "id": 28162,
@@ -1042,67 +1073,32 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Flight 404",
-          "tmdb": {
-            "id": 1232790,
-            "media_type": "movie",
-            "release_date": "2024-01-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Ra’ee Al-Ajrab",
-          "tmdb": {
-            "id": 1260392,
-            "media_type": "movie",
-            "release_date": "2023-02-22"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Darwish",
-          "tmdb": {
-            "id": 1626667,
-            "media_type": "movie",
-            "release_date": "2019-05-02"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Blackout",
+          "title": "Ahmed & Ahmed",
           "tmdb": {
-            "id": 759507,
+            "id": 1316404,
             "media_type": "movie",
-            "release_date": "2022-10-12"
+            "release_date": "2025-07-02"
           }
         },
         {
           "rank": 9,
-          "title": "32B",
-          "tmdb": {
-            "id": 1599608,
-            "media_type": "movie",
-            "release_date": "2025-12-15"
-          }
+          "title": "Hezam",
+          "tmdb": null
         },
         {
           "rank": 10,
-          "title": "Face to Face",
-          "tmdb": {
-            "id": 1598581,
-            "media_type": "movie",
-            "release_date": null
-          }
+          "title": "Sharhat Al Awja",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on Shahid in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1112,11 +1108,11 @@
         },
         {
           "rank": 2,
-          "title": "Master Omur",
+          "title": "Death Ward",
           "tmdb": {
-            "id": 322280,
+            "id": 307825,
             "media_type": "tv",
-            "release_date": "2026-09-27"
+            "release_date": "2026-11-26"
           }
         },
         {
@@ -1130,6 +1126,24 @@
         },
         {
           "rank": 4,
+          "title": "Dry Summer",
+          "tmdb": {
+            "id": 340591,
+            "media_type": "tv",
+            "release_date": "2026-12-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Master Omur",
+          "tmdb": {
+            "id": 322280,
+            "media_type": "tv",
+            "release_date": "2026-09-27"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Torn Apart",
           "tmdb": {
             "id": 317883,
@@ -1138,7 +1152,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "title": "Underground",
           "tmdb": {
             "id": 309328,
@@ -1147,7 +1161,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Sins and Roses",
           "tmdb": {
             "id": 300388,
@@ -1156,49 +1170,45 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "Hob Aswad",
-          "tmdb": {
-            "id": 338385,
-            "media_type": "tv",
-            "release_date": "2026-10-18"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "You are the One I Love",
           "tmdb": null
         },
         {
-          "rank": 9,
-          "title": "The Pit",
-          "tmdb": {
-            "id": 74823,
-            "media_type": "tv",
-            "release_date": "2017-10-23"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Possible Love",
-          "tmdb": {
-            "id": 322499,
-            "media_type": "tv",
-            "release_date": "2026-06-18"
-          }
+          "title": "You are the One I Love",
+          "tmdb": null
         }
       ]
     },
     {
       "catalog_id": "starz.movies",
-      "heading": "TOP Movies on Starz in Saudi Arabia on November 21, 2026",
+      "heading": "TOP Movies on Starz in Saudi Arabia on December 19, 2026",
       "category": "movies",
       "platform": "Starz",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Furious",
+          "tmdb": {
+            "id": 1280738,
+            "media_type": "movie",
+            "release_date": "2026-06-10"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "5lbs of Pressure",
+          "tmdb": {
+            "id": 1079346,
+            "media_type": "movie",
+            "release_date": "2024-03-08"
+          }
+        },
+        {
+          "rank": 3,
           "title": "The Beekeeper",
           "tmdb": {
             "id": 866398,
@@ -1207,25 +1217,16 @@
           }
         },
         {
-          "rank": 2,
-          "title": "I'm Game",
-          "tmdb": {
-            "id": 1250502,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Sharp Corner",
-          "tmdb": {
-            "id": 1244890,
-            "media_type": "movie",
-            "release_date": "2025-05-09"
-          }
-        },
-        {
           "rank": 4,
+          "title": "Classified",
+          "tmdb": {
+            "id": 1124641,
+            "media_type": "movie",
+            "release_date": "2024-09-19"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Bethlehem Kudumba Unit",
           "tmdb": {
             "id": 1508168,
@@ -1234,89 +1235,71 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Off the Grid",
-          "tmdb": {
-            "id": 1371151,
-            "media_type": "movie",
-            "release_date": "2025-06-27"
-          }
-        },
-        {
           "rank": 6,
-          "title": "Wrath of Man",
+          "title": "The Shadow's Edge",
           "tmdb": {
-            "id": 637649,
+            "id": 1419406,
             "media_type": "movie",
-            "release_date": "2021-04-22"
+            "release_date": "2025-08-16"
           }
         },
         {
           "rank": 7,
-          "title": "Cleaner",
+          "title": "Hostile Takeover",
           "tmdb": {
-            "id": 1125899,
+            "id": 1319895,
             "media_type": "movie",
-            "release_date": "2025-02-19"
+            "release_date": "2025-08-08"
           }
         },
         {
           "rank": 8,
-          "title": "Dirty Angels",
+          "title": "Paddington 2",
           "tmdb": {
-            "id": 1043905,
+            "id": 346648,
             "media_type": "movie",
-            "release_date": "2024-12-11"
+            "release_date": "2017-11-05"
           }
         },
         {
           "rank": 9,
-          "title": "El Ruby House",
+          "title": "Itllu Arjuna",
           "tmdb": {
-            "id": 1084660,
+            "id": 1440539,
             "media_type": "movie",
-            "release_date": "2023-06-21"
+            "release_date": "2026-11-12"
           }
         },
         {
           "rank": 10,
-          "title": "Terrifier 3",
+          "title": "Bloody Daddy",
           "tmdb": {
-            "id": 1034541,
+            "id": 1014390,
             "media_type": "movie",
-            "release_date": "2024-10-09"
+            "release_date": "2023-06-09"
           }
         }
       ]
     },
     {
       "catalog_id": "starz.series",
-      "heading": "TOP TV Shows on Starz in Saudi Arabia on November 21, 2026",
+      "heading": "TOP TV Shows on Starz in Saudi Arabia on December 19, 2026",
       "category": "tv shows",
       "platform": "Starz",
-      "date": "November 21, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
           "title": "Bigg Boss",
           "tmdb": {
-            "id": 72908,
+            "id": 11436,
             "media_type": "tv",
-            "release_date": "2017-06-25"
+            "release_date": "2006-11-03"
           }
         },
         {
           "rank": 2,
-          "title": "Bigg Boss",
-          "tmdb": {
-            "id": 72908,
-            "media_type": "tv",
-            "release_date": "2017-06-25"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Resurrection: Ertugrul",
           "tmdb": {
             "id": 66017,
@@ -1325,34 +1308,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Fog Island",
-          "tmdb": {
-            "id": 314098,
-            "media_type": "tv",
-            "release_date": "2026-02-18"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Koffee with Karan",
-          "tmdb": {
-            "id": 14544,
-            "media_type": "tv",
-            "release_date": "2004-11-19"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Young Sheldon",
-          "tmdb": {
-            "id": 71728,
-            "media_type": "tv",
-            "release_date": "2017-09-25"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "title": "Mehmed: Sultan of Conquests",
           "tmdb": {
             "id": 246621,
@@ -1361,30 +1317,66 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Koffee with Karan",
+          "tmdb": {
+            "id": 14544,
+            "media_type": "tv",
+            "release_date": "2004-11-19"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Young Sheldon",
+          "tmdb": {
+            "id": 71728,
+            "media_type": "tv",
+            "release_date": "2017-09-25"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Father of the Bride",
+          "tmdb": {
+            "id": 76950,
+            "media_type": "tv",
+            "release_date": "2017-12-25"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Fog Island",
+          "tmdb": {
+            "id": 314098,
+            "media_type": "tv",
+            "release_date": "2026-02-18"
+          }
+        },
+        {
           "rank": 8,
           "title": "Ghosts",
           "tmdb": {
-            "id": 126027,
+            "id": 17174,
             "media_type": "tv",
-            "release_date": "2021-10-07"
+            "release_date": "2019-04-15"
           }
         },
         {
           "rank": 9,
-          "title": "Twisted Metal",
-          "tmdb": {
-            "id": 133748,
-            "media_type": "tv",
-            "release_date": "2023-07-27"
-          }
-        },
-        {
-          "rank": 10,
           "title": "The Shadow Team",
           "tmdb": {
             "id": 119806,
             "media_type": "tv",
             "release_date": "2021-03-07"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Lioness",
+          "tmdb": {
+            "id": 113962,
+            "media_type": "tv",
+            "release_date": "2023-07-23"
           }
         }
       ]

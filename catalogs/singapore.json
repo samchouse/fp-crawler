@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/singapore/",
-  "page_title": "TOP 10 on Streaming in Singapore on December 15, 2026",
+  "page_title": "TOP 10 on Streaming in Singapore on December 19, 2026",
   "region": "singapore",
-  "date": "December 15, 2026",
-  "scraped_at_utc": "2026-12-16T07:38:43.846319+00:00",
+  "date": "December 19, 2026",
+  "scraped_at_utc": "2026-12-19T19:25:56.598353+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Singapore on December 15, 2026",
+      "heading": "TOP Movies on Netflix in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -24,24 +24,15 @@
         },
         {
           "rank": 2,
-          "title": "John Doe",
+          "title": "O.M: Operation Mole",
           "tmdb": {
-            "id": 1655020,
+            "id": 1384528,
             "media_type": "movie",
-            "release_date": "2026-11-13"
+            "release_date": "2026-11-19"
           }
         },
         {
           "rank": 3,
-          "title": "V",
-          "tmdb": {
-            "id": 1567937,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Proxies",
           "tmdb": {
             "id": 1623160,
@@ -50,7 +41,52 @@
           }
         },
         {
+          "rank": 4,
+          "title": "KungFu (International Cut)",
+          "tmdb": {
+            "id": 1272405,
+            "media_type": "movie",
+            "release_date": "2026-02-06"
+          }
+        },
+        {
           "rank": 5,
+          "title": "Confessions of a Shaman",
+          "tmdb": {
+            "id": 1536008,
+            "media_type": "movie",
+            "release_date": "2026-08-11"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Perumahan Laddaland",
+          "tmdb": {
+            "id": 1450470,
+            "media_type": "movie",
+            "release_date": "2026-08-13"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Chor Nikal Ke Bhaga 2",
+          "tmdb": {
+            "id": 1417487,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Spider-Man: Brand New Day",
           "tmdb": {
             "id": 969681,
@@ -59,76 +95,40 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Nobody",
-          "tmdb": {
-            "id": 615457,
-            "media_type": "movie",
-            "release_date": "2021-03-18"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
-          "tmdb": {
-            "id": 1081010,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Uptown Girls",
-          "tmdb": {
-            "id": 14926,
-            "media_type": "movie",
-            "release_date": "2003-08-15"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Steps",
-          "tmdb": {
-            "id": 1595124,
-            "media_type": "movie",
-            "release_date": "2026-11-20"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Scene",
+          "title": "A Deadly Affair: The Pamela Smart Story",
           "tmdb": {
-            "id": 1402181,
+            "id": 1831555,
             "media_type": "movie",
-            "release_date": "2026-11-05"
+            "release_date": "2026-12-16"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Singapore on December 15, 2026",
+      "heading": "TOP TV Shows on Netflix in Singapore on December 19, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Gift",
-          "tmdb": {
-            "id": 302987,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Tantara",
           "tmdb": {
             "id": 256726,
             "media_type": "tv",
             "release_date": "2026-12-11"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Gift",
+          "tmdb": {
+            "id": 302987,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
           }
         },
         {
@@ -142,11 +142,11 @@
         },
         {
           "rank": 4,
-          "title": "Raw",
+          "title": "The Murder of JonBenét Ramsey",
           "tmdb": {
-            "id": 4656,
+            "id": 270596,
             "media_type": "tv",
-            "release_date": "1993-01-11"
+            "release_date": "2026-12-10"
           }
         },
         {
@@ -160,24 +160,6 @@
         },
         {
           "rank": 6,
-          "title": "Selling Sunset",
-          "tmdb": {
-            "id": 87826,
-            "media_type": "tv",
-            "release_date": "2019-03-22"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "The Murder of JonBenét Ramsey",
-          "tmdb": {
-            "id": 270596,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Trinity",
           "tmdb": {
             "id": 294607,
@@ -186,35 +168,71 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The World's Strongest Rearguard",
+          "rank": 7,
+          "title": "Selling Sunset",
           "tmdb": {
-            "id": 300267,
+            "id": 87826,
             "media_type": "tv",
-            "release_date": "2026-07-05"
+            "release_date": "2019-03-22"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Unaccustomed Earth",
+          "tmdb": {
+            "id": 289729,
+            "media_type": "tv",
+            "release_date": "2026-12-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Doctor X: Mafia in White",
+          "tmdb": {
+            "id": 293610,
+            "media_type": "tv",
+            "release_date": "2026-10-09"
           }
         },
         {
           "rank": 10,
-          "title": "Pride and Prejudice",
+          "title": "Salish's 12 Games of Christmas",
           "tmdb": {
-            "id": 288672,
+            "id": 341600,
             "media_type": "tv",
-            "release_date": "2026-12-03"
+            "release_date": "2026-11-28"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Singapore on December 15, 2026",
+      "heading": "TOP Kids Movies on Netflix in Singapore on December 19, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Kung Fu Panda 3",
+          "tmdb": {
+            "id": 49444,
+            "media_type": "movie",
+            "release_date": "2011-05-25"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Steps",
           "tmdb": {
             "id": 1595124,
@@ -223,7 +241,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 4,
           "title": "PAW Patrol: The Movie",
           "tmdb": {
             "id": 675445,
@@ -232,7 +250,16 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 5,
+          "title": "Yours, Mine and Ours",
+          "tmdb": {
+            "id": 13499,
+            "media_type": "movie",
+            "release_date": "2005-11-23"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -241,7 +268,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
           "title": "Sonic the Hedgehog 3",
           "tmdb": {
             "id": 939243,
@@ -250,7 +277,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 8,
           "title": "Sing 2",
           "tmdb": {
             "id": 438695,
@@ -259,58 +286,31 @@
           }
         },
         {
-          "rank": 6,
-          "title": "The Lego Batman Movie",
-          "tmdb": {
-            "id": 324849,
-            "media_type": "movie",
-            "release_date": "2017-02-08"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Abominable",
-          "tmdb": {
-            "id": 431580,
-            "media_type": "movie",
-            "release_date": "2019-09-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Sing",
-          "tmdb": {
-            "id": 335797,
-            "media_type": "movie",
-            "release_date": "2016-11-23"
-          }
-        },
-        {
           "rank": 9,
+          "title": "Kung Fu Panda",
+          "tmdb": {
+            "id": 9502,
+            "media_type": "movie",
+            "release_date": "2008-06-04"
+          }
+        },
+        {
+          "rank": 10,
           "title": "KPop Demon Hunters",
           "tmdb": {
             "id": 803796,
             "media_type": "movie",
             "release_date": "2025-06-20"
           }
-        },
-        {
-          "rank": 10,
-          "title": "A Minecraft Movie",
-          "tmdb": {
-            "id": 950387,
-            "media_type": "movie",
-            "release_date": "2025-03-31"
-          }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Singapore on December 15, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in Singapore on December 19, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -324,6 +324,15 @@
         },
         {
           "rank": 2,
+          "title": "Miraculous World: New York, United HeroeZ",
+          "tmdb": {
+            "id": 755812,
+            "media_type": "movie",
+            "release_date": "2020-09-25"
+          }
+        },
+        {
+          "rank": 3,
           "title": "Papa Pipi",
           "tmdb": {
             "id": 103902,
@@ -332,7 +341,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
           "tmdb": {
             "id": 336605,
@@ -341,7 +350,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Danny Go!",
           "tmdb": {
             "id": 258124,
@@ -350,7 +359,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Man Vs Baby",
+          "tmdb": {
+            "id": 279601,
+            "media_type": "tv",
+            "release_date": "2025-12-11"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Mark Rober's CrunchLabs",
           "tmdb": {
             "id": 306074,
@@ -359,7 +377,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 8,
           "title": "Ms. Rachel",
           "tmdb": {
             "id": 282238,
@@ -368,53 +386,44 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Miraculous World: Tokyo, Stellar Force",
-          "tmdb": {
-            "id": 1147411,
-            "media_type": "movie",
-            "release_date": "2025-12-07"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
           "rank": 9,
+          "title": "Hot Wheels Let's Race: Attack of the T-Rex",
+          "tmdb": {
+            "id": 1802674,
+            "media_type": "movie",
+            "release_date": "2026-10-20"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Salish & Jordan Matter",
           "tmdb": {
             "id": 318906,
             "media_type": "tv",
             "release_date": "2026-04-11"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Sheriff Labrador",
-          "tmdb": {
-            "id": 219799,
-            "media_type": "tv",
-            "release_date": "2022-10-20"
-          }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Singapore on December 15, 2026",
+      "heading": "TOP Movies on HBO Max in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Disclosure Day",
+          "tmdb": {
+            "id": 1275779,
+            "media_type": "movie",
+            "release_date": "2026-06-10"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Dune: Part Two",
           "tmdb": {
             "id": 693134,
@@ -423,7 +432,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -432,7 +441,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Practical Magic 2",
           "tmdb": {
             "id": 1302904,
@@ -441,7 +450,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Lucky Strike",
           "tmdb": {
             "id": 1594914,
@@ -450,7 +459,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Pressure",
           "tmdb": {
             "id": 1318413,
@@ -459,7 +468,7 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "The End of Oak Street",
           "tmdb": {
             "id": 1101383,
@@ -468,30 +477,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Magic Faraway Tree",
+          "rank": 8,
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 1140521,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2026-03-26"
+            "release_date": "2001-11-16"
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Confinement",
           "tmdb": {
             "id": 1742458,
             "media_type": "movie",
             "release_date": "2026-09-01"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Nobody 2",
-          "tmdb": {
-            "id": 1007734,
-            "media_type": "movie",
-            "release_date": "2025-08-13"
           }
         },
         {
@@ -507,28 +507,28 @@
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Singapore on December 15, 2026",
+      "heading": "TOP TV Shows on HBO Max in Singapore on December 19, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Signal",
           "tmdb": {
             "id": 64840,
             "media_type": "tv",
             "release_date": "2016-01-22"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "The Gilded Age",
+          "tmdb": {
+            "id": 81723,
+            "media_type": "tv",
+            "release_date": "2022-01-24"
           }
         },
         {
@@ -542,15 +542,6 @@
         },
         {
           "rank": 4,
-          "title": "The Substitute",
-          "tmdb": {
-            "id": 303552,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Dune: Prophecy",
           "tmdb": {
             "id": 90228,
@@ -559,16 +550,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dig",
-          "tmdb": {
-            "id": 290826,
-            "media_type": "tv",
-            "release_date": "2026-11-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Strike",
           "tmdb": {
             "id": 72748,
@@ -577,103 +559,62 @@
           }
         },
         {
+          "rank": 6,
+          "title": "The Substitute",
+          "tmdb": {
+            "id": 303552,
+            "media_type": "tv",
+            "release_date": "2026-11-23"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Ted: The Animated Series",
+          "tmdb": {
+            "id": 291074,
+            "media_type": "tv",
+            "release_date": "2026-12-17"
+          }
+        },
+        {
           "rank": 8,
+          "title": "Harry Potter: Wizards of Baking",
+          "tmdb": {
+            "id": 254514,
+            "media_type": "tv",
+            "release_date": "2024-11-14"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Dig",
+          "tmdb": {
+            "id": 290826,
+            "media_type": "tv",
+            "release_date": "2026-11-23"
+          }
+        },
+        {
+          "rank": 10,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
           }
-        },
-        {
-          "rank": 9,
-          "title": "Cupertino",
-          "tmdb": {
-            "id": 303630,
-            "media_type": "tv",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "A Knight of the Seven Kingdoms",
-          "tmdb": {
-            "id": 224372,
-            "media_type": "tv",
-            "release_date": "2026-01-18"
-          }
         }
       ]
     },
     {
-      "catalog_id": "disney.overall",
-      "heading": "TOP Overall on Disney+ in Singapore on December 15, 2026",
-      "category": "overall",
+      "catalog_id": "disney.movies",
+      "heading": "TOP Movies on Disney+ in Singapore on December 19, 2026",
+      "category": "movies",
       "platform": "Disney+",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Modern Family",
-          "tmdb": {
-            "id": 1421,
-            "media_type": "tv",
-            "release_date": "2009-09-23"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Avengers: Doomsday | A Special Look",
-          "tmdb": null
-        },
-        {
-          "rank": 3,
-          "title": "Loki",
-          "tmdb": {
-            "id": 84958,
-            "media_type": "tv",
-            "release_date": "2021-06-09"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Percy Jackson and the Olympians",
-          "tmdb": {
-            "id": 103540,
-            "media_type": "tv",
-            "release_date": "2023-12-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Abbott Elementary",
-          "tmdb": {
-            "id": 125935,
-            "media_type": "tv",
-            "release_date": "2021-12-07"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Grey's Anatomy",
-          "tmdb": {
-            "id": 1416,
-            "media_type": "tv",
-            "release_date": "2005-03-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Avengers: Endgame",
           "tmdb": {
             "id": 299534,
@@ -682,7 +623,107 @@
           }
         },
         {
+          "rank": 2,
+          "title": "The Fantastic 4: First Steps",
+          "tmdb": {
+            "id": 617126,
+            "media_type": "movie",
+            "release_date": "2025-07-23"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Thunderbolts*",
+          "tmdb": {
+            "id": 986056,
+            "media_type": "movie",
+            "release_date": "2025-04-30"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Avengers: Infinity War",
+          "tmdb": {
+            "id": 299536,
+            "media_type": "movie",
+            "release_date": "2018-04-25"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "tmdb": {
+            "id": 566525,
+            "media_type": "movie",
+            "release_date": "2021-09-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "tmdb": {
+            "id": 453395,
+            "media_type": "movie",
+            "release_date": "2022-05-04"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Avengers",
+          "tmdb": {
+            "id": 24428,
+            "media_type": "movie",
+            "release_date": "2012-04-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Deadpool & Wolverine",
+          "tmdb": {
+            "id": 533535,
+            "media_type": "movie",
+            "release_date": "2024-07-24"
+          }
+        },
+        {
           "rank": 9,
+          "title": "Home Alone",
+          "tmdb": {
+            "id": 771,
+            "media_type": "movie",
+            "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Avengers: Endgame",
+          "tmdb": {
+            "id": 299534,
+            "media_type": "movie",
+            "release_date": "2019-04-24"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "disney.series",
+      "heading": "TOP TV Shows on Disney+ in Singapore on December 19, 2026",
+      "category": "tv shows",
+      "platform": "Disney+",
+      "date": "December 19, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Loki",
+          "tmdb": {
+            "id": 84958,
+            "media_type": "tv",
+            "release_date": "2021-06-09"
+          }
+        },
+        {
+          "rank": 2,
           "title": "Only Murders in the Building",
           "tmdb": {
             "id": 107113,
@@ -691,49 +732,108 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 3,
+          "title": "VisionQuest",
+          "tmdb": {
+            "id": 213375,
+            "media_type": "tv",
+            "release_date": "2026-10-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Marvel Recap",
+          "tmdb": null
+        },
+        {
+          "rank": 5,
+          "title": "Percy Jackson and the Olympians",
+          "tmdb": {
+            "id": 103540,
+            "media_type": "tv",
+            "release_date": "2023-12-19"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Remarried Empress",
           "tmdb": {
             "id": 279246,
             "media_type": "tv",
             "release_date": "2026-11-03"
           }
+        },
+        {
+          "rank": 7,
+          "title": "Abbott Elementary",
+          "tmdb": {
+            "id": 125935,
+            "media_type": "tv",
+            "release_date": "2021-12-07"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "The Kardashians",
+          "tmdb": {
+            "id": 154521,
+            "media_type": "tv",
+            "release_date": "2022-04-14"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "9-1-1",
+          "tmdb": {
+            "id": 75219,
+            "media_type": "tv",
+            "release_date": "2018-01-03"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "The Perfect Lie",
+          "tmdb": {
+            "id": 307478,
+            "media_type": "tv",
+            "release_date": "2026-10-30"
+          }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Singapore on December 15, 2026",
+      "heading": "TOP Overall on Amazon Prime in Singapore on December 19, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Sacred Jewel",
+          "title": "Nine to Six",
           "tmdb": {
-            "id": 258862,
+            "id": 310209,
             "media_type": "tv",
-            "release_date": "2026-12-05"
+            "release_date": "2026-11-25"
           }
         },
         {
           "rank": 2,
-          "title": "Nayyi Navelli",
+          "title": "Beast Games",
           "tmdb": {
-            "id": 1654581,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
           }
         },
         {
           "rank": 3,
-          "title": "The Man with the Bag",
+          "title": "Tulsa King",
           "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
+            "id": 153312,
+            "media_type": "tv",
+            "release_date": "2022-11-13"
           }
         },
         {
@@ -747,11 +847,11 @@
         },
         {
           "rank": 5,
-          "title": "Nine to Six",
+          "title": "Call Me Bae",
           "tmdb": {
-            "id": 310209,
+            "id": 238108,
             "media_type": "tv",
-            "release_date": "2026-11-25"
+            "release_date": "2024-09-06"
           }
         },
         {
@@ -765,61 +865,6 @@
         },
         {
           "rank": 7,
-          "title": "Blade Runner 2099",
-          "tmdb": {
-            "id": 171802,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Panchayat",
-          "tmdb": {
-            "id": 101352,
-            "media_type": "tv",
-            "release_date": "2020-03-05"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Jailer 2",
-          "tmdb": {
-            "id": 1234139,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Singapore on December 15, 2026",
-      "category": "movies",
-      "platform": "Amazon Prime",
-      "date": "December 15, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Nayyi Navelli",
-          "tmdb": {
-            "id": 1654581,
-            "media_type": "movie",
-            "release_date": "2026-10-16"
-          }
-        },
-        {
-          "rank": 2,
           "title": "The Man with the Bag",
           "tmdb": {
             "id": 1137888,
@@ -828,157 +873,12 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Jailer 2",
-          "tmdb": {
-            "id": 1234139,
-            "media_type": "movie",
-            "release_date": "2026-10-14"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Hunger Games: Catching Fire",
-          "tmdb": {
-            "id": 101299,
-            "media_type": "movie",
-            "release_date": "2013-11-15"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "The Hunger Games",
-          "tmdb": {
-            "id": 70160,
-            "media_type": "movie",
-            "release_date": "2012-03-12"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "The Hunger Games: Mockingjay - Part 1",
-          "tmdb": {
-            "id": 131631,
-            "media_type": "movie",
-            "release_date": "2014-11-19"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Clashing Through the Snow",
-          "tmdb": {
-            "id": 1611767,
-            "media_type": "movie",
-            "release_date": "2026-11-11"
-          }
-        },
-        {
           "rank": 8,
-          "title": "The Hunger Games: Mockingjay - Part 2",
+          "title": "Nayyi Navelli",
           "tmdb": {
-            "id": 131634,
+            "id": 1654581,
             "media_type": "movie",
-            "release_date": "2015-11-18"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Bhogi",
-          "tmdb": {
-            "id": 1450342,
-            "media_type": "movie",
-            "release_date": "2026-11-27"
-          }
-        },
-        {
-          "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone",
-          "tmdb": {
-            "id": 671,
-            "media_type": "movie",
-            "release_date": "2001-11-16"
-          }
-        }
-      ]
-    },
-    {
-      "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Singapore on December 15, 2026",
-      "category": "tv shows",
-      "platform": "Amazon Prime",
-      "date": "December 15, 2026",
-      "title_count": 10,
-      "entries": [
-        {
-          "rank": 1,
-          "title": "Sacred Jewel",
-          "tmdb": {
-            "id": 258862,
-            "media_type": "tv",
-            "release_date": "2026-12-05"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "tmdb": {
-            "id": 84773,
-            "media_type": "tv",
-            "release_date": "2022-09-01"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Nine to Six",
-          "tmdb": {
-            "id": 310209,
-            "media_type": "tv",
-            "release_date": "2026-11-25"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Love in Disguise",
-          "tmdb": {
-            "id": 303745,
-            "media_type": "tv",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 5,
-          "title": "Blade Runner 2099",
-          "tmdb": {
-            "id": 171802,
-            "media_type": "tv",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Panchayat",
-          "tmdb": {
-            "id": 101352,
-            "media_type": "tv",
-            "release_date": "2020-03-05"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "From",
-          "tmdb": {
-            "id": 124364,
-            "media_type": "tv",
-            "release_date": "2022-02-20"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Final Table",
-          "tmdb": {
-            "id": 316702,
-            "media_type": "tv",
-            "release_date": "2026-10-24"
+            "release_date": "2026-10-16"
           }
         },
         {
@@ -992,39 +892,239 @@
         },
         {
           "rank": 10,
-          "title": "The Terminal List",
+          "title": "Sacred Jewel",
           "tmdb": {
-            "id": 120911,
+            "id": 258862,
             "media_type": "tv",
-            "release_date": "2022-06-30"
+            "release_date": "2026-12-05"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.movies",
+      "heading": "TOP Movies on Amazon Prime in Singapore on December 19, 2026",
+      "category": "movies",
+      "platform": "Amazon Prime",
+      "date": "December 19, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "The Man with the Bag",
+          "tmdb": {
+            "id": 1137888,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Nayyi Navelli",
+          "tmdb": {
+            "id": 1654581,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Jailer 2",
+          "tmdb": {
+            "id": 1234139,
+            "media_type": "movie",
+            "release_date": "2026-10-14"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "tmdb": {
+            "id": 671,
+            "media_type": "movie",
+            "release_date": "2001-11-16"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Hunger Games: Catching Fire",
+          "tmdb": {
+            "id": 101299,
+            "media_type": "movie",
+            "release_date": "2013-11-15"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Bhogi",
+          "tmdb": {
+            "id": 1450342,
+            "media_type": "movie",
+            "release_date": "2026-11-27"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Hunger Games",
+          "tmdb": {
+            "id": 70160,
+            "media_type": "movie",
+            "release_date": "2012-03-12"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Clashing Through the Snow",
+          "tmdb": {
+            "id": 1611767,
+            "media_type": "movie",
+            "release_date": "2026-11-11"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Hunger Games: Mockingjay - Part 1",
+          "tmdb": {
+            "id": 131631,
+            "media_type": "movie",
+            "release_date": "2014-11-19"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Harry Potter and the Chamber of Secrets",
+          "tmdb": {
+            "id": 672,
+            "media_type": "movie",
+            "release_date": "2002-11-13"
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon-prime.series",
+      "heading": "TOP TV Shows on Amazon Prime in Singapore on December 19, 2026",
+      "category": "tv shows",
+      "platform": "Amazon Prime",
+      "date": "December 19, 2026",
+      "title_count": 10,
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Nine to Six",
+          "tmdb": {
+            "id": 310209,
+            "media_type": "tv",
+            "release_date": "2026-11-25"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Tulsa King",
+          "tmdb": {
+            "id": 153312,
+            "media_type": "tv",
+            "release_date": "2022-11-13"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "tmdb": {
+            "id": 84773,
+            "media_type": "tv",
+            "release_date": "2022-09-01"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Call Me Bae",
+          "tmdb": {
+            "id": 238108,
+            "media_type": "tv",
+            "release_date": "2024-09-06"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Love in Disguise",
+          "tmdb": {
+            "id": 303745,
+            "media_type": "tv",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Maxton Hall - The World Between Us",
+          "tmdb": {
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Sacred Jewel",
+          "tmdb": {
+            "id": 258862,
+            "media_type": "tv",
+            "release_date": "2026-12-05"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Blade Runner 2099",
+          "tmdb": {
+            "id": 171802,
+            "media_type": "tv",
+            "release_date": "2026-11-24"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Singapore on December 15, 2026",
+      "heading": "TOP Movies on Apple TV in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "F1",
           "tmdb": {
             "id": 911430,
             "media_type": "movie",
             "release_date": "2025-06-25"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Way of the Warrior Kid",
+          "tmdb": {
+            "id": 1280115,
+            "media_type": "movie",
+            "release_date": "2026-11-24"
           }
         },
         {
@@ -1047,15 +1147,6 @@
         },
         {
           "rank": 5,
-          "title": "Matchbox the Movie",
-          "tmdb": {
-            "id": 1148365,
-            "media_type": "movie",
-            "release_date": "2026-10-05"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
@@ -1064,7 +1155,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "The Family Plan 2",
           "tmdb": {
             "id": 1363123,
@@ -1073,40 +1164,49 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Tenzing",
+          "rank": 7,
+          "title": "A Charlie Brown Christmas",
           "tmdb": {
-            "id": 1288069,
+            "id": 13187,
             "media_type": "movie",
-            "release_date": "2026-10-09"
+            "release_date": "1965-12-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Matchbox the Movie",
+          "tmdb": {
+            "id": 1148365,
+            "media_type": "movie",
+            "release_date": "2026-10-05"
           }
         },
         {
           "rank": 9,
+          "title": "The Gorge",
+          "tmdb": {
+            "id": 950396,
+            "media_type": "movie",
+            "release_date": "2025-02-13"
+          }
+        },
+        {
+          "rank": 10,
           "title": "Wolfs",
           "tmdb": {
             "id": 877817,
             "media_type": "movie",
             "release_date": "2024-09-20"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Family Plan",
-          "tmdb": {
-            "id": 1029575,
-            "media_type": "movie",
-            "release_date": "2023-12-14"
-          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Singapore on December 15, 2026",
+      "heading": "TOP TV Shows on Apple TV in Singapore on December 19, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1120,33 +1220,6 @@
         },
         {
           "rank": 2,
-          "title": "Ted Lasso",
-          "tmdb": {
-            "id": 97546,
-            "media_type": "tv",
-            "release_date": "2020-08-14"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "Slow Horses",
-          "tmdb": {
-            "id": 95480,
-            "media_type": "tv",
-            "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Nocturne",
           "tmdb": {
             "id": 292741,
@@ -1155,12 +1228,39 @@
           }
         },
         {
-          "rank": 6,
+          "rank": 3,
+          "title": "Ted Lasso",
+          "tmdb": {
+            "id": 97546,
+            "media_type": "tv",
+            "release_date": "2020-08-14"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Stick",
           "tmdb": {
             "id": 248830,
             "media_type": "tv",
             "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Slow Horses",
+          "tmdb": {
+            "id": 95480,
+            "media_type": "tv",
+            "release_date": "2022-04-01"
           }
         },
         {
@@ -1183,39 +1283,39 @@
         },
         {
           "rank": 9,
-          "title": "Severance",
-          "tmdb": {
-            "id": 95396,
-            "media_type": "tv",
-            "release_date": "2022-02-17"
-          }
-        },
-        {
-          "rank": 10,
           "title": "Awkwafina: The Unlikely Cook",
           "tmdb": {
             "id": 306179,
             "media_type": "tv",
             "release_date": "2026-11-06"
           }
+        },
+        {
+          "rank": 10,
+          "title": "Severance",
+          "tmdb": {
+            "id": 95396,
+            "media_type": "tv",
+            "release_date": "2022-02-17"
+          }
         }
       ]
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Singapore on December 15, 2026",
+      "heading": "TOP Movies on Apple TV Store in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Mission: Impossible",
+          "title": "Bumblebee",
           "tmdb": {
-            "id": 954,
+            "id": 424783,
             "media_type": "movie",
-            "release_date": "1996-05-22"
+            "release_date": "2018-11-22"
           }
         },
         {
@@ -1229,6 +1329,33 @@
         },
         {
           "rank": 3,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Despicable Me",
+          "tmdb": {
+            "id": 20352,
+            "media_type": "movie",
+            "release_date": "2010-07-08"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Skyfall",
+          "tmdb": {
+            "id": 37724,
+            "media_type": "movie",
+            "release_date": "2012-10-24"
+          }
+        },
+        {
+          "rank": 6,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "tmdb": {
             "id": 695721,
@@ -1237,7 +1364,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 7,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1246,7 +1373,7 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 8,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -1255,71 +1382,35 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Pride & Prejudice",
-          "tmdb": {
-            "id": 4348,
-            "media_type": "movie",
-            "release_date": "2005-09-16"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "Venom",
-          "tmdb": {
-            "id": 335983,
-            "media_type": "movie",
-            "release_date": "2018-09-28"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Heart of the Beast",
+          "title": "The Shawshank Redemption",
           "tmdb": {
-            "id": 1263337,
+            "id": 278,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "1994-09-23"
           }
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: Catching Fire",
+          "title": "Fast X",
           "tmdb": {
-            "id": 101299,
+            "id": 385687,
             "media_type": "movie",
-            "release_date": "2013-11-15"
+            "release_date": "2023-05-17"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Singapore on December 15, 2026",
+      "heading": "TOP Movies on Google in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Odyssey",
-          "tmdb": {
-            "id": 1368337,
-            "media_type": "movie",
-            "release_date": "2026-07-15"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1328,6 +1419,15 @@
           }
         },
         {
+          "rank": 2,
+          "title": "The Odyssey",
+          "tmdb": {
+            "id": 1368337,
+            "media_type": "movie",
+            "release_date": "2026-07-15"
+          }
+        },
+        {
           "rank": 3,
           "title": "Resident Evil",
           "tmdb": {
@@ -1347,42 +1447,24 @@
         },
         {
           "rank": 5,
-          "title": "The Super Mario Galaxy Movie",
+          "title": "Obsession",
           "tmdb": {
-            "id": 1226863,
+            "id": 1339713,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2026-05-13"
           }
         },
         {
           "rank": 6,
-          "title": "The Hunger Games: Mockingjay - Part 1",
+          "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
-            "id": 131631,
+            "id": 671,
             "media_type": "movie",
-            "release_date": "2014-11-19"
+            "release_date": "2001-11-16"
           }
         },
         {
           "rank": 7,
-          "title": "Minions & Monsters",
-          "tmdb": {
-            "id": 1315772,
-            "media_type": "movie",
-            "release_date": "2026-06-24"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Last Samurai",
-          "tmdb": {
-            "id": 616,
-            "media_type": "movie",
-            "release_date": "2003-12-05"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Dune",
           "tmdb": {
             "id": 438631,
@@ -1391,35 +1473,44 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Other Mommy",
+          "rank": 8,
+          "title": "The Passion of the Christ",
           "tmdb": {
-            "id": 1400837,
+            "id": 615,
             "media_type": "movie",
-            "release_date": "2026-10-07"
+            "release_date": "2004-02-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "tmdb": {
+            "id": 12445,
+            "media_type": "movie",
+            "release_date": "2011-07-12"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "mewatch.movies",
-      "heading": "TOP Movies on meWatch in Singapore on December 15, 2026",
+      "heading": "TOP Movies on meWatch in Singapore on December 19, 2026",
       "category": "movies",
       "platform": "meWatch",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Anaconda",
-          "tmdb": {
-            "id": 1252428,
-            "media_type": "movie",
-            "release_date": "2024-03-01"
-          }
-        },
-        {
-          "rank": 2,
           "title": "High Forces",
           "tmdb": {
             "id": 949709,
@@ -1428,21 +1519,30 @@
           }
         },
         {
-          "rank": 3,
-          "title": "The Shallows",
+          "rank": 2,
+          "title": "Anaconda",
           "tmdb": {
-            "id": 332567,
+            "id": 1234731,
             "media_type": "movie",
-            "release_date": "2016-06-24"
+            "release_date": "2025-12-24"
           }
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Train to Busan",
           "tmdb": {
             "id": 396535,
             "media_type": "movie",
             "release_date": "2016-07-20"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "The Shallows",
+          "tmdb": {
+            "id": 332567,
+            "media_type": "movie",
+            "release_date": "2016-06-24"
           }
         },
         {
@@ -1456,6 +1556,15 @@
         },
         {
           "rank": 6,
+          "title": "Kabali",
+          "tmdb": {
+            "id": 366080,
+            "media_type": "movie",
+            "release_date": "2016-07-22"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Ne Zha",
           "tmdb": {
             "id": 615453,
@@ -1464,71 +1573,44 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Hum Aapke Hain Koun",
-          "tmdb": {
-            "id": 46387,
-            "media_type": "movie",
-            "release_date": "1994-08-05"
-          }
-        },
-        {
           "rank": 8,
-          "title": "Anantha Poongattre...",
+          "title": "The Best Bet",
           "tmdb": {
-            "id": 78472,
+            "id": 264762,
             "media_type": "movie",
-            "release_date": "1999-05-27"
+            "release_date": "2004-06-09"
           }
         },
         {
           "rank": 9,
-          "title": "Pokkiri Raja",
+          "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
           "tmdb": {
-            "id": 331553,
+            "id": 1311031,
             "media_type": "movie",
-            "release_date": "1982-01-14"
+            "release_date": "2025-07-18"
           }
         },
         {
           "rank": 10,
-          "title": "Barbie Presents: Thumbelina",
+          "title": "Kadaikutty Singam",
           "tmdb": {
-            "id": 16418,
+            "id": 498821,
             "media_type": "movie",
-            "release_date": "2009-02-24"
+            "release_date": "2018-07-13"
           }
         }
       ]
     },
     {
       "catalog_id": "mewatch.series",
-      "heading": "TOP TV Shows on meWatch in Singapore on December 15, 2026",
+      "heading": "TOP TV Shows on meWatch in Singapore on December 19, 2026",
       "category": "tv shows",
       "platform": "meWatch",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Indebted",
-          "tmdb": {
-            "id": 97039,
-            "media_type": "tv",
-            "release_date": "2020-02-06"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Golden City",
-          "tmdb": {
-            "id": 585067,
-            "media_type": "movie",
-            "release_date": "2018-12-02"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Su Ji and U Ri",
           "tmdb": {
             "id": 246331,
@@ -1537,34 +1619,25 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Proud Of You",
+          "rank": 2,
+          "title": "Indebted",
           "tmdb": {
-            "id": 756919,
+            "id": 97039,
+            "media_type": "tv",
+            "release_date": "2020-02-06"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Golden City",
+          "tmdb": {
+            "id": 585067,
             "media_type": "movie",
-            "release_date": "2020-10-01"
+            "release_date": "2018-12-02"
           }
         },
         {
-          "rank": 5,
-          "title": "Stolen Identity",
-          "tmdb": {
-            "id": 311143,
-            "media_type": "tv",
-            "release_date": "2026-02-09"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Encounter",
-          "tmdb": {
-            "id": 83941,
-            "media_type": "tv",
-            "release_date": "2018-11-28"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Must Date the Playboy!",
           "tmdb": {
             "id": 321944,
@@ -1573,12 +1646,39 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Unchained Medley",
+          "rank": 5,
+          "title": "Proud Of You",
           "tmdb": {
-            "id": 229343,
+            "id": 756919,
+            "media_type": "movie",
+            "release_date": "2020-10-01"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "The Leftovers",
+          "tmdb": {
+            "id": 54344,
             "media_type": "tv",
-            "release_date": "2023-07-03"
+            "release_date": "2014-06-29"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Stolen Identity",
+          "tmdb": {
+            "id": 311143,
+            "media_type": "tv",
+            "release_date": "2026-02-09"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Encounter",
+          "tmdb": {
+            "id": 83941,
+            "media_type": "tv",
+            "release_date": "2018-11-28"
           }
         },
         {
@@ -1592,17 +1692,21 @@
         },
         {
           "rank": 10,
-          "title": "Shermin's Manga Mayhem",
-          "tmdb": null
+          "title": "Come Home Love: Lo and Behold",
+          "tmdb": {
+            "id": 91759,
+            "media_type": "tv",
+            "release_date": "2017-02-20"
+          }
         }
       ]
     },
     {
       "catalog_id": "viu.series",
-      "heading": "TOP TV Shows on Viu in Singapore on December 15, 2026",
+      "heading": "TOP TV Shows on Viu in Singapore on December 19, 2026",
       "category": "tv shows",
       "platform": "Viu",
-      "date": "December 15, 2026",
+      "date": "December 19, 2026",
       "title_count": 10,
       "entries": [
         {
