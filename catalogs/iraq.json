@@ -1,16 +1,16 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/iraq/",
-  "page_title": "TOP 10 on Streaming in Iraq on December 21, 2026",
+  "page_title": "TOP 10 on Streaming in Iraq on December 22, 2026",
   "region": "iraq",
-  "date": "December 21, 2026",
-  "scraped_at_utc": "2026-12-21T22:48:54.723872+00:00",
+  "date": "December 22, 2026",
+  "scraped_at_utc": "2026-12-22T21:05:56.722976+00:00",
   "charts": [
     {
       "catalog_id": "shahid.movies",
-      "heading": "TOP Movies on Shahid in Iraq on December 21, 2026",
+      "heading": "TOP Movies on Shahid in Iraq on December 22, 2026",
       "category": "movies",
       "platform": "Shahid",
-      "date": "December 21, 2026",
+      "date": "December 22, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -33,11 +33,6 @@
         },
         {
           "rank": 3,
-          "title": "Ma Waraa' Anbar El Mout",
-          "tmdb": null
-        },
-        {
-          "rank": 4,
           "title": "Another One",
           "tmdb": {
             "id": 961761,
@@ -46,34 +41,30 @@
           }
         },
         {
+          "rank": 4,
+          "title": "Ma Waraa' Anbar El Mout",
+          "tmdb": null
+        },
+        {
           "rank": 5,
-          "title": "6 Days",
+          "title": "What's the Big Deal?!",
           "tmdb": {
-            "id": 347984,
+            "id": 419499,
             "media_type": "movie",
-            "release_date": "2017-07-09"
+            "release_date": "2016-11-09"
           }
         },
         {
           "rank": 6,
-          "title": "What's the Big Deal?!",
+          "title": "Bahebek",
           "tmdb": {
-            "id": 1324315,
+            "id": 969880,
             "media_type": "movie",
-            "release_date": "2025-10-01"
+            "release_date": "2022-07-07"
           }
         },
         {
           "rank": 7,
-          "title": "Diablo",
-          "tmdb": {
-            "id": 1127110,
-            "media_type": "movie",
-            "release_date": "2025-06-13"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Shelter",
           "tmdb": {
             "id": 1290821,
@@ -82,12 +73,21 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Bahebek",
+          "rank": 8,
+          "title": "6 Days",
           "tmdb": {
-            "id": 969880,
+            "id": 347984,
             "media_type": "movie",
-            "release_date": "2022-07-07"
+            "release_date": "2017-07-09"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Diablo",
+          "tmdb": {
+            "id": 1127110,
+            "media_type": "movie",
+            "release_date": "2025-06-13"
           }
         },
         {
@@ -99,14 +99,19 @@
     },
     {
       "catalog_id": "shahid.series",
-      "heading": "TOP TV Shows on Shahid in Iraq on December 21, 2026",
+      "heading": "TOP TV Shows on Shahid in Iraq on December 22, 2026",
       "category": "tv shows",
       "platform": "Shahid",
-      "date": "December 21, 2026",
+      "date": "December 22, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Best Match",
+          "tmdb": null
+        },
+        {
+          "rank": 2,
           "title": "Sins and Roses",
           "tmdb": {
             "id": 300388,
@@ -115,23 +120,18 @@
           }
         },
         {
-          "rank": 2,
-          "title": "The Best Match",
-          "tmdb": null
-        },
-        {
           "rank": 3,
-          "title": "You are the One I Love",
-          "tmdb": null
-        },
-        {
-          "rank": 4,
           "title": "Far Away",
           "tmdb": {
             "id": 274556,
             "media_type": "tv",
             "release_date": "2024-11-11"
           }
+        },
+        {
+          "rank": 4,
+          "title": "You are the One I Love",
+          "tmdb": null
         },
         {
           "rank": 5,
@@ -153,20 +153,20 @@
         },
         {
           "rank": 7,
-          "title": "Possible Love",
-          "tmdb": {
-            "id": 322499,
-            "media_type": "tv",
-            "release_date": "2026-06-18"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Esref Ruya",
           "tmdb": {
             "id": 283123,
             "media_type": "tv",
             "release_date": "2025-03-19"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Possible Love",
+          "tmdb": {
+            "id": 322499,
+            "media_type": "tv",
+            "release_date": "2026-06-18"
           }
         },
         {
