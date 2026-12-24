@@ -1,47 +1,29 @@
 {
   "source": "https://flixpatrol.com/top10/streaming/norway/",
-  "page_title": "TOP 10 on Streaming in Norway on December 21, 2026",
+  "page_title": "TOP 10 on Streaming in Norway on December 24, 2026",
   "region": "norway",
-  "date": "December 21, 2026",
-  "scraped_at_utc": "2026-12-21T22:52:17.070063+00:00",
+  "date": "December 24, 2026",
+  "scraped_at_utc": "2026-12-24T20:57:57.998055+00:00",
   "charts": [
     {
       "catalog_id": "netflix.movies",
-      "heading": "TOP Movies on Netflix in Norway on December 21, 2026",
+      "heading": "TOP Movies on Netflix in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Netflix",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Give Me Some Sugah",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "tmdb": {
-            "id": 1559982,
+            "id": 1457866,
             "media_type": "movie",
-            "release_date": "2026-12-16"
+            "release_date": "2026-11-24"
           }
         },
         {
           "rank": 2,
-          "title": "Mission: Impossible - The Final Reckoning",
-          "tmdb": {
-            "id": 575265,
-            "media_type": "movie",
-            "release_date": "2025-05-17"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Bad Day",
-          "tmdb": {
-            "id": 1515392,
-            "media_type": "movie",
-            "release_date": "2026-12-11"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Holiday",
           "tmdb": {
             "id": 1581,
@@ -50,25 +32,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "A Deadly Affair: The Pamela Smart Story",
-          "tmdb": {
-            "id": 1831555,
-            "media_type": "movie",
-            "release_date": "2026-12-16"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "One Battle After Another",
-          "tmdb": {
-            "id": 1054867,
-            "media_type": "movie",
-            "release_date": "2025-09-23"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 3,
           "title": "The Grinch",
           "tmdb": {
             "id": 360920,
@@ -77,16 +41,43 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Hope",
+          "rank": 4,
+          "title": "National Lampoon's Christmas Vacation",
           "tmdb": {
-            "id": 1058424,
+            "id": 5825,
             "media_type": "movie",
-            "release_date": "2026-07-15"
+            "release_date": "1989-11-30"
           }
         },
         {
-          "rank": 9,
+          "rank": 5,
+          "title": "Give Me Some Sugah",
+          "tmdb": {
+            "id": 1559982,
+            "media_type": "movie",
+            "release_date": "2026-12-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "How the Grinch Stole Christmas",
+          "tmdb": {
+            "id": 8871,
+            "media_type": "movie",
+            "release_date": "2000-11-17"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
+          }
+        },
+        {
+          "rank": 8,
           "title": "The Christmas Switch",
           "tmdb": {
             "id": 1757174,
@@ -95,22 +86,31 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Guarding Stars",
+          "rank": 9,
+          "title": "Mission: Impossible - The Final Reckoning",
           "tmdb": {
-            "id": 1551025,
+            "id": 575265,
             "media_type": "movie",
-            "release_date": "2026-11-18"
+            "release_date": "2025-05-17"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Ray Gunn",
+          "tmdb": {
+            "id": 940009,
+            "media_type": "movie",
+            "release_date": "2026-12-02"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.series",
-      "heading": "TOP TV Shows on Netflix in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on Netflix in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "Netflix",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -151,11 +151,11 @@
         },
         {
           "rank": 5,
-          "title": "Pride and Prejudice",
+          "title": "Lawmen: Bass Reeves",
           "tmdb": {
-            "id": 288672,
+            "id": 157732,
             "media_type": "tv",
-            "release_date": "2026-12-03"
+            "release_date": "2023-11-05"
           }
         },
         {
@@ -169,15 +169,24 @@
         },
         {
           "rank": 7,
-          "title": "Lawmen: Bass Reeves",
+          "title": "Pride and Prejudice",
           "tmdb": {
-            "id": 157732,
+            "id": 288672,
             "media_type": "tv",
-            "release_date": "2023-11-05"
+            "release_date": "2026-12-03"
           }
         },
         {
           "rank": 8,
+          "title": "A Storm for Christmas",
+          "tmdb": {
+            "id": 210532,
+            "media_type": "tv",
+            "release_date": "2022-12-16"
+          }
+        },
+        {
+          "rank": 9,
           "title": "The Hunting Wives",
           "tmdb": {
             "id": 244447,
@@ -186,31 +195,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Beyond Society",
-          "tmdb": {
-            "id": 330808,
-            "media_type": "tv",
-            "release_date": "2026-12-18"
-          }
-        },
-        {
           "rank": 10,
-          "title": "A Storm for Christmas",
+          "title": "Unaccustomed Earth",
           "tmdb": {
-            "id": 210532,
+            "id": 289729,
             "media_type": "tv",
-            "release_date": "2022-12-16"
+            "release_date": "2026-12-17"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-movies",
-      "heading": "TOP Kids Movies on Netflix in Norway on December 21, 2026",
+      "heading": "TOP Kids Movies on Netflix in Norway on December 24, 2026",
       "category": "kids movies",
       "platform": "Netflix",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -224,11 +224,11 @@
         },
         {
           "rank": 2,
-          "title": "Ray Gunn",
+          "title": "How the Grinch Stole Christmas",
           "tmdb": {
-            "id": 940009,
+            "id": 8871,
             "media_type": "movie",
-            "release_date": "2026-12-02"
+            "release_date": "2000-11-17"
           }
         },
         {
@@ -242,11 +242,11 @@
         },
         {
           "rank": 4,
-          "title": "How the Grinch Stole Christmas",
+          "title": "Ray Gunn",
           "tmdb": {
-            "id": 8871,
+            "id": 940009,
             "media_type": "movie",
-            "release_date": "2000-11-17"
+            "release_date": "2026-12-02"
           }
         },
         {
@@ -260,24 +260,6 @@
         },
         {
           "rank": 6,
-          "title": "PAW Patrol: The Movie",
-          "tmdb": {
-            "id": 675445,
-            "media_type": "movie",
-            "release_date": "2021-08-09"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Elf",
-          "tmdb": {
-            "id": 10719,
-            "media_type": "movie",
-            "release_date": "2003-11-07"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Pettson and Findus: The Best Christmas Ever",
           "tmdb": {
             "id": 423516,
@@ -286,7 +268,7 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 7,
           "title": "Klaus",
           "tmdb": {
             "id": 508965,
@@ -295,22 +277,40 @@
           }
         },
         {
-          "rank": 10,
-          "title": "The Christmas Chronicles: Part Two",
+          "rank": 8,
+          "title": "Elf",
           "tmdb": {
-            "id": 654028,
+            "id": 10719,
             "media_type": "movie",
-            "release_date": "2020-11-18"
+            "release_date": "2003-11-07"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "March of the Jaguars",
+          "tmdb": {
+            "id": 1487852,
+            "media_type": "movie",
+            "release_date": "2026-10-16"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "PAW Patrol: The Movie",
+          "tmdb": {
+            "id": 675445,
+            "media_type": "movie",
+            "release_date": "2021-08-09"
           }
         }
       ]
     },
     {
       "catalog_id": "netflix.kids-tv-shows",
-      "heading": "TOP Kids TV Shows on Netflix in Norway on December 21, 2026",
+      "heading": "TOP Kids TV Shows on Netflix in Norway on December 24, 2026",
       "category": "kids tv shows",
       "platform": "Netflix",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -333,6 +333,15 @@
         },
         {
           "rank": 3,
+          "title": "The Boss Baby: Christmas Bonus",
+          "tmdb": {
+            "id": 1045944,
+            "media_type": "movie",
+            "release_date": "2022-12-06"
+          }
+        },
+        {
+          "rank": 4,
           "title": "CoComelon Lane",
           "tmdb": {
             "id": 209710,
@@ -341,25 +350,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Mark Rober's CrunchLabs",
-          "tmdb": {
-            "id": 306074,
-            "media_type": "tv",
-            "release_date": "2025-11-19"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Man Vs Baby",
-          "tmdb": {
-            "id": 279601,
-            "media_type": "tv",
-            "release_date": "2025-12-11"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Hot Wheels Let's Race: Attack of the T-Rex",
           "tmdb": {
             "id": 1802674,
@@ -368,12 +359,21 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Boss Baby: Christmas Bonus",
+          "rank": 6,
+          "title": "Man Vs Baby",
           "tmdb": {
-            "id": 1045944,
-            "media_type": "movie",
-            "release_date": "2022-12-06"
+            "id": 279601,
+            "media_type": "tv",
+            "release_date": "2025-12-11"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Mark Rober's CrunchLabs",
+          "tmdb": {
+            "id": 306074,
+            "media_type": "tv",
+            "release_date": "2025-11-19"
           }
         },
         {
@@ -387,11 +387,11 @@
         },
         {
           "rank": 9,
-          "title": "Gabby's Dollhouse",
+          "title": "Peppa Pig",
           "tmdb": {
-            "id": 111474,
+            "id": 12225,
             "media_type": "tv",
-            "release_date": "2021-01-05"
+            "release_date": "2004-05-31"
           }
         },
         {
@@ -407,41 +407,14 @@
     },
     {
       "catalog_id": "hbo-max.movies",
-      "heading": "TOP Movies on HBO Max in Norway on December 21, 2026",
+      "heading": "TOP Movies on HBO Max in Norway on December 24, 2026",
       "category": "movies",
       "platform": "HBO Max",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Dune",
-          "tmdb": {
-            "id": 438631,
-            "media_type": "movie",
-            "release_date": "2021-09-15"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Practical Magic 2",
-          "tmdb": {
-            "id": 1302904,
-            "media_type": "movie",
-            "release_date": "2026-09-09"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Harry Potter and the Philosopher's Stone",
           "tmdb": {
             "id": 671,
@@ -450,34 +423,43 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Harry Potter and the Chamber of Secrets",
+          "rank": 2,
+          "title": "Dune: Part Two",
           "tmdb": {
-            "id": 672,
+            "id": 693134,
             "media_type": "movie",
-            "release_date": "2002-11-13"
+            "release_date": "2024-02-27"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Dune",
+          "tmdb": {
+            "id": 438631,
+            "media_type": "movie",
+            "release_date": "2021-09-15"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Practical Magic 2",
+          "tmdb": {
+            "id": 1302904,
+            "media_type": "movie",
+            "release_date": "2026-09-09"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "The Polar Express",
+          "tmdb": {
+            "id": 5255,
+            "media_type": "movie",
+            "release_date": "2004-11-10"
           }
         },
         {
           "rank": 6,
-          "title": "Harry Potter and the Prisoner of Azkaban",
-          "tmdb": {
-            "id": 673,
-            "media_type": "movie",
-            "release_date": "2004-05-31"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Harry Potter and the Half-Blood Prince",
-          "tmdb": {
-            "id": 767,
-            "media_type": "movie",
-            "release_date": "2009-07-15"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Gladiator II",
           "tmdb": {
             "id": 558449,
@@ -486,40 +468,58 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Harry Potter and the Goblet of Fire",
+          "rank": 7,
+          "title": "Journey to the Center of the Earth",
           "tmdb": {
-            "id": 674,
+            "id": 88751,
             "media_type": "movie",
-            "release_date": "2005-11-16"
+            "release_date": "2008-07-10"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "William Tell",
+          "tmdb": {
+            "id": 1195631,
+            "media_type": "movie",
+            "release_date": "2025-01-17"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "The Golden Compass",
+          "tmdb": {
+            "id": 2268,
+            "media_type": "movie",
+            "release_date": "2007-12-04"
           }
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
+          "title": "Journey 2: The Mysterious Island",
           "tmdb": {
-            "id": 12445,
+            "id": 72545,
             "media_type": "movie",
-            "release_date": "2011-07-12"
+            "release_date": "2012-01-19"
           }
         }
       ]
     },
     {
       "catalog_id": "hbo-max.series",
-      "heading": "TOP TV Shows on HBO Max in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on HBO Max in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "HBO Max",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Strike",
+          "title": "The Gilded Age",
           "tmdb": {
-            "id": 72748,
+            "id": 81723,
             "media_type": "tv",
-            "release_date": "2017-08-27"
+            "release_date": "2022-01-24"
           }
         },
         {
@@ -533,24 +533,6 @@
         },
         {
           "rank": 3,
-          "title": "The Gilded Age",
-          "tmdb": {
-            "id": 81723,
-            "media_type": "tv",
-            "release_date": "2022-01-24"
-          }
-        },
-        {
-          "rank": 4,
-          "title": "The Institute",
-          "tmdb": {
-            "id": 253372,
-            "media_type": "tv",
-            "release_date": "2025-07-13"
-          }
-        },
-        {
-          "rank": 5,
           "title": "90 Day Fiancé: The Other Way",
           "tmdb": {
             "id": 90046,
@@ -559,12 +541,30 @@
           }
         },
         {
-          "rank": 6,
-          "title": "90 Day: The Last Resort",
+          "rank": 4,
+          "title": "Strike",
           "tmdb": {
-            "id": 230272,
+            "id": 72748,
             "media_type": "tv",
-            "release_date": "2023-08-14"
+            "release_date": "2017-08-27"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Gold Rush",
+          "tmdb": {
+            "id": 34634,
+            "media_type": "tv",
+            "release_date": "2010-12-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "South Park",
+          "tmdb": {
+            "id": 2190,
+            "media_type": "tv",
+            "release_date": "1997-08-13"
           }
         },
         {
@@ -578,39 +578,39 @@
         },
         {
           "rank": 8,
-          "title": "90 Day: Hunt For Love",
+          "title": "90 Day: The Last Resort",
           "tmdb": {
-            "id": 290564,
+            "id": 230272,
             "media_type": "tv",
-            "release_date": "2025-05-26"
+            "release_date": "2023-08-14"
           }
         },
         {
           "rank": 9,
-          "title": "Georgie & Mandy's First Marriage",
+          "title": "The Institute",
           "tmdb": {
-            "id": 243875,
+            "id": 253372,
             "media_type": "tv",
-            "release_date": "2024-10-17"
+            "release_date": "2025-07-13"
           }
         },
         {
           "rank": 10,
-          "title": "Jaget",
+          "title": "Nissene på låven",
           "tmdb": {
-            "id": 234548,
+            "id": 16014,
             "media_type": "tv",
-            "release_date": "2023-10-01"
+            "release_date": "2001-12-01"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.movies",
-      "heading": "TOP Movies on Disney+ in Norway on December 21, 2026",
+      "heading": "TOP Movies on Disney+ in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Disney+",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -642,15 +642,6 @@
         },
         {
           "rank": 4,
-          "title": "Home Alone 4",
-          "tmdb": {
-            "id": 12536,
-            "media_type": "movie",
-            "release_date": "2002-11-03"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Die Hard",
           "tmdb": {
             "id": 562,
@@ -659,30 +650,39 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Home Alone 4",
+          "tmdb": {
+            "id": 12536,
+            "media_type": "movie",
+            "release_date": "2002-11-03"
+          }
+        },
+        {
           "rank": 6,
-          "title": "Avengers: Endgame",
-          "tmdb": {
-            "id": 299534,
-            "media_type": "movie",
-            "release_date": "2019-04-24"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "Home Alone 3",
-          "tmdb": {
-            "id": 9714,
-            "media_type": "movie",
-            "release_date": "1997-12-12"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Mickey's Twice Upon a Christmas",
           "tmdb": {
             "id": 13378,
             "media_type": "movie",
             "release_date": "2004-11-09"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "Mickey's Home Alone",
+          "tmdb": {
+            "id": 1715686,
+            "media_type": "movie",
+            "release_date": "2026-11-26"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Home Alone 3",
+          "tmdb": {
+            "id": 9714,
+            "media_type": "movie",
+            "release_date": "1997-12-12"
           }
         },
         {
@@ -696,21 +696,21 @@
         },
         {
           "rank": 10,
-          "title": "Dasher",
+          "title": "Avengers: Infinity War",
           "tmdb": {
-            "id": 1817736,
+            "id": 299536,
             "media_type": "movie",
-            "release_date": "2026-11-27"
+            "release_date": "2018-04-25"
           }
         }
       ]
     },
     {
       "catalog_id": "disney.series",
-      "heading": "TOP TV Shows on Disney+ in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on Disney+ in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "Disney+",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -724,11 +724,11 @@
         },
         {
           "rank": 2,
-          "title": "Tracker",
+          "title": "Abbott Elementary",
           "tmdb": {
-            "id": 211288,
+            "id": 125935,
             "media_type": "tv",
-            "release_date": "2024-02-11"
+            "release_date": "2021-12-07"
           }
         },
         {
@@ -742,6 +742,15 @@
         },
         {
           "rank": 4,
+          "title": "Tracker",
+          "tmdb": {
+            "id": 211288,
+            "media_type": "tv",
+            "release_date": "2024-02-11"
+          }
+        },
+        {
+          "rank": 5,
           "title": "Percy Jackson and the Olympians",
           "tmdb": {
             "id": 103540,
@@ -750,7 +759,16 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Marvel Recap",
+          "tmdb": {
+            "id": 346404,
+            "media_type": "tv",
+            "release_date": "2026-12-19"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Loki",
           "tmdb": {
             "id": 84958,
@@ -759,16 +777,7 @@
           }
         },
         {
-          "rank": 6,
-          "title": "VisionQuest",
-          "tmdb": {
-            "id": 213375,
-            "media_type": "tv",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
-          "rank": 7,
+          "rank": 8,
           "title": "Overkill: What Happened to Todd Stermer?",
           "tmdb": {
             "id": 345210,
@@ -777,40 +786,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "The Simpsons",
-          "tmdb": {
-            "id": 456,
-            "media_type": "tv",
-            "release_date": "1989-12-17"
-          }
-        },
-        {
           "rank": 9,
-          "title": "The Secret Lives of Mormon Wives: Orange County",
+          "title": "VisionQuest",
           "tmdb": {
-            "id": 320507,
+            "id": 213375,
             "media_type": "tv",
-            "release_date": "2026-11-12"
+            "release_date": "2026-10-13"
           }
         },
         {
           "rank": 10,
-          "title": "Grey's Anatomy",
+          "title": "A Christmas Carol",
           "tmdb": {
-            "id": 1416,
+            "id": 321777,
             "media_type": "tv",
-            "release_date": "2005-03-27"
+            "release_date": "2019-12-22"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.overall",
-      "heading": "TOP Overall on Amazon Prime in Norway on December 21, 2026",
+      "heading": "TOP Overall on Amazon Prime in Norway on December 24, 2026",
       "category": "overall",
       "platform": "Amazon Prime",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -824,11 +824,11 @@
         },
         {
           "rank": 2,
-          "title": "The Man with the Bag",
+          "title": "Maxton Hall - The World Between Us",
           "tmdb": {
-            "id": 1137888,
-            "media_type": "movie",
-            "release_date": "2026-12-02"
+            "id": 250670,
+            "media_type": "tv",
+            "release_date": "2024-05-09"
           }
         },
         {
@@ -842,24 +842,15 @@
         },
         {
           "rank": 4,
-          "title": "The Nation's Gambit",
+          "title": "The Man with the Bag",
           "tmdb": {
-            "id": 1052577,
+            "id": 1137888,
             "media_type": "movie",
-            "release_date": "2026-09-11"
+            "release_date": "2026-12-02"
           }
         },
         {
           "rank": 5,
-          "title": "Maxton Hall - The World Between Us",
-          "tmdb": {
-            "id": 250670,
-            "media_type": "tv",
-            "release_date": "2024-05-09"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Love Actually",
           "tmdb": {
             "id": 508,
@@ -868,12 +859,21 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "The Traitor Within",
           "tmdb": {
             "id": 300755,
             "media_type": "tv",
             "release_date": "2026-10-30"
+          }
+        },
+        {
+          "rank": 7,
+          "title": "The Nation's Gambit",
+          "tmdb": {
+            "id": 1052577,
+            "media_type": "movie",
+            "release_date": "2026-09-11"
           }
         },
         {
@@ -896,21 +896,21 @@
         },
         {
           "rank": 10,
-          "title": "The Beast",
+          "title": "Clashing Through the Snow",
           "tmdb": {
-            "id": 1185344,
+            "id": 1611767,
             "media_type": "movie",
-            "release_date": "2026-10-08"
+            "release_date": "2026-11-11"
           }
         }
       ]
     },
     {
       "catalog_id": "amazon-prime.movies",
-      "heading": "TOP Movies on Amazon Prime in Norway on December 21, 2026",
+      "heading": "TOP Movies on Amazon Prime in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Amazon Prime",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -924,20 +924,20 @@
         },
         {
           "rank": 2,
-          "title": "The Nation's Gambit",
-          "tmdb": {
-            "id": 1052577,
-            "media_type": "movie",
-            "release_date": "2026-09-11"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Love Actually",
           "tmdb": {
             "id": 508,
             "media_type": "movie",
             "release_date": "2003-09-07"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "The Nation's Gambit",
+          "tmdb": {
+            "id": 1052577,
+            "media_type": "movie",
+            "release_date": "2026-09-11"
           }
         },
         {
@@ -951,15 +951,6 @@
         },
         {
           "rank": 5,
-          "title": "The Beast",
-          "tmdb": {
-            "id": 1185344,
-            "media_type": "movie",
-            "release_date": "2026-10-08"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Clashing Through the Snow",
           "tmdb": {
             "id": 1611767,
@@ -968,21 +959,30 @@
           }
         },
         {
-          "rank": 7,
-          "title": "The Weight",
+          "rank": 6,
+          "title": "The Beast",
           "tmdb": {
-            "id": 1433583,
+            "id": 1185344,
             "media_type": "movie",
-            "release_date": "2026-09-16"
+            "release_date": "2026-10-08"
           }
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "The Holiday",
           "tmdb": {
             "id": 1581,
             "media_type": "movie",
             "release_date": "2006-12-05"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Verity",
+          "tmdb": {
+            "id": 1283515,
+            "media_type": "movie",
+            "release_date": "2026-09-30"
           }
         },
         {
@@ -1007,10 +1007,10 @@
     },
     {
       "catalog_id": "amazon-prime.series",
-      "heading": "TOP TV Shows on Amazon Prime in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on Amazon Prime in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "Amazon Prime",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1024,20 +1024,20 @@
         },
         {
           "rank": 2,
-          "title": "Beast Games",
-          "tmdb": {
-            "id": 249522,
-            "media_type": "tv",
-            "release_date": "2024-12-19"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Maxton Hall - The World Between Us",
           "tmdb": {
             "id": 250670,
             "media_type": "tv",
             "release_date": "2024-05-09"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Beast Games",
+          "tmdb": {
+            "id": 249522,
+            "media_type": "tv",
+            "release_date": "2024-12-19"
           }
         },
         {
@@ -1078,15 +1078,6 @@
         },
         {
           "rank": 8,
-          "title": "Campus Drivers",
-          "tmdb": {
-            "id": 303044,
-            "media_type": "tv",
-            "release_date": "2026-11-06"
-          }
-        },
-        {
-          "rank": 9,
           "title": "The Terminal List",
           "tmdb": {
             "id": 120911,
@@ -1095,35 +1086,35 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Clarkson's Farm",
+          "rank": 9,
+          "title": "Campus Drivers",
           "tmdb": {
-            "id": 117648,
+            "id": 303044,
             "media_type": "tv",
-            "release_date": "2021-06-11"
+            "release_date": "2026-11-06"
+          }
+        },
+        {
+          "rank": 10,
+          "title": "Neagley",
+          "tmdb": {
+            "id": 273207,
+            "media_type": "tv",
+            "release_date": "2026-09-16"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.movies",
-      "heading": "TOP Movies on Apple TV in Norway on December 21, 2026",
+      "heading": "TOP Movies on Apple TV in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Apple TV",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Way of the Warrior Kid",
-          "tmdb": {
-            "id": 1280115,
-            "media_type": "movie",
-            "release_date": "2026-11-24"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Spirited",
           "tmdb": {
             "id": 632856,
@@ -1132,16 +1123,7 @@
           }
         },
         {
-          "rank": 3,
-          "title": "Mayday",
-          "tmdb": {
-            "id": 1137844,
-            "media_type": "movie",
-            "release_date": "2026-09-03"
-          }
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "A Charlie Brown Christmas",
           "tmdb": {
             "id": 13187,
@@ -1150,16 +1132,16 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Tenzing",
+          "rank": 3,
+          "title": "Way of the Warrior Kid",
           "tmdb": {
-            "id": 1288069,
+            "id": 1280115,
             "media_type": "movie",
-            "release_date": "2026-10-09"
+            "release_date": "2026-11-24"
           }
         },
         {
-          "rank": 6,
+          "rank": 4,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "tmdb": {
             "id": 1780407,
@@ -1168,7 +1150,34 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Mayday",
+          "tmdb": {
+            "id": 1137844,
+            "media_type": "movie",
+            "release_date": "2026-09-03"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Tenzing",
+          "tmdb": {
+            "id": 1288069,
+            "media_type": "movie",
+            "release_date": "2026-10-09"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Hannah Waddingham: Home for Christmas",
+          "tmdb": {
+            "id": 1192548,
+            "media_type": "movie",
+            "release_date": "2023-11-21"
+          }
+        },
+        {
+          "rank": 8,
           "title": "F1",
           "tmdb": {
             "id": 911430,
@@ -1177,7 +1186,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Fraggle Rock: A Holiday Gift",
           "tmdb": {
             "id": 1801852,
@@ -1186,31 +1195,22 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Sunshine",
-          "tmdb": {
-            "id": 1272,
-            "media_type": "movie",
-            "release_date": "2007-04-05"
-          }
-        },
-        {
           "rank": 10,
-          "title": "Hannah Waddingham: Home for Christmas",
+          "title": "Minority Report",
           "tmdb": {
-            "id": 1192548,
+            "id": 180,
             "media_type": "movie",
-            "release_date": "2023-11-21"
+            "release_date": "2002-06-20"
           }
         }
       ]
     },
     {
       "catalog_id": "apple-tv.series",
-      "heading": "TOP TV Shows on Apple TV in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on Apple TV in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "Apple TV",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1224,15 +1224,6 @@
         },
         {
           "rank": 2,
-          "title": "Timberlake",
-          "tmdb": {
-            "id": 343253,
-            "media_type": "tv",
-            "release_date": "2026-12-10"
-          }
-        },
-        {
-          "rank": 3,
           "title": "Bad Monkey",
           "tmdb": {
             "id": 130853,
@@ -1241,7 +1232,25 @@
           }
         },
         {
+          "rank": 3,
+          "title": "Timberlake",
+          "tmdb": {
+            "id": 343253,
+            "media_type": "tv",
+            "release_date": "2026-12-10"
+          }
+        },
+        {
           "rank": 4,
+          "title": "Stick",
+          "tmdb": {
+            "id": 248830,
+            "media_type": "tv",
+            "release_date": "2025-06-03"
+          }
+        },
+        {
+          "rank": 5,
           "title": "12 12 12",
           "tmdb": {
             "id": 254630,
@@ -1250,21 +1259,12 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Slow Horses",
           "tmdb": {
             "id": 95480,
             "media_type": "tv",
             "release_date": "2022-04-01"
-          }
-        },
-        {
-          "rank": 6,
-          "title": "Stick",
-          "tmdb": {
-            "id": 248830,
-            "media_type": "tv",
-            "release_date": "2025-06-03"
           }
         },
         {
@@ -1278,20 +1278,20 @@
         },
         {
           "rank": 8,
-          "title": "Widow's Bay",
-          "tmdb": {
-            "id": 270476,
-            "media_type": "tv",
-            "release_date": "2026-04-28"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Silo",
           "tmdb": {
             "id": 125988,
             "media_type": "tv",
             "release_date": "2023-05-04"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Widow's Bay",
+          "tmdb": {
+            "id": 270476,
+            "media_type": "tv",
+            "release_date": "2026-04-28"
           }
         },
         {
@@ -1307,14 +1307,23 @@
     },
     {
       "catalog_id": "apple-tv-store.movies",
-      "heading": "TOP Movies on Apple TV Store in Norway on December 21, 2026",
+      "heading": "TOP Movies on Apple TV Store in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Apple TV Store",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "Downton Abbey: The Grand Finale",
+          "tmdb": {
+            "id": 1289936,
+            "media_type": "movie",
+            "release_date": "2025-09-10"
+          }
+        },
+        {
+          "rank": 2,
           "title": "The Odyssey",
           "tmdb": {
             "id": 1368337,
@@ -1323,48 +1332,39 @@
           }
         },
         {
-          "rank": 2,
-          "title": "Indiana Jones and the Temple of Doom",
-          "tmdb": {
-            "id": 87,
-            "media_type": "movie",
-            "release_date": "1984-05-23"
-          }
-        },
-        {
           "rank": 3,
-          "title": "Fast & Furious",
+          "title": "The Godfather",
           "tmdb": {
-            "id": 20174,
+            "id": 238,
             "media_type": "movie",
-            "release_date": "1954-11-01"
+            "release_date": "1972-03-14"
           }
         },
         {
           "rank": 4,
-          "title": "Heart of the Beast",
+          "title": "Love Actually",
           "tmdb": {
-            "id": 1263337,
+            "id": 508,
             "media_type": "movie",
-            "release_date": "2026-09-23"
+            "release_date": "2003-09-07"
           }
         },
         {
           "rank": 5,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
             "media_type": "movie",
             "release_date": "1990-11-16"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
           }
         },
         {
@@ -1378,39 +1378,39 @@
         },
         {
           "rank": 8,
-          "title": "Dune",
+          "title": "Back to the Future",
           "tmdb": {
-            "id": 438631,
+            "id": 105,
             "media_type": "movie",
-            "release_date": "2021-09-15"
+            "release_date": "1985-07-03"
           }
         },
         {
           "rank": 9,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "A Mouse Hunt for Christmas",
           "tmdb": {
-            "id": 772,
+            "id": 1427833,
             "media_type": "movie",
-            "release_date": "1992-11-15"
+            "release_date": "2025-11-06"
           }
         },
         {
           "rank": 10,
-          "title": "Love Actually",
+          "title": "Heart of the Beast",
           "tmdb": {
-            "id": 508,
+            "id": 1263337,
             "media_type": "movie",
-            "release_date": "2003-09-07"
+            "release_date": "2026-09-23"
           }
         }
       ]
     },
     {
       "catalog_id": "google.movies",
-      "heading": "TOP Movies on Google in Norway on December 21, 2026",
+      "heading": "TOP Movies on Google in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Google",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1433,20 +1433,20 @@
         },
         {
           "rank": 3,
-          "title": "Dune: Part Two",
-          "tmdb": {
-            "id": 693134,
-            "media_type": "movie",
-            "release_date": "2024-02-27"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Heart of the Beast",
           "tmdb": {
             "id": 1263337,
             "media_type": "movie",
             "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Dune: Part Two",
+          "tmdb": {
+            "id": 693134,
+            "media_type": "movie",
+            "release_date": "2024-02-27"
           }
         },
         {
@@ -1460,6 +1460,15 @@
         },
         {
           "rank": 6,
+          "title": "Love Actually",
+          "tmdb": {
+            "id": 508,
+            "media_type": "movie",
+            "release_date": "2003-09-07"
+          }
+        },
+        {
+          "rank": 7,
           "title": "Resident Evil",
           "tmdb": {
             "id": 1423191,
@@ -1468,7 +1477,7 @@
           }
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Clayface",
           "tmdb": {
             "id": 1400940,
@@ -1477,40 +1486,31 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Street Fighter",
-          "tmdb": {
-            "id": 1153576,
-            "media_type": "movie",
-            "release_date": "2026-10-13"
-          }
-        },
-        {
           "rank": 9,
-          "title": "Spider-Man: Brand New Day",
+          "title": "The Uprising",
           "tmdb": {
-            "id": 969681,
+            "id": 977942,
             "media_type": "movie",
-            "release_date": "2026-07-29"
+            "release_date": "2026-09-10"
           }
         },
         {
           "rank": 10,
-          "title": "Obsession",
+          "title": "Home Alone 2: Lost in New York",
           "tmdb": {
-            "id": 1339713,
+            "id": 772,
             "media_type": "movie",
-            "release_date": "2026-05-13"
+            "release_date": "1992-11-15"
           }
         }
       ]
     },
     {
       "catalog_id": "rakuten-tv.movies",
-      "heading": "TOP Movies on Rakuten TV in Norway on December 21, 2026",
+      "heading": "TOP Movies on Rakuten TV in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Rakuten TV",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1533,15 +1533,6 @@
         },
         {
           "rank": 3,
-          "title": "Heart of the Beast",
-          "tmdb": {
-            "id": 1263337,
-            "media_type": "movie",
-            "release_date": "2026-09-23"
-          }
-        },
-        {
-          "rank": 4,
           "title": "The Uprising",
           "tmdb": {
             "id": 977942,
@@ -1550,16 +1541,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Clayface",
-          "tmdb": {
-            "id": 1400940,
-            "media_type": "movie",
-            "release_date": "2026-10-19"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Runner",
           "tmdb": {
             "id": 1377237,
@@ -1568,25 +1550,25 @@
           }
         },
         {
+          "rank": 5,
+          "title": "Heart of the Beast",
+          "tmdb": {
+            "id": 1263337,
+            "media_type": "movie",
+            "release_date": "2026-09-23"
+          }
+        },
+        {
+          "rank": 6,
+          "title": "Clayface",
+          "tmdb": {
+            "id": 1400940,
+            "media_type": "movie",
+            "release_date": "2026-10-19"
+          }
+        },
+        {
           "rank": 7,
-          "title": "Mutiny",
-          "tmdb": {
-            "id": 1288445,
-            "media_type": "movie",
-            "release_date": "2026-08-19"
-          }
-        },
-        {
-          "rank": 8,
-          "title": "The Weight",
-          "tmdb": {
-            "id": 1433583,
-            "media_type": "movie",
-            "release_date": "2026-09-16"
-          }
-        },
-        {
-          "rank": 9,
           "title": "Street Fighter",
           "tmdb": {
             "id": 1153576,
@@ -1595,40 +1577,58 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "title": "Home Alone 2: Lost in New York",
+          "tmdb": {
+            "id": 772,
+            "media_type": "movie",
+            "release_date": "1992-11-15"
+          }
+        },
+        {
+          "rank": 9,
           "title": "Home Alone",
           "tmdb": {
             "id": 771,
             "media_type": "movie",
             "release_date": "1990-11-16"
           }
+        },
+        {
+          "rank": 10,
+          "title": "The Weight",
+          "tmdb": {
+            "id": 1433583,
+            "media_type": "movie",
+            "release_date": "2026-09-16"
+          }
         }
       ]
     },
     {
       "catalog_id": "viaplay.movies",
-      "heading": "TOP Movies on Viaplay in Norway on December 21, 2026",
+      "heading": "TOP Movies on Viaplay in Norway on December 24, 2026",
       "category": "movies",
       "platform": "Viaplay",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
+          "title": "The Drama",
+          "tmdb": {
+            "id": 1325734,
+            "media_type": "movie",
+            "release_date": "2026-04-01"
+          }
+        },
+        {
+          "rank": 2,
           "title": "A Working Man",
           "tmdb": {
             "id": 1197306,
             "media_type": "movie",
             "release_date": "2025-03-26"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Tinsel Town",
-          "tmdb": {
-            "id": 1430593,
-            "media_type": "movie",
-            "release_date": "2025-11-28"
           }
         },
         {
@@ -1642,6 +1642,24 @@
         },
         {
           "rank": 4,
+          "title": "The Holiday",
+          "tmdb": {
+            "id": 1581,
+            "media_type": "movie",
+            "release_date": "2006-12-05"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Tinsel Town",
+          "tmdb": {
+            "id": 1430593,
+            "media_type": "movie",
+            "release_date": "2025-11-28"
+          }
+        },
+        {
+          "rank": 6,
           "title": "Hunting Season",
           "tmdb": {
             "id": 1387382,
@@ -1650,16 +1668,7 @@
           }
         },
         {
-          "rank": 5,
-          "title": "Warfare",
-          "tmdb": {
-            "id": 1241436,
-            "media_type": "movie",
-            "release_date": "2025-04-09"
-          }
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "Dear Santa",
           "tmdb": {
             "id": 1097870,
@@ -1668,49 +1677,40 @@
           }
         },
         {
-          "rank": 7,
-          "title": "Three Wishes for Cinderella",
-          "tmdb": {
-            "id": 8703,
-            "media_type": "movie",
-            "release_date": "1973-11-16"
-          }
-        },
-        {
           "rank": 8,
-          "title": "The Drama",
+          "title": "The Amateur",
           "tmdb": {
-            "id": 1325734,
+            "id": 1087891,
             "media_type": "movie",
-            "release_date": "2026-04-01"
+            "release_date": "2025-04-09"
           }
         },
         {
           "rank": 9,
-          "title": "An Unexpected Christmas Plan",
+          "title": "The Grinch",
           "tmdb": {
-            "id": 1786829,
+            "id": 360920,
             "media_type": "movie",
-            "release_date": "2026-11-25"
+            "release_date": "2018-11-08"
           }
         },
         {
           "rank": 10,
-          "title": "The Holiday",
+          "title": "Another Happy Christmas",
           "tmdb": {
-            "id": 1581,
+            "id": 612995,
             "media_type": "movie",
-            "release_date": "2006-12-05"
+            "release_date": "2020-11-06"
           }
         }
       ]
     },
     {
       "catalog_id": "viaplay.series",
-      "heading": "TOP TV Shows on Viaplay in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on Viaplay in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "Viaplay",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
@@ -1733,11 +1733,11 @@
         },
         {
           "rank": 3,
-          "title": "Chicago P.D.",
+          "title": "Chicago Fire",
           "tmdb": {
-            "id": 58841,
+            "id": 44006,
             "media_type": "tv",
-            "release_date": "2014-01-08"
+            "release_date": "2012-10-10"
           }
         },
         {
@@ -1751,20 +1751,20 @@
         },
         {
           "rank": 5,
-          "title": "Chicago Fire",
+          "title": "Mafia",
           "tmdb": {
-            "id": 44006,
+            "id": 282024,
             "media_type": "tv",
-            "release_date": "2012-10-10"
+            "release_date": "2025-01-01"
           }
         },
         {
           "rank": 6,
-          "title": "Chicago Med",
+          "title": "Chicago P.D.",
           "tmdb": {
-            "id": 62650,
+            "id": 58841,
             "media_type": "tv",
-            "release_date": "2015-11-17"
+            "release_date": "2014-01-08"
           }
         },
         {
@@ -1778,11 +1778,11 @@
         },
         {
           "rank": 8,
-          "title": "Mafia",
+          "title": "Chicago Med",
           "tmdb": {
-            "id": 282024,
+            "id": 62650,
             "media_type": "tv",
-            "release_date": "2025-01-01"
+            "release_date": "2015-11-17"
           }
         },
         {
@@ -1807,28 +1807,28 @@
     },
     {
       "catalog_id": "skyshowtime.movies",
-      "heading": "TOP Movies on SkyShowtime in Norway on December 21, 2026",
+      "heading": "TOP Movies on SkyShowtime in Norway on December 24, 2026",
       "category": "movies",
       "platform": "SkyShowtime",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Michael",
-          "tmdb": {
-            "id": 936075,
-            "media_type": "movie",
-            "release_date": "2026-04-22"
-          }
-        },
-        {
-          "rank": 2,
           "title": "Scary Movie",
           "tmdb": {
             "id": 1273221,
             "media_type": "movie",
             "release_date": "2026-06-03"
+          }
+        },
+        {
+          "rank": 2,
+          "title": "Michael",
+          "tmdb": {
+            "id": 936075,
+            "media_type": "movie",
+            "release_date": "2026-04-22"
           }
         },
         {
@@ -1842,15 +1842,6 @@
         },
         {
           "rank": 4,
-          "title": "Significant Other",
-          "tmdb": {
-            "id": 901385,
-            "media_type": "movie",
-            "release_date": "2022-10-06"
-          }
-        },
-        {
-          "rank": 5,
           "title": "Brothers by Blood",
           "tmdb": {
             "id": 592656,
@@ -1859,16 +1850,16 @@
           }
         },
         {
-          "rank": 6,
-          "title": "Session 9",
+          "rank": 5,
+          "title": "Significant Other",
           "tmdb": {
-            "id": 10972,
+            "id": 901385,
             "media_type": "movie",
-            "release_date": "2001-08-10"
+            "release_date": "2022-10-06"
           }
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "The Infernal Machine",
           "tmdb": {
             "id": 916605,
@@ -1877,49 +1868,58 @@
           }
         },
         {
-          "rank": 8,
-          "title": "Fit for Christmas",
+          "rank": 7,
+          "title": "Confinement",
           "tmdb": {
-            "id": 1033528,
+            "id": 1742458,
             "media_type": "movie",
-            "release_date": "2022-12-04"
+            "release_date": "2026-09-01"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Session 9",
+          "tmdb": {
+            "id": 10972,
+            "media_type": "movie",
+            "release_date": "2001-08-10"
           }
         },
         {
           "rank": 9,
+          "title": "No Country for Old Men",
+          "tmdb": {
+            "id": 6977,
+            "media_type": "movie",
+            "release_date": "2007-11-09"
+          }
+        },
+        {
+          "rank": 10,
           "title": "King Ivory",
           "tmdb": {
             "id": 1155324,
             "media_type": "movie",
             "release_date": "2025-05-08"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Must Love Christmas",
-          "tmdb": {
-            "id": 971511,
-            "media_type": "movie",
-            "release_date": "2022-12-11"
-          }
         }
       ]
     },
     {
       "catalog_id": "skyshowtime.series",
-      "heading": "TOP TV Shows on SkyShowtime in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on SkyShowtime in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "SkyShowtime",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "Dexter: Resurrection",
+          "title": "Frisco King",
           "tmdb": {
-            "id": 259909,
+            "id": 296244,
             "media_type": "tv",
-            "release_date": "2025-07-13"
+            "release_date": "2026-12-18"
           }
         },
         {
@@ -1933,6 +1933,15 @@
         },
         {
           "rank": 3,
+          "title": "Dexter: Resurrection",
+          "tmdb": {
+            "id": 259909,
+            "media_type": "tv",
+            "release_date": "2025-07-13"
+          }
+        },
+        {
+          "rank": 4,
           "title": "Sweetpea",
           "tmdb": {
             "id": 218347,
@@ -1941,25 +1950,7 @@
           }
         },
         {
-          "rank": 4,
-          "title": "Where the Sun Always Shines",
-          "tmdb": {
-            "id": 294405,
-            "media_type": "tv",
-            "release_date": "2025-11-10"
-          }
-        },
-        {
           "rank": 5,
-          "title": "Marshals",
-          "tmdb": {
-            "id": 290856,
-            "media_type": "tv",
-            "release_date": "2026-03-01"
-          }
-        },
-        {
-          "rank": 6,
           "title": "Yellowjackets",
           "tmdb": {
             "id": 117488,
@@ -1968,7 +1959,25 @@
           }
         },
         {
+          "rank": 6,
+          "title": "Where the Sun Always Shines",
+          "tmdb": {
+            "id": 294405,
+            "media_type": "tv",
+            "release_date": "2025-11-10"
+          }
+        },
+        {
           "rank": 7,
+          "title": "Marshals",
+          "tmdb": {
+            "id": 290856,
+            "media_type": "tv",
+            "release_date": "2026-03-01"
+          }
+        },
+        {
+          "rank": 8,
           "title": "Miami Vice",
           "tmdb": {
             "id": 1908,
@@ -1977,7 +1986,7 @@
           }
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Crime Scene Raw",
           "tmdb": {
             "id": 333609,
@@ -1986,62 +1995,26 @@
           }
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "MobLand",
           "tmdb": {
             "id": 247718,
             "media_type": "tv",
             "release_date": "2025-03-30"
           }
-        },
-        {
-          "rank": 10,
-          "title": "The Paper",
-          "tmdb": {
-            "id": 253941,
-            "media_type": "tv",
-            "release_date": "2025-09-04"
-          }
         }
       ]
     },
     {
       "catalog_id": "tv-2-norge.movies",
-      "heading": "TOP Movies on TV 2 Norge in Norway on December 21, 2026",
+      "heading": "TOP Movies on TV 2 Norge in Norway on December 24, 2026",
       "category": "movies",
       "platform": "TV 2 Norge",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Holiday",
-          "tmdb": {
-            "id": 1581,
-            "media_type": "movie",
-            "release_date": "2006-12-05"
-          }
-        },
-        {
-          "rank": 2,
-          "title": "Three Men for Vilma",
-          "tmdb": {
-            "id": 1340922,
-            "media_type": "movie",
-            "release_date": "2024-11-08"
-          }
-        },
-        {
-          "rank": 3,
-          "title": "Bridget Jones: Mad About the Boy",
-          "tmdb": {
-            "id": 1272149,
-            "media_type": "movie",
-            "release_date": "2025-02-12"
-          }
-        },
-        {
-          "rank": 4,
           "title": "Love Actually",
           "tmdb": {
             "id": 508,
@@ -2050,12 +2023,39 @@
           }
         },
         {
-          "rank": 5,
-          "title": "My Norwegian Holiday",
+          "rank": 2,
+          "title": "The Holiday",
           "tmdb": {
-            "id": 1180750,
+            "id": 1581,
             "media_type": "movie",
-            "release_date": "2023-12-01"
+            "release_date": "2006-12-05"
+          }
+        },
+        {
+          "rank": 3,
+          "title": "Three Men for Vilma",
+          "tmdb": {
+            "id": 1340922,
+            "media_type": "movie",
+            "release_date": "2024-11-08"
+          }
+        },
+        {
+          "rank": 4,
+          "title": "Bridget Jones: Mad About the Boy",
+          "tmdb": {
+            "id": 1272149,
+            "media_type": "movie",
+            "release_date": "2025-02-12"
+          }
+        },
+        {
+          "rank": 5,
+          "title": "Three Wishes for Cinderella",
+          "tmdb": {
+            "id": 8703,
+            "media_type": "movie",
+            "release_date": "1973-11-16"
           }
         },
         {
@@ -2069,15 +2069,6 @@
         },
         {
           "rank": 7,
-          "title": "Nuremberg",
-          "tmdb": {
-            "id": 1214931,
-            "media_type": "movie",
-            "release_date": "2025-11-06"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Red One",
           "tmdb": {
             "id": 845781,
@@ -2086,40 +2077,49 @@
           }
         },
         {
-          "rank": 9,
-          "title": "Love the Coopers",
+          "rank": 8,
+          "title": "Gran Torino",
           "tmdb": {
-            "id": 333348,
+            "id": 13223,
             "media_type": "movie",
-            "release_date": "2015-11-12"
+            "release_date": "2008-12-12"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "Nuremberg",
+          "tmdb": {
+            "id": 1214931,
+            "media_type": "movie",
+            "release_date": "2025-11-06"
           }
         },
         {
           "rank": 10,
-          "title": "The Matrix",
+          "title": "Long Flat Balls",
           "tmdb": {
-            "id": 603,
+            "id": 39501,
             "media_type": "movie",
-            "release_date": "1999-03-31"
+            "release_date": "2006-03-31"
           }
         }
       ]
     },
     {
       "catalog_id": "tv-2-norge.series",
-      "heading": "TOP TV Shows on TV 2 Norge in Norway on December 21, 2026",
+      "heading": "TOP TV Shows on TV 2 Norge in Norway on December 24, 2026",
       "category": "tv shows",
       "platform": "TV 2 Norge",
-      "date": "December 21, 2026",
+      "date": "December 24, 2026",
       "title_count": 10,
       "entries": [
         {
           "rank": 1,
-          "title": "The Rainmaker",
+          "title": "The Other Bennet Sister",
           "tmdb": {
-            "id": 256711,
+            "id": 273866,
             "media_type": "tv",
-            "release_date": "2025-08-15"
+            "release_date": "2026-03-15"
           }
         },
         {
@@ -2133,51 +2133,33 @@
         },
         {
           "rank": 3,
-          "title": "FBI",
+          "title": "The Rainmaker",
           "tmdb": {
-            "id": 80748,
+            "id": 256711,
             "media_type": "tv",
-            "release_date": "2018-09-25"
+            "release_date": "2025-08-15"
           }
         },
         {
           "rank": 4,
-          "title": "Hudson & Rex",
+          "title": "Helt perfekt",
           "tmdb": {
-            "id": 87940,
+            "id": 71056,
             "media_type": "tv",
-            "release_date": "2019-02-25"
+            "release_date": "2011-09-21"
           }
         },
         {
           "rank": 5,
-          "title": "Tommy & Tuppence",
+          "title": "Sheriff Country",
           "tmdb": {
-            "id": 318312,
+            "id": 253391,
             "media_type": "tv",
-            "release_date": "2026-09-15"
+            "release_date": "2025-10-17"
           }
         },
         {
           "rank": 6,
-          "title": "Fake",
-          "tmdb": {
-            "id": 258446,
-            "media_type": "tv",
-            "release_date": "2024-07-04"
-          }
-        },
-        {
-          "rank": 7,
-          "title": "This City Is Ours",
-          "tmdb": {
-            "id": 255570,
-            "media_type": "tv",
-            "release_date": "2025-03-23"
-          }
-        },
-        {
-          "rank": 8,
           "title": "Gåsmamman",
           "tmdb": {
             "id": 64518,
@@ -2186,21 +2168,39 @@
           }
         },
         {
-          "rank": 9,
-          "title": "The Last Ship",
+          "rank": 7,
+          "title": "FBI",
           "tmdb": {
-            "id": 60802,
+            "id": 80748,
             "media_type": "tv",
-            "release_date": "2014-06-22"
+            "release_date": "2018-09-25"
+          }
+        },
+        {
+          "rank": 8,
+          "title": "Hudson & Rex",
+          "tmdb": {
+            "id": 87940,
+            "media_type": "tv",
+            "release_date": "2019-02-25"
+          }
+        },
+        {
+          "rank": 9,
+          "title": "CIA",
+          "tmdb": {
+            "id": 289560,
+            "media_type": "tv",
+            "release_date": "2026-02-23"
           }
         },
         {
           "rank": 10,
-          "title": "Helt perfekt",
+          "title": "This City Is Ours",
           "tmdb": {
-            "id": 71056,
+            "id": 255570,
             "media_type": "tv",
-            "release_date": "2011-09-21"
+            "release_date": "2025-03-23"
           }
         }
       ]
