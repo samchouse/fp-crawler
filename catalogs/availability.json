@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:00:52Z",
+  "generated_at": "2026-12-26T19:49:26Z",
   "variantLabels": {
     "amazon-channels": "Amazon Channels",
     "en": "English",
@@ -2546,7 +2546,6 @@
     "singapore": {
       "amazon-prime": {
         "movies": [],
-        "overall": [],
         "series": []
       },
       "apple-tv": {
